@@ -1,0 +1,3721 @@
+Date,Category,ProductName,Sales
+2015-01-31,Electronics,Apple iPhone 15,13324
+2015-01-31,Electronics,Samsung Galaxy S24,33280
+2015-01-31,Electronics,Sony WH-1000XM5 Headphones,10171
+2015-01-31,Electronics,Dell XPS 13 Laptop,45873
+2015-01-31,Electronics,Apple Watch Series 9,16643
+2015-01-31,Electronics,Canon EOS R10 Camera,10985
+2015-01-31,Groceries,Organic Bananas,2697
+2015-01-31,Groceries,Whole Milk,3813
+2015-01-31,Groceries,Brown Bread,3878
+2015-01-31,Groceries,Free Range Eggs,3323
+2015-01-31,Groceries,Almond Butter,4915
+2015-01-31,Groceries,Greek Yogurt,2819
+2015-01-31,Stationaries,A4 Notebook,6504
+2015-01-31,Stationaries,Ballpoint Pen,1453
+2015-01-31,Stationaries,Stapler,7160
+2015-01-31,Stationaries,Highlighter Set,5360
+2015-01-31,Stationaries,Sticky Notes,6527
+2015-01-31,Stationaries,Whiteboard Marker,4422
+2015-01-31,Personal Care,Shampoo,8761
+2015-01-31,Personal Care,Toothpaste,15263
+2015-01-31,Personal Care,Hand Sanitizer,14327
+2015-01-31,Personal Care,Face Wash,11598
+2015-01-31,Personal Care,Body Lotion,16011
+2015-01-31,Personal Care,Deodorant,5495
+2015-01-31,Home Appliances,Electric Kettle,44241
+2015-01-31,Home Appliances,Microwave Oven,40623
+2015-01-31,Home Appliances,Vacuum Cleaner,37877
+2015-01-31,Home Appliances,Air Purifier,43998
+2015-01-31,Home Appliances,Ceiling Fan,43064
+2015-01-31,Home Appliances,Table Lamp,42881
+2015-02-28,Electronics,Apple iPhone 15,11176
+2015-02-28,Electronics,Samsung Galaxy S24,29789
+2015-02-28,Electronics,Sony WH-1000XM5 Headphones,45525
+2015-02-28,Electronics,Dell XPS 13 Laptop,49520
+2015-02-28,Electronics,Apple Watch Series 9,42913
+2015-02-28,Electronics,Canon EOS R10 Camera,19274
+2015-02-28,Groceries,Organic Bananas,2998
+2015-02-28,Groceries,Whole Milk,2884
+2015-02-28,Groceries,Brown Bread,4530
+2015-02-28,Groceries,Free Range Eggs,3984
+2015-02-28,Groceries,Almond Butter,1869
+2015-02-28,Groceries,Greek Yogurt,2820
+2015-02-28,Stationaries,A4 Notebook,4292
+2015-02-28,Stationaries,Ballpoint Pen,1316
+2015-02-28,Stationaries,Stapler,5600
+2015-02-28,Stationaries,Highlighter Set,6107
+2015-02-28,Stationaries,Sticky Notes,9342
+2015-02-28,Stationaries,Whiteboard Marker,2792
+2015-02-28,Personal Care,Shampoo,22686
+2015-02-28,Personal Care,Toothpaste,11821
+2015-02-28,Personal Care,Hand Sanitizer,7223
+2015-02-28,Personal Care,Face Wash,22558
+2015-02-28,Personal Care,Body Lotion,4020
+2015-02-28,Personal Care,Deodorant,21476
+2015-02-28,Home Appliances,Electric Kettle,40804
+2015-02-28,Home Appliances,Microwave Oven,39294
+2015-02-28,Home Appliances,Vacuum Cleaner,40662
+2015-02-28,Home Appliances,Air Purifier,32242
+2015-02-28,Home Appliances,Ceiling Fan,42582
+2015-02-28,Home Appliances,Table Lamp,13818
+2015-03-31,Electronics,Apple iPhone 15,14752
+2015-03-31,Electronics,Samsung Galaxy S24,39571
+2015-03-31,Electronics,Sony WH-1000XM5 Headphones,41133
+2015-03-31,Electronics,Dell XPS 13 Laptop,27381
+2015-03-31,Electronics,Apple Watch Series 9,28354
+2015-03-31,Electronics,Canon EOS R10 Camera,31720
+2015-03-31,Groceries,Organic Bananas,4592
+2015-03-31,Groceries,Whole Milk,1068
+2015-03-31,Groceries,Brown Bread,1764
+2015-03-31,Groceries,Free Range Eggs,2906
+2015-03-31,Groceries,Almond Butter,4108
+2015-03-31,Groceries,Greek Yogurt,1203
+2015-03-31,Stationaries,A4 Notebook,7220
+2015-03-31,Stationaries,Ballpoint Pen,5894
+2015-03-31,Stationaries,Stapler,3503
+2015-03-31,Stationaries,Highlighter Set,8083
+2015-03-31,Stationaries,Sticky Notes,2389
+2015-03-31,Stationaries,Whiteboard Marker,5978
+2015-03-31,Personal Care,Shampoo,7832
+2015-03-31,Personal Care,Toothpaste,22242
+2015-03-31,Personal Care,Hand Sanitizer,11579
+2015-03-31,Personal Care,Face Wash,8627
+2015-03-31,Personal Care,Body Lotion,22813
+2015-03-31,Personal Care,Deodorant,15840
+2015-03-31,Home Appliances,Electric Kettle,26573
+2015-03-31,Home Appliances,Microwave Oven,42549
+2015-03-31,Home Appliances,Vacuum Cleaner,40460
+2015-03-31,Home Appliances,Air Purifier,33873
+2015-03-31,Home Appliances,Ceiling Fan,22472
+2015-03-31,Home Appliances,Table Lamp,40562
+2015-04-30,Electronics,Apple iPhone 15,25469
+2015-04-30,Electronics,Samsung Galaxy S24,26489
+2015-04-30,Electronics,Sony WH-1000XM5 Headphones,49392
+2015-04-30,Electronics,Dell XPS 13 Laptop,36959
+2015-04-30,Electronics,Apple Watch Series 9,23798
+2015-04-30,Electronics,Canon EOS R10 Camera,32370
+2015-04-30,Groceries,Organic Bananas,3525
+2015-04-30,Groceries,Whole Milk,1879
+2015-04-30,Groceries,Brown Bread,3980
+2015-04-30,Groceries,Free Range Eggs,3472
+2015-04-30,Groceries,Almond Butter,2611
+2015-04-30,Groceries,Greek Yogurt,4293
+2015-04-30,Stationaries,A4 Notebook,9939
+2015-04-30,Stationaries,Ballpoint Pen,3930
+2015-04-30,Stationaries,Stapler,4691
+2015-04-30,Stationaries,Highlighter Set,5241
+2015-04-30,Stationaries,Sticky Notes,2062
+2015-04-30,Stationaries,Whiteboard Marker,4796
+2015-04-30,Personal Care,Shampoo,14211
+2015-04-30,Personal Care,Toothpaste,17699
+2015-04-30,Personal Care,Hand Sanitizer,3257
+2015-04-30,Personal Care,Face Wash,17317
+2015-04-30,Personal Care,Body Lotion,10654
+2015-04-30,Personal Care,Deodorant,20580
+2015-04-30,Home Appliances,Electric Kettle,40007
+2015-04-30,Home Appliances,Microwave Oven,39930
+2015-04-30,Home Appliances,Vacuum Cleaner,39409
+2015-04-30,Home Appliances,Air Purifier,20572
+2015-04-30,Home Appliances,Ceiling Fan,5426
+2015-04-30,Home Appliances,Table Lamp,29719
+2015-05-31,Electronics,Apple iPhone 15,31806
+2015-05-31,Electronics,Samsung Galaxy S24,16098
+2015-05-31,Electronics,Sony WH-1000XM5 Headphones,17229
+2015-05-31,Electronics,Dell XPS 13 Laptop,25665
+2015-05-31,Electronics,Apple Watch Series 9,37151
+2015-05-31,Electronics,Canon EOS R10 Camera,30264
+2015-05-31,Groceries,Organic Bananas,1713
+2015-05-31,Groceries,Whole Milk,1170
+2015-05-31,Groceries,Brown Bread,3137
+2015-05-31,Groceries,Free Range Eggs,3558
+2015-05-31,Groceries,Almond Butter,3998
+2015-05-31,Groceries,Greek Yogurt,3556
+2015-05-31,Stationaries,A4 Notebook,3337
+2015-05-31,Stationaries,Ballpoint Pen,5616
+2015-05-31,Stationaries,Stapler,6484
+2015-05-31,Stationaries,Highlighter Set,6517
+2015-05-31,Stationaries,Sticky Notes,3195
+2015-05-31,Stationaries,Whiteboard Marker,5617
+2015-05-31,Personal Care,Shampoo,8317
+2015-05-31,Personal Care,Toothpaste,23826
+2015-05-31,Personal Care,Hand Sanitizer,20286
+2015-05-31,Personal Care,Face Wash,16956
+2015-05-31,Personal Care,Body Lotion,14653
+2015-05-31,Personal Care,Deodorant,17561
+2015-05-31,Home Appliances,Electric Kettle,45168
+2015-05-31,Home Appliances,Microwave Oven,41156
+2015-05-31,Home Appliances,Vacuum Cleaner,31654
+2015-05-31,Home Appliances,Air Purifier,25451
+2015-05-31,Home Appliances,Ceiling Fan,27686
+2015-05-31,Home Appliances,Table Lamp,38114
+2015-06-30,Electronics,Apple iPhone 15,38919
+2015-06-30,Electronics,Samsung Galaxy S24,12374
+2015-06-30,Electronics,Sony WH-1000XM5 Headphones,29831
+2015-06-30,Electronics,Dell XPS 13 Laptop,15754
+2015-06-30,Electronics,Apple Watch Series 9,39381
+2015-06-30,Electronics,Canon EOS R10 Camera,22696
+2015-06-30,Groceries,Organic Bananas,4419
+2015-06-30,Groceries,Whole Milk,1278
+2015-06-30,Groceries,Brown Bread,3827
+2015-06-30,Groceries,Free Range Eggs,2709
+2015-06-30,Groceries,Almond Butter,2962
+2015-06-30,Groceries,Greek Yogurt,1954
+2015-06-30,Stationaries,A4 Notebook,3109
+2015-06-30,Stationaries,Ballpoint Pen,2201
+2015-06-30,Stationaries,Stapler,5930
+2015-06-30,Stationaries,Highlighter Set,8500
+2015-06-30,Stationaries,Sticky Notes,4413
+2015-06-30,Stationaries,Whiteboard Marker,8809
+2015-06-30,Personal Care,Shampoo,19841
+2015-06-30,Personal Care,Toothpaste,11607
+2015-06-30,Personal Care,Hand Sanitizer,6401
+2015-06-30,Personal Care,Face Wash,14976
+2015-06-30,Personal Care,Body Lotion,21937
+2015-06-30,Personal Care,Deodorant,22285
+2015-06-30,Home Appliances,Electric Kettle,6841
+2015-06-30,Home Appliances,Microwave Oven,48207
+2015-06-30,Home Appliances,Vacuum Cleaner,26896
+2015-06-30,Home Appliances,Air Purifier,17685
+2015-06-30,Home Appliances,Ceiling Fan,44370
+2015-06-30,Home Appliances,Table Lamp,8519
+2015-07-31,Electronics,Apple iPhone 15,18614
+2015-07-31,Electronics,Samsung Galaxy S24,42805
+2015-07-31,Electronics,Sony WH-1000XM5 Headphones,29272
+2015-07-31,Electronics,Dell XPS 13 Laptop,43365
+2015-07-31,Electronics,Apple Watch Series 9,33873
+2015-07-31,Electronics,Canon EOS R10 Camera,27859
+2015-07-31,Groceries,Organic Bananas,4041
+2015-07-31,Groceries,Whole Milk,4678
+2015-07-31,Groceries,Brown Bread,2745
+2015-07-31,Groceries,Free Range Eggs,4120
+2015-07-31,Groceries,Almond Butter,4383
+2015-07-31,Groceries,Greek Yogurt,3386
+2015-07-31,Stationaries,A4 Notebook,4087
+2015-07-31,Stationaries,Ballpoint Pen,3652
+2015-07-31,Stationaries,Stapler,6290
+2015-07-31,Stationaries,Highlighter Set,9129
+2015-07-31,Stationaries,Sticky Notes,8007
+2015-07-31,Stationaries,Whiteboard Marker,3065
+2015-07-31,Personal Care,Shampoo,3462
+2015-07-31,Personal Care,Toothpaste,12135
+2015-07-31,Personal Care,Hand Sanitizer,11397
+2015-07-31,Personal Care,Face Wash,24457
+2015-07-31,Personal Care,Body Lotion,2045
+2015-07-31,Personal Care,Deodorant,14729
+2015-07-31,Home Appliances,Electric Kettle,48258
+2015-07-31,Home Appliances,Microwave Oven,9815
+2015-07-31,Home Appliances,Vacuum Cleaner,27685
+2015-07-31,Home Appliances,Air Purifier,25029
+2015-07-31,Home Appliances,Ceiling Fan,43985
+2015-07-31,Home Appliances,Table Lamp,46227
+2015-08-31,Electronics,Apple iPhone 15,27415
+2015-08-31,Electronics,Samsung Galaxy S24,32412
+2015-08-31,Electronics,Sony WH-1000XM5 Headphones,36108
+2015-08-31,Electronics,Dell XPS 13 Laptop,10746
+2015-08-31,Electronics,Apple Watch Series 9,11603
+2015-08-31,Electronics,Canon EOS R10 Camera,14356
+2015-08-31,Groceries,Organic Bananas,4704
+2015-08-31,Groceries,Whole Milk,3644
+2015-08-31,Groceries,Brown Bread,3230
+2015-08-31,Groceries,Free Range Eggs,2579
+2015-08-31,Groceries,Almond Butter,2810
+2015-08-31,Groceries,Greek Yogurt,1905
+2015-08-31,Stationaries,A4 Notebook,2131
+2015-08-31,Stationaries,Ballpoint Pen,3246
+2015-08-31,Stationaries,Stapler,8367
+2015-08-31,Stationaries,Highlighter Set,2908
+2015-08-31,Stationaries,Sticky Notes,4588
+2015-08-31,Stationaries,Whiteboard Marker,1647
+2015-08-31,Personal Care,Shampoo,17528
+2015-08-31,Personal Care,Toothpaste,20051
+2015-08-31,Personal Care,Hand Sanitizer,16539
+2015-08-31,Personal Care,Face Wash,19187
+2015-08-31,Personal Care,Body Lotion,21858
+2015-08-31,Personal Care,Deodorant,10150
+2015-08-31,Home Appliances,Electric Kettle,49183
+2015-08-31,Home Appliances,Microwave Oven,19388
+2015-08-31,Home Appliances,Vacuum Cleaner,20937
+2015-08-31,Home Appliances,Air Purifier,33291
+2015-08-31,Home Appliances,Ceiling Fan,28500
+2015-08-31,Home Appliances,Table Lamp,42723
+2015-09-30,Electronics,Apple iPhone 15,47193
+2015-09-30,Electronics,Samsung Galaxy S24,32470
+2015-09-30,Electronics,Sony WH-1000XM5 Headphones,39901
+2015-09-30,Electronics,Dell XPS 13 Laptop,45928
+2015-09-30,Electronics,Apple Watch Series 9,26887
+2015-09-30,Electronics,Canon EOS R10 Camera,17122
+2015-09-30,Groceries,Organic Bananas,4963
+2015-09-30,Groceries,Whole Milk,3180
+2015-09-30,Groceries,Brown Bread,1288
+2015-09-30,Groceries,Free Range Eggs,4253
+2015-09-30,Groceries,Almond Butter,4674
+2015-09-30,Groceries,Greek Yogurt,4377
+2015-09-30,Stationaries,A4 Notebook,9427
+2015-09-30,Stationaries,Ballpoint Pen,2525
+2015-09-30,Stationaries,Stapler,8146
+2015-09-30,Stationaries,Highlighter Set,5245
+2015-09-30,Stationaries,Sticky Notes,8980
+2015-09-30,Stationaries,Whiteboard Marker,5816
+2015-09-30,Personal Care,Shampoo,11554
+2015-09-30,Personal Care,Toothpaste,8323
+2015-09-30,Personal Care,Hand Sanitizer,9343
+2015-09-30,Personal Care,Face Wash,2534
+2015-09-30,Personal Care,Body Lotion,12406
+2015-09-30,Personal Care,Deodorant,4160
+2015-09-30,Home Appliances,Electric Kettle,42858
+2015-09-30,Home Appliances,Microwave Oven,28210
+2015-09-30,Home Appliances,Vacuum Cleaner,37782
+2015-09-30,Home Appliances,Air Purifier,43137
+2015-09-30,Home Appliances,Ceiling Fan,34827
+2015-09-30,Home Appliances,Table Lamp,17237
+2015-10-31,Electronics,Apple iPhone 15,26820
+2015-10-31,Electronics,Samsung Galaxy S24,17290
+2015-10-31,Electronics,Sony WH-1000XM5 Headphones,22065
+2015-10-31,Electronics,Dell XPS 13 Laptop,43673
+2015-10-31,Electronics,Apple Watch Series 9,16267
+2015-10-31,Electronics,Canon EOS R10 Camera,11411
+2015-10-31,Groceries,Organic Bananas,2714
+2015-10-31,Groceries,Whole Milk,1589
+2015-10-31,Groceries,Brown Bread,3253
+2015-10-31,Groceries,Free Range Eggs,1451
+2015-10-31,Groceries,Almond Butter,2460
+2015-10-31,Groceries,Greek Yogurt,1025
+2015-10-31,Stationaries,A4 Notebook,1019
+2015-10-31,Stationaries,Ballpoint Pen,7688
+2015-10-31,Stationaries,Stapler,9821
+2015-10-31,Stationaries,Highlighter Set,5851
+2015-10-31,Stationaries,Sticky Notes,1402
+2015-10-31,Stationaries,Whiteboard Marker,1827
+2015-10-31,Personal Care,Shampoo,6283
+2015-10-31,Personal Care,Toothpaste,19241
+2015-10-31,Personal Care,Hand Sanitizer,24933
+2015-10-31,Personal Care,Face Wash,5358
+2015-10-31,Personal Care,Body Lotion,4561
+2015-10-31,Personal Care,Deodorant,20790
+2015-10-31,Home Appliances,Electric Kettle,48909
+2015-10-31,Home Appliances,Microwave Oven,25045
+2015-10-31,Home Appliances,Vacuum Cleaner,36657
+2015-10-31,Home Appliances,Air Purifier,40016
+2015-10-31,Home Appliances,Ceiling Fan,6082
+2015-10-31,Home Appliances,Table Lamp,25488
+2015-11-30,Electronics,Apple iPhone 15,25827
+2015-11-30,Electronics,Samsung Galaxy S24,34247
+2015-11-30,Electronics,Sony WH-1000XM5 Headphones,20173
+2015-11-30,Electronics,Dell XPS 13 Laptop,19652
+2015-11-30,Electronics,Apple Watch Series 9,18976
+2015-11-30,Electronics,Canon EOS R10 Camera,19412
+2015-11-30,Groceries,Organic Bananas,1139
+2015-11-30,Groceries,Whole Milk,1560
+2015-11-30,Groceries,Brown Bread,4650
+2015-11-30,Groceries,Free Range Eggs,3164
+2015-11-30,Groceries,Almond Butter,2267
+2015-11-30,Groceries,Greek Yogurt,4605
+2015-11-30,Stationaries,A4 Notebook,1943
+2015-11-30,Stationaries,Ballpoint Pen,8261
+2015-11-30,Stationaries,Stapler,7240
+2015-11-30,Stationaries,Highlighter Set,2436
+2015-11-30,Stationaries,Sticky Notes,7283
+2015-11-30,Stationaries,Whiteboard Marker,5241
+2015-11-30,Personal Care,Shampoo,21971
+2015-11-30,Personal Care,Toothpaste,10558
+2015-11-30,Personal Care,Hand Sanitizer,13112
+2015-11-30,Personal Care,Face Wash,8211
+2015-11-30,Personal Care,Body Lotion,23517
+2015-11-30,Personal Care,Deodorant,2639
+2015-11-30,Home Appliances,Electric Kettle,45487
+2015-11-30,Home Appliances,Microwave Oven,11382
+2015-11-30,Home Appliances,Vacuum Cleaner,19932
+2015-11-30,Home Appliances,Air Purifier,23714
+2015-11-30,Home Appliances,Ceiling Fan,44932
+2015-11-30,Home Appliances,Table Lamp,46720
+2015-12-31,Electronics,Apple iPhone 15,12291
+2015-12-31,Electronics,Samsung Galaxy S24,41519
+2015-12-31,Electronics,Sony WH-1000XM5 Headphones,15900
+2015-12-31,Electronics,Dell XPS 13 Laptop,17191
+2015-12-31,Electronics,Apple Watch Series 9,13221
+2015-12-31,Electronics,Canon EOS R10 Camera,21026
+2015-12-31,Groceries,Organic Bananas,2397
+2015-12-31,Groceries,Whole Milk,4371
+2015-12-31,Groceries,Brown Bread,3800
+2015-12-31,Groceries,Free Range Eggs,2306
+2015-12-31,Groceries,Almond Butter,4243
+2015-12-31,Groceries,Greek Yogurt,3542
+2015-12-31,Stationaries,A4 Notebook,5915
+2015-12-31,Stationaries,Ballpoint Pen,5678
+2015-12-31,Stationaries,Stapler,9785
+2015-12-31,Stationaries,Highlighter Set,4802
+2015-12-31,Stationaries,Sticky Notes,5253
+2015-12-31,Stationaries,Whiteboard Marker,4851
+2015-12-31,Personal Care,Shampoo,3869
+2015-12-31,Personal Care,Toothpaste,9191
+2015-12-31,Personal Care,Hand Sanitizer,6205
+2015-12-31,Personal Care,Face Wash,9281
+2015-12-31,Personal Care,Body Lotion,4293
+2015-12-31,Personal Care,Deodorant,4320
+2015-12-31,Home Appliances,Electric Kettle,7406
+2015-12-31,Home Appliances,Microwave Oven,44388
+2015-12-31,Home Appliances,Vacuum Cleaner,16513
+2015-12-31,Home Appliances,Air Purifier,43394
+2015-12-31,Home Appliances,Ceiling Fan,24051
+2015-12-31,Home Appliances,Table Lamp,9543
+2016-01-31,Electronics,Apple iPhone 15,47088
+2016-01-31,Electronics,Samsung Galaxy S24,35068
+2016-01-31,Electronics,Sony WH-1000XM5 Headphones,29497
+2016-01-31,Electronics,Dell XPS 13 Laptop,49628
+2016-01-31,Electronics,Apple Watch Series 9,26886
+2016-01-31,Electronics,Canon EOS R10 Camera,28729
+2016-01-31,Groceries,Organic Bananas,3911
+2016-01-31,Groceries,Whole Milk,3839
+2016-01-31,Groceries,Brown Bread,1787
+2016-01-31,Groceries,Free Range Eggs,3165
+2016-01-31,Groceries,Almond Butter,4137
+2016-01-31,Groceries,Greek Yogurt,2505
+2016-01-31,Stationaries,A4 Notebook,1234
+2016-01-31,Stationaries,Ballpoint Pen,9819
+2016-01-31,Stationaries,Stapler,8162
+2016-01-31,Stationaries,Highlighter Set,4175
+2016-01-31,Stationaries,Sticky Notes,8201
+2016-01-31,Stationaries,Whiteboard Marker,4393
+2016-01-31,Personal Care,Shampoo,14462
+2016-01-31,Personal Care,Toothpaste,13497
+2016-01-31,Personal Care,Hand Sanitizer,17334
+2016-01-31,Personal Care,Face Wash,13467
+2016-01-31,Personal Care,Body Lotion,6209
+2016-01-31,Personal Care,Deodorant,15965
+2016-01-31,Home Appliances,Electric Kettle,44900
+2016-01-31,Home Appliances,Microwave Oven,18634
+2016-01-31,Home Appliances,Vacuum Cleaner,30873
+2016-01-31,Home Appliances,Air Purifier,45139
+2016-01-31,Home Appliances,Ceiling Fan,6444
+2016-01-31,Home Appliances,Table Lamp,49127
+2016-02-29,Electronics,Apple iPhone 15,12731
+2016-02-29,Electronics,Samsung Galaxy S24,43396
+2016-02-29,Electronics,Sony WH-1000XM5 Headphones,37708
+2016-02-29,Electronics,Dell XPS 13 Laptop,17262
+2016-02-29,Electronics,Apple Watch Series 9,31433
+2016-02-29,Electronics,Canon EOS R10 Camera,23546
+2016-02-29,Groceries,Organic Bananas,4659
+2016-02-29,Groceries,Whole Milk,1212
+2016-02-29,Groceries,Brown Bread,2881
+2016-02-29,Groceries,Free Range Eggs,1892
+2016-02-29,Groceries,Almond Butter,3391
+2016-02-29,Groceries,Greek Yogurt,1306
+2016-02-29,Stationaries,A4 Notebook,1825
+2016-02-29,Stationaries,Ballpoint Pen,9717
+2016-02-29,Stationaries,Stapler,4222
+2016-02-29,Stationaries,Highlighter Set,7562
+2016-02-29,Stationaries,Sticky Notes,1285
+2016-02-29,Stationaries,Whiteboard Marker,2726
+2016-02-29,Personal Care,Shampoo,24661
+2016-02-29,Personal Care,Toothpaste,4948
+2016-02-29,Personal Care,Hand Sanitizer,4406
+2016-02-29,Personal Care,Face Wash,23153
+2016-02-29,Personal Care,Body Lotion,4506
+2016-02-29,Personal Care,Deodorant,18910
+2016-02-29,Home Appliances,Electric Kettle,35347
+2016-02-29,Home Appliances,Microwave Oven,25193
+2016-02-29,Home Appliances,Vacuum Cleaner,28681
+2016-02-29,Home Appliances,Air Purifier,5694
+2016-02-29,Home Appliances,Ceiling Fan,26592
+2016-02-29,Home Appliances,Table Lamp,33797
+2016-03-31,Electronics,Apple iPhone 15,20725
+2016-03-31,Electronics,Samsung Galaxy S24,39610
+2016-03-31,Electronics,Sony WH-1000XM5 Headphones,44050
+2016-03-31,Electronics,Dell XPS 13 Laptop,40330
+2016-03-31,Electronics,Apple Watch Series 9,37043
+2016-03-31,Electronics,Canon EOS R10 Camera,17775
+2016-03-31,Groceries,Organic Bananas,1118
+2016-03-31,Groceries,Whole Milk,3329
+2016-03-31,Groceries,Brown Bread,3466
+2016-03-31,Groceries,Free Range Eggs,1823
+2016-03-31,Groceries,Almond Butter,2805
+2016-03-31,Groceries,Greek Yogurt,1771
+2016-03-31,Stationaries,A4 Notebook,7036
+2016-03-31,Stationaries,Ballpoint Pen,7932
+2016-03-31,Stationaries,Stapler,8699
+2016-03-31,Stationaries,Highlighter Set,6700
+2016-03-31,Stationaries,Sticky Notes,7627
+2016-03-31,Stationaries,Whiteboard Marker,3157
+2016-03-31,Personal Care,Shampoo,18386
+2016-03-31,Personal Care,Toothpaste,12147
+2016-03-31,Personal Care,Hand Sanitizer,7601
+2016-03-31,Personal Care,Face Wash,24011
+2016-03-31,Personal Care,Body Lotion,6527
+2016-03-31,Personal Care,Deodorant,24885
+2016-03-31,Home Appliances,Electric Kettle,44168
+2016-03-31,Home Appliances,Microwave Oven,39644
+2016-03-31,Home Appliances,Vacuum Cleaner,38228
+2016-03-31,Home Appliances,Air Purifier,15068
+2016-03-31,Home Appliances,Ceiling Fan,30536
+2016-03-31,Home Appliances,Table Lamp,22703
+2016-04-30,Electronics,Apple iPhone 15,13372
+2016-04-30,Electronics,Samsung Galaxy S24,11577
+2016-04-30,Electronics,Sony WH-1000XM5 Headphones,48527
+2016-04-30,Electronics,Dell XPS 13 Laptop,31856
+2016-04-30,Electronics,Apple Watch Series 9,20621
+2016-04-30,Electronics,Canon EOS R10 Camera,17084
+2016-04-30,Groceries,Organic Bananas,2616
+2016-04-30,Groceries,Whole Milk,1797
+2016-04-30,Groceries,Brown Bread,3614
+2016-04-30,Groceries,Free Range Eggs,1387
+2016-04-30,Groceries,Almond Butter,2313
+2016-04-30,Groceries,Greek Yogurt,3232
+2016-04-30,Stationaries,A4 Notebook,5354
+2016-04-30,Stationaries,Ballpoint Pen,9215
+2016-04-30,Stationaries,Stapler,8008
+2016-04-30,Stationaries,Highlighter Set,7036
+2016-04-30,Stationaries,Sticky Notes,5889
+2016-04-30,Stationaries,Whiteboard Marker,4399
+2016-04-30,Personal Care,Shampoo,9200
+2016-04-30,Personal Care,Toothpaste,14573
+2016-04-30,Personal Care,Hand Sanitizer,7855
+2016-04-30,Personal Care,Face Wash,17308
+2016-04-30,Personal Care,Body Lotion,6049
+2016-04-30,Personal Care,Deodorant,12173
+2016-04-30,Home Appliances,Electric Kettle,19790
+2016-04-30,Home Appliances,Microwave Oven,10450
+2016-04-30,Home Appliances,Vacuum Cleaner,46337
+2016-04-30,Home Appliances,Air Purifier,15864
+2016-04-30,Home Appliances,Ceiling Fan,48004
+2016-04-30,Home Appliances,Table Lamp,38749
+2016-05-31,Electronics,Apple iPhone 15,17521
+2016-05-31,Electronics,Samsung Galaxy S24,12902
+2016-05-31,Electronics,Sony WH-1000XM5 Headphones,12634
+2016-05-31,Electronics,Dell XPS 13 Laptop,15464
+2016-05-31,Electronics,Apple Watch Series 9,17230
+2016-05-31,Electronics,Canon EOS R10 Camera,20053
+2016-05-31,Groceries,Organic Bananas,4948
+2016-05-31,Groceries,Whole Milk,3824
+2016-05-31,Groceries,Brown Bread,3140
+2016-05-31,Groceries,Free Range Eggs,1702
+2016-05-31,Groceries,Almond Butter,1225
+2016-05-31,Groceries,Greek Yogurt,2151
+2016-05-31,Stationaries,A4 Notebook,2100
+2016-05-31,Stationaries,Ballpoint Pen,1799
+2016-05-31,Stationaries,Stapler,5898
+2016-05-31,Stationaries,Highlighter Set,3460
+2016-05-31,Stationaries,Sticky Notes,6433
+2016-05-31,Stationaries,Whiteboard Marker,1400
+2016-05-31,Personal Care,Shampoo,18075
+2016-05-31,Personal Care,Toothpaste,22457
+2016-05-31,Personal Care,Hand Sanitizer,11081
+2016-05-31,Personal Care,Face Wash,22245
+2016-05-31,Personal Care,Body Lotion,3656
+2016-05-31,Personal Care,Deodorant,2611
+2016-05-31,Home Appliances,Electric Kettle,37759
+2016-05-31,Home Appliances,Microwave Oven,25180
+2016-05-31,Home Appliances,Vacuum Cleaner,43059
+2016-05-31,Home Appliances,Air Purifier,31849
+2016-05-31,Home Appliances,Ceiling Fan,35126
+2016-05-31,Home Appliances,Table Lamp,12962
+2016-06-30,Electronics,Apple iPhone 15,46616
+2016-06-30,Electronics,Samsung Galaxy S24,18145
+2016-06-30,Electronics,Sony WH-1000XM5 Headphones,28387
+2016-06-30,Electronics,Dell XPS 13 Laptop,40790
+2016-06-30,Electronics,Apple Watch Series 9,27181
+2016-06-30,Electronics,Canon EOS R10 Camera,21351
+2016-06-30,Groceries,Organic Bananas,1973
+2016-06-30,Groceries,Whole Milk,1334
+2016-06-30,Groceries,Brown Bread,3652
+2016-06-30,Groceries,Free Range Eggs,1193
+2016-06-30,Groceries,Almond Butter,3822
+2016-06-30,Groceries,Greek Yogurt,2838
+2016-06-30,Stationaries,A4 Notebook,1441
+2016-06-30,Stationaries,Ballpoint Pen,2211
+2016-06-30,Stationaries,Stapler,5610
+2016-06-30,Stationaries,Highlighter Set,2436
+2016-06-30,Stationaries,Sticky Notes,1355
+2016-06-30,Stationaries,Whiteboard Marker,1888
+2016-06-30,Personal Care,Shampoo,14098
+2016-06-30,Personal Care,Toothpaste,24201
+2016-06-30,Personal Care,Hand Sanitizer,8766
+2016-06-30,Personal Care,Face Wash,4775
+2016-06-30,Personal Care,Body Lotion,13316
+2016-06-30,Personal Care,Deodorant,14214
+2016-06-30,Home Appliances,Electric Kettle,40491
+2016-06-30,Home Appliances,Microwave Oven,30822
+2016-06-30,Home Appliances,Vacuum Cleaner,9875
+2016-06-30,Home Appliances,Air Purifier,9157
+2016-06-30,Home Appliances,Ceiling Fan,30485
+2016-06-30,Home Appliances,Table Lamp,21973
+2016-07-31,Electronics,Apple iPhone 15,26272
+2016-07-31,Electronics,Samsung Galaxy S24,30747
+2016-07-31,Electronics,Sony WH-1000XM5 Headphones,47415
+2016-07-31,Electronics,Dell XPS 13 Laptop,17020
+2016-07-31,Electronics,Apple Watch Series 9,12495
+2016-07-31,Electronics,Canon EOS R10 Camera,24651
+2016-07-31,Groceries,Organic Bananas,2018
+2016-07-31,Groceries,Whole Milk,3620
+2016-07-31,Groceries,Brown Bread,1603
+2016-07-31,Groceries,Free Range Eggs,4108
+2016-07-31,Groceries,Almond Butter,4418
+2016-07-31,Groceries,Greek Yogurt,1447
+2016-07-31,Stationaries,A4 Notebook,7336
+2016-07-31,Stationaries,Ballpoint Pen,8968
+2016-07-31,Stationaries,Stapler,1256
+2016-07-31,Stationaries,Highlighter Set,1609
+2016-07-31,Stationaries,Sticky Notes,5185
+2016-07-31,Stationaries,Whiteboard Marker,1780
+2016-07-31,Personal Care,Shampoo,15401
+2016-07-31,Personal Care,Toothpaste,3723
+2016-07-31,Personal Care,Hand Sanitizer,11899
+2016-07-31,Personal Care,Face Wash,5274
+2016-07-31,Personal Care,Body Lotion,14348
+2016-07-31,Personal Care,Deodorant,9274
+2016-07-31,Home Appliances,Electric Kettle,25608
+2016-07-31,Home Appliances,Microwave Oven,19540
+2016-07-31,Home Appliances,Vacuum Cleaner,7890
+2016-07-31,Home Appliances,Air Purifier,41226
+2016-07-31,Home Appliances,Ceiling Fan,31702
+2016-07-31,Home Appliances,Table Lamp,42145
+2016-08-31,Electronics,Apple iPhone 15,34820
+2016-08-31,Electronics,Samsung Galaxy S24,10956
+2016-08-31,Electronics,Sony WH-1000XM5 Headphones,39292
+2016-08-31,Electronics,Dell XPS 13 Laptop,47666
+2016-08-31,Electronics,Apple Watch Series 9,14976
+2016-08-31,Electronics,Canon EOS R10 Camera,32276
+2016-08-31,Groceries,Organic Bananas,2758
+2016-08-31,Groceries,Whole Milk,3871
+2016-08-31,Groceries,Brown Bread,3800
+2016-08-31,Groceries,Free Range Eggs,4076
+2016-08-31,Groceries,Almond Butter,4055
+2016-08-31,Groceries,Greek Yogurt,4063
+2016-08-31,Stationaries,A4 Notebook,3308
+2016-08-31,Stationaries,Ballpoint Pen,9306
+2016-08-31,Stationaries,Stapler,3661
+2016-08-31,Stationaries,Highlighter Set,3521
+2016-08-31,Stationaries,Sticky Notes,8440
+2016-08-31,Stationaries,Whiteboard Marker,2909
+2016-08-31,Personal Care,Shampoo,3162
+2016-08-31,Personal Care,Toothpaste,9493
+2016-08-31,Personal Care,Hand Sanitizer,4280
+2016-08-31,Personal Care,Face Wash,11073
+2016-08-31,Personal Care,Body Lotion,9378
+2016-08-31,Personal Care,Deodorant,24605
+2016-08-31,Home Appliances,Electric Kettle,29052
+2016-08-31,Home Appliances,Microwave Oven,31850
+2016-08-31,Home Appliances,Vacuum Cleaner,24158
+2016-08-31,Home Appliances,Air Purifier,13566
+2016-08-31,Home Appliances,Ceiling Fan,27127
+2016-08-31,Home Appliances,Table Lamp,43655
+2016-09-30,Electronics,Apple iPhone 15,17926
+2016-09-30,Electronics,Samsung Galaxy S24,40501
+2016-09-30,Electronics,Sony WH-1000XM5 Headphones,27040
+2016-09-30,Electronics,Dell XPS 13 Laptop,38783
+2016-09-30,Electronics,Apple Watch Series 9,20233
+2016-09-30,Electronics,Canon EOS R10 Camera,38540
+2016-09-30,Groceries,Organic Bananas,4736
+2016-09-30,Groceries,Whole Milk,1072
+2016-09-30,Groceries,Brown Bread,3055
+2016-09-30,Groceries,Free Range Eggs,2303
+2016-09-30,Groceries,Almond Butter,3995
+2016-09-30,Groceries,Greek Yogurt,1539
+2016-09-30,Stationaries,A4 Notebook,4645
+2016-09-30,Stationaries,Ballpoint Pen,9163
+2016-09-30,Stationaries,Stapler,4458
+2016-09-30,Stationaries,Highlighter Set,1964
+2016-09-30,Stationaries,Sticky Notes,2668
+2016-09-30,Stationaries,Whiteboard Marker,2051
+2016-09-30,Personal Care,Shampoo,21755
+2016-09-30,Personal Care,Toothpaste,17457
+2016-09-30,Personal Care,Hand Sanitizer,15633
+2016-09-30,Personal Care,Face Wash,23551
+2016-09-30,Personal Care,Body Lotion,19127
+2016-09-30,Personal Care,Deodorant,19366
+2016-09-30,Home Appliances,Electric Kettle,36593
+2016-09-30,Home Appliances,Microwave Oven,20703
+2016-09-30,Home Appliances,Vacuum Cleaner,25083
+2016-09-30,Home Appliances,Air Purifier,18285
+2016-09-30,Home Appliances,Ceiling Fan,48305
+2016-09-30,Home Appliances,Table Lamp,18717
+2016-10-31,Electronics,Apple iPhone 15,14195
+2016-10-31,Electronics,Samsung Galaxy S24,23095
+2016-10-31,Electronics,Sony WH-1000XM5 Headphones,11756
+2016-10-31,Electronics,Dell XPS 13 Laptop,43542
+2016-10-31,Electronics,Apple Watch Series 9,36764
+2016-10-31,Electronics,Canon EOS R10 Camera,20857
+2016-10-31,Groceries,Organic Bananas,1720
+2016-10-31,Groceries,Whole Milk,4845
+2016-10-31,Groceries,Brown Bread,3706
+2016-10-31,Groceries,Free Range Eggs,4155
+2016-10-31,Groceries,Almond Butter,2552
+2016-10-31,Groceries,Greek Yogurt,1294
+2016-10-31,Stationaries,A4 Notebook,9359
+2016-10-31,Stationaries,Ballpoint Pen,2273
+2016-10-31,Stationaries,Stapler,8673
+2016-10-31,Stationaries,Highlighter Set,5243
+2016-10-31,Stationaries,Sticky Notes,2274
+2016-10-31,Stationaries,Whiteboard Marker,9289
+2016-10-31,Personal Care,Shampoo,22923
+2016-10-31,Personal Care,Toothpaste,22349
+2016-10-31,Personal Care,Hand Sanitizer,13290
+2016-10-31,Personal Care,Face Wash,17486
+2016-10-31,Personal Care,Body Lotion,19395
+2016-10-31,Personal Care,Deodorant,11180
+2016-10-31,Home Appliances,Electric Kettle,15890
+2016-10-31,Home Appliances,Microwave Oven,41828
+2016-10-31,Home Appliances,Vacuum Cleaner,48439
+2016-10-31,Home Appliances,Air Purifier,21416
+2016-10-31,Home Appliances,Ceiling Fan,43213
+2016-10-31,Home Appliances,Table Lamp,16996
+2016-11-30,Electronics,Apple iPhone 15,48147
+2016-11-30,Electronics,Samsung Galaxy S24,23831
+2016-11-30,Electronics,Sony WH-1000XM5 Headphones,10537
+2016-11-30,Electronics,Dell XPS 13 Laptop,47540
+2016-11-30,Electronics,Apple Watch Series 9,21552
+2016-11-30,Electronics,Canon EOS R10 Camera,42213
+2016-11-30,Groceries,Organic Bananas,2275
+2016-11-30,Groceries,Whole Milk,4841
+2016-11-30,Groceries,Brown Bread,2763
+2016-11-30,Groceries,Free Range Eggs,2418
+2016-11-30,Groceries,Almond Butter,1064
+2016-11-30,Groceries,Greek Yogurt,2802
+2016-11-30,Stationaries,A4 Notebook,4432
+2016-11-30,Stationaries,Ballpoint Pen,5928
+2016-11-30,Stationaries,Stapler,2332
+2016-11-30,Stationaries,Highlighter Set,8021
+2016-11-30,Stationaries,Sticky Notes,7127
+2016-11-30,Stationaries,Whiteboard Marker,7233
+2016-11-30,Personal Care,Shampoo,8466
+2016-11-30,Personal Care,Toothpaste,24919
+2016-11-30,Personal Care,Hand Sanitizer,24457
+2016-11-30,Personal Care,Face Wash,6957
+2016-11-30,Personal Care,Body Lotion,9291
+2016-11-30,Personal Care,Deodorant,9720
+2016-11-30,Home Appliances,Electric Kettle,44974
+2016-11-30,Home Appliances,Microwave Oven,5518
+2016-11-30,Home Appliances,Vacuum Cleaner,19446
+2016-11-30,Home Appliances,Air Purifier,22717
+2016-11-30,Home Appliances,Ceiling Fan,42586
+2016-11-30,Home Appliances,Table Lamp,24629
+2016-12-31,Electronics,Apple iPhone 15,14223
+2016-12-31,Electronics,Samsung Galaxy S24,17013
+2016-12-31,Electronics,Sony WH-1000XM5 Headphones,42633
+2016-12-31,Electronics,Dell XPS 13 Laptop,32607
+2016-12-31,Electronics,Apple Watch Series 9,17816
+2016-12-31,Electronics,Canon EOS R10 Camera,17205
+2016-12-31,Groceries,Organic Bananas,3538
+2016-12-31,Groceries,Whole Milk,4517
+2016-12-31,Groceries,Brown Bread,4878
+2016-12-31,Groceries,Free Range Eggs,2246
+2016-12-31,Groceries,Almond Butter,4817
+2016-12-31,Groceries,Greek Yogurt,2266
+2016-12-31,Stationaries,A4 Notebook,4254
+2016-12-31,Stationaries,Ballpoint Pen,1877
+2016-12-31,Stationaries,Stapler,1593
+2016-12-31,Stationaries,Highlighter Set,3725
+2016-12-31,Stationaries,Sticky Notes,2124
+2016-12-31,Stationaries,Whiteboard Marker,8641
+2016-12-31,Personal Care,Shampoo,12125
+2016-12-31,Personal Care,Toothpaste,22602
+2016-12-31,Personal Care,Hand Sanitizer,9134
+2016-12-31,Personal Care,Face Wash,3547
+2016-12-31,Personal Care,Body Lotion,10966
+2016-12-31,Personal Care,Deodorant,3291
+2016-12-31,Home Appliances,Electric Kettle,47272
+2016-12-31,Home Appliances,Microwave Oven,48839
+2016-12-31,Home Appliances,Vacuum Cleaner,36948
+2016-12-31,Home Appliances,Air Purifier,11031
+2016-12-31,Home Appliances,Ceiling Fan,16985
+2016-12-31,Home Appliances,Table Lamp,25246
+2017-01-31,Electronics,Apple iPhone 15,15138
+2017-01-31,Electronics,Samsung Galaxy S24,32827
+2017-01-31,Electronics,Sony WH-1000XM5 Headphones,44415
+2017-01-31,Electronics,Dell XPS 13 Laptop,39809
+2017-01-31,Electronics,Apple Watch Series 9,19022
+2017-01-31,Electronics,Canon EOS R10 Camera,47644
+2017-01-31,Groceries,Organic Bananas,4085
+2017-01-31,Groceries,Whole Milk,1417
+2017-01-31,Groceries,Brown Bread,2051
+2017-01-31,Groceries,Free Range Eggs,4341
+2017-01-31,Groceries,Almond Butter,2709
+2017-01-31,Groceries,Greek Yogurt,2998
+2017-01-31,Stationaries,A4 Notebook,4587
+2017-01-31,Stationaries,Ballpoint Pen,5712
+2017-01-31,Stationaries,Stapler,4783
+2017-01-31,Stationaries,Highlighter Set,3421
+2017-01-31,Stationaries,Sticky Notes,8659
+2017-01-31,Stationaries,Whiteboard Marker,8389
+2017-01-31,Personal Care,Shampoo,5570
+2017-01-31,Personal Care,Toothpaste,15925
+2017-01-31,Personal Care,Hand Sanitizer,15855
+2017-01-31,Personal Care,Face Wash,10499
+2017-01-31,Personal Care,Body Lotion,11335
+2017-01-31,Personal Care,Deodorant,16934
+2017-01-31,Home Appliances,Electric Kettle,5269
+2017-01-31,Home Appliances,Microwave Oven,46513
+2017-01-31,Home Appliances,Vacuum Cleaner,45190
+2017-01-31,Home Appliances,Air Purifier,16330
+2017-01-31,Home Appliances,Ceiling Fan,11186
+2017-01-31,Home Appliances,Table Lamp,21203
+2017-02-28,Electronics,Apple iPhone 15,46200
+2017-02-28,Electronics,Samsung Galaxy S24,34019
+2017-02-28,Electronics,Sony WH-1000XM5 Headphones,34216
+2017-02-28,Electronics,Dell XPS 13 Laptop,12239
+2017-02-28,Electronics,Apple Watch Series 9,17241
+2017-02-28,Electronics,Canon EOS R10 Camera,26169
+2017-02-28,Groceries,Organic Bananas,3148
+2017-02-28,Groceries,Whole Milk,1425
+2017-02-28,Groceries,Brown Bread,3265
+2017-02-28,Groceries,Free Range Eggs,4270
+2017-02-28,Groceries,Almond Butter,1678
+2017-02-28,Groceries,Greek Yogurt,2132
+2017-02-28,Stationaries,A4 Notebook,5078
+2017-02-28,Stationaries,Ballpoint Pen,3554
+2017-02-28,Stationaries,Stapler,4375
+2017-02-28,Stationaries,Highlighter Set,6515
+2017-02-28,Stationaries,Sticky Notes,1751
+2017-02-28,Stationaries,Whiteboard Marker,7679
+2017-02-28,Personal Care,Shampoo,23052
+2017-02-28,Personal Care,Toothpaste,11580
+2017-02-28,Personal Care,Hand Sanitizer,15280
+2017-02-28,Personal Care,Face Wash,16611
+2017-02-28,Personal Care,Body Lotion,7698
+2017-02-28,Personal Care,Deodorant,6714
+2017-02-28,Home Appliances,Electric Kettle,43844
+2017-02-28,Home Appliances,Microwave Oven,6601
+2017-02-28,Home Appliances,Vacuum Cleaner,48072
+2017-02-28,Home Appliances,Air Purifier,11043
+2017-02-28,Home Appliances,Ceiling Fan,7185
+2017-02-28,Home Appliances,Table Lamp,27966
+2017-03-31,Electronics,Apple iPhone 15,37077
+2017-03-31,Electronics,Samsung Galaxy S24,49975
+2017-03-31,Electronics,Sony WH-1000XM5 Headphones,29864
+2017-03-31,Electronics,Dell XPS 13 Laptop,31289
+2017-03-31,Electronics,Apple Watch Series 9,26968
+2017-03-31,Electronics,Canon EOS R10 Camera,35692
+2017-03-31,Groceries,Organic Bananas,2979
+2017-03-31,Groceries,Whole Milk,1759
+2017-03-31,Groceries,Brown Bread,2754
+2017-03-31,Groceries,Free Range Eggs,2119
+2017-03-31,Groceries,Almond Butter,2311
+2017-03-31,Groceries,Greek Yogurt,1781
+2017-03-31,Stationaries,A4 Notebook,5635
+2017-03-31,Stationaries,Ballpoint Pen,3061
+2017-03-31,Stationaries,Stapler,7221
+2017-03-31,Stationaries,Highlighter Set,3784
+2017-03-31,Stationaries,Sticky Notes,2549
+2017-03-31,Stationaries,Whiteboard Marker,6192
+2017-03-31,Personal Care,Shampoo,19442
+2017-03-31,Personal Care,Toothpaste,14320
+2017-03-31,Personal Care,Hand Sanitizer,8900
+2017-03-31,Personal Care,Face Wash,24492
+2017-03-31,Personal Care,Body Lotion,8732
+2017-03-31,Personal Care,Deodorant,8238
+2017-03-31,Home Appliances,Electric Kettle,18679
+2017-03-31,Home Appliances,Microwave Oven,22955
+2017-03-31,Home Appliances,Vacuum Cleaner,14401
+2017-03-31,Home Appliances,Air Purifier,47133
+2017-03-31,Home Appliances,Ceiling Fan,17442
+2017-03-31,Home Appliances,Table Lamp,20245
+2017-04-30,Electronics,Apple iPhone 15,31213
+2017-04-30,Electronics,Samsung Galaxy S24,16553
+2017-04-30,Electronics,Sony WH-1000XM5 Headphones,29705
+2017-04-30,Electronics,Dell XPS 13 Laptop,19966
+2017-04-30,Electronics,Apple Watch Series 9,35172
+2017-04-30,Electronics,Canon EOS R10 Camera,21842
+2017-04-30,Groceries,Organic Bananas,1725
+2017-04-30,Groceries,Whole Milk,1210
+2017-04-30,Groceries,Brown Bread,2716
+2017-04-30,Groceries,Free Range Eggs,4155
+2017-04-30,Groceries,Almond Butter,3745
+2017-04-30,Groceries,Greek Yogurt,3039
+2017-04-30,Stationaries,A4 Notebook,7370
+2017-04-30,Stationaries,Ballpoint Pen,8032
+2017-04-30,Stationaries,Stapler,5351
+2017-04-30,Stationaries,Highlighter Set,9140
+2017-04-30,Stationaries,Sticky Notes,3509
+2017-04-30,Stationaries,Whiteboard Marker,6430
+2017-04-30,Personal Care,Shampoo,22934
+2017-04-30,Personal Care,Toothpaste,7331
+2017-04-30,Personal Care,Hand Sanitizer,13880
+2017-04-30,Personal Care,Face Wash,4459
+2017-04-30,Personal Care,Body Lotion,23105
+2017-04-30,Personal Care,Deodorant,16454
+2017-04-30,Home Appliances,Electric Kettle,34037
+2017-04-30,Home Appliances,Microwave Oven,40436
+2017-04-30,Home Appliances,Vacuum Cleaner,31994
+2017-04-30,Home Appliances,Air Purifier,48329
+2017-04-30,Home Appliances,Ceiling Fan,31822
+2017-04-30,Home Appliances,Table Lamp,43079
+2017-05-31,Electronics,Apple iPhone 15,41346
+2017-05-31,Electronics,Samsung Galaxy S24,38971
+2017-05-31,Electronics,Sony WH-1000XM5 Headphones,27545
+2017-05-31,Electronics,Dell XPS 13 Laptop,18633
+2017-05-31,Electronics,Apple Watch Series 9,34371
+2017-05-31,Electronics,Canon EOS R10 Camera,26708
+2017-05-31,Groceries,Organic Bananas,4982
+2017-05-31,Groceries,Whole Milk,4702
+2017-05-31,Groceries,Brown Bread,2389
+2017-05-31,Groceries,Free Range Eggs,2589
+2017-05-31,Groceries,Almond Butter,2045
+2017-05-31,Groceries,Greek Yogurt,2741
+2017-05-31,Stationaries,A4 Notebook,1674
+2017-05-31,Stationaries,Ballpoint Pen,2923
+2017-05-31,Stationaries,Stapler,3365
+2017-05-31,Stationaries,Highlighter Set,8320
+2017-05-31,Stationaries,Sticky Notes,3169
+2017-05-31,Stationaries,Whiteboard Marker,1714
+2017-05-31,Personal Care,Shampoo,16931
+2017-05-31,Personal Care,Toothpaste,4309
+2017-05-31,Personal Care,Hand Sanitizer,13372
+2017-05-31,Personal Care,Face Wash,8324
+2017-05-31,Personal Care,Body Lotion,4784
+2017-05-31,Personal Care,Deodorant,21583
+2017-05-31,Home Appliances,Electric Kettle,6721
+2017-05-31,Home Appliances,Microwave Oven,38610
+2017-05-31,Home Appliances,Vacuum Cleaner,20709
+2017-05-31,Home Appliances,Air Purifier,12459
+2017-05-31,Home Appliances,Ceiling Fan,40021
+2017-05-31,Home Appliances,Table Lamp,34279
+2017-06-30,Electronics,Apple iPhone 15,37034
+2017-06-30,Electronics,Samsung Galaxy S24,34168
+2017-06-30,Electronics,Sony WH-1000XM5 Headphones,19233
+2017-06-30,Electronics,Dell XPS 13 Laptop,41151
+2017-06-30,Electronics,Apple Watch Series 9,10352
+2017-06-30,Electronics,Canon EOS R10 Camera,20810
+2017-06-30,Groceries,Organic Bananas,3898
+2017-06-30,Groceries,Whole Milk,4390
+2017-06-30,Groceries,Brown Bread,2048
+2017-06-30,Groceries,Free Range Eggs,4650
+2017-06-30,Groceries,Almond Butter,2734
+2017-06-30,Groceries,Greek Yogurt,2284
+2017-06-30,Stationaries,A4 Notebook,3379
+2017-06-30,Stationaries,Ballpoint Pen,2132
+2017-06-30,Stationaries,Stapler,5315
+2017-06-30,Stationaries,Highlighter Set,5367
+2017-06-30,Stationaries,Sticky Notes,5800
+2017-06-30,Stationaries,Whiteboard Marker,1196
+2017-06-30,Personal Care,Shampoo,6186
+2017-06-30,Personal Care,Toothpaste,17684
+2017-06-30,Personal Care,Hand Sanitizer,6937
+2017-06-30,Personal Care,Face Wash,4861
+2017-06-30,Personal Care,Body Lotion,21980
+2017-06-30,Personal Care,Deodorant,18919
+2017-06-30,Home Appliances,Electric Kettle,9627
+2017-06-30,Home Appliances,Microwave Oven,48509
+2017-06-30,Home Appliances,Vacuum Cleaner,22468
+2017-06-30,Home Appliances,Air Purifier,7935
+2017-06-30,Home Appliances,Ceiling Fan,42827
+2017-06-30,Home Appliances,Table Lamp,44456
+2017-07-31,Electronics,Apple iPhone 15,30751
+2017-07-31,Electronics,Samsung Galaxy S24,25928
+2017-07-31,Electronics,Sony WH-1000XM5 Headphones,22333
+2017-07-31,Electronics,Dell XPS 13 Laptop,26026
+2017-07-31,Electronics,Apple Watch Series 9,43957
+2017-07-31,Electronics,Canon EOS R10 Camera,29041
+2017-07-31,Groceries,Organic Bananas,3428
+2017-07-31,Groceries,Whole Milk,1146
+2017-07-31,Groceries,Brown Bread,4883
+2017-07-31,Groceries,Free Range Eggs,4183
+2017-07-31,Groceries,Almond Butter,3005
+2017-07-31,Groceries,Greek Yogurt,1806
+2017-07-31,Stationaries,A4 Notebook,7688
+2017-07-31,Stationaries,Ballpoint Pen,6356
+2017-07-31,Stationaries,Stapler,2474
+2017-07-31,Stationaries,Highlighter Set,3125
+2017-07-31,Stationaries,Sticky Notes,7013
+2017-07-31,Stationaries,Whiteboard Marker,9274
+2017-07-31,Personal Care,Shampoo,12936
+2017-07-31,Personal Care,Toothpaste,20858
+2017-07-31,Personal Care,Hand Sanitizer,23248
+2017-07-31,Personal Care,Face Wash,16821
+2017-07-31,Personal Care,Body Lotion,16004
+2017-07-31,Personal Care,Deodorant,7458
+2017-07-31,Home Appliances,Electric Kettle,41717
+2017-07-31,Home Appliances,Microwave Oven,27978
+2017-07-31,Home Appliances,Vacuum Cleaner,21915
+2017-07-31,Home Appliances,Air Purifier,19082
+2017-07-31,Home Appliances,Ceiling Fan,25511
+2017-07-31,Home Appliances,Table Lamp,23113
+2017-08-31,Electronics,Apple iPhone 15,34361
+2017-08-31,Electronics,Samsung Galaxy S24,31560
+2017-08-31,Electronics,Sony WH-1000XM5 Headphones,21909
+2017-08-31,Electronics,Dell XPS 13 Laptop,22953
+2017-08-31,Electronics,Apple Watch Series 9,38207
+2017-08-31,Electronics,Canon EOS R10 Camera,20186
+2017-08-31,Groceries,Organic Bananas,1179
+2017-08-31,Groceries,Whole Milk,2869
+2017-08-31,Groceries,Brown Bread,2651
+2017-08-31,Groceries,Free Range Eggs,4849
+2017-08-31,Groceries,Almond Butter,2226
+2017-08-31,Groceries,Greek Yogurt,3188
+2017-08-31,Stationaries,A4 Notebook,6221
+2017-08-31,Stationaries,Ballpoint Pen,9363
+2017-08-31,Stationaries,Stapler,3500
+2017-08-31,Stationaries,Highlighter Set,4247
+2017-08-31,Stationaries,Sticky Notes,2188
+2017-08-31,Stationaries,Whiteboard Marker,7957
+2017-08-31,Personal Care,Shampoo,22856
+2017-08-31,Personal Care,Toothpaste,11516
+2017-08-31,Personal Care,Hand Sanitizer,12661
+2017-08-31,Personal Care,Face Wash,23925
+2017-08-31,Personal Care,Body Lotion,21984
+2017-08-31,Personal Care,Deodorant,5355
+2017-08-31,Home Appliances,Electric Kettle,17294
+2017-08-31,Home Appliances,Microwave Oven,28827
+2017-08-31,Home Appliances,Vacuum Cleaner,32099
+2017-08-31,Home Appliances,Air Purifier,15529
+2017-08-31,Home Appliances,Ceiling Fan,12108
+2017-08-31,Home Appliances,Table Lamp,42474
+2017-09-30,Electronics,Apple iPhone 15,39093
+2017-09-30,Electronics,Samsung Galaxy S24,49848
+2017-09-30,Electronics,Sony WH-1000XM5 Headphones,38317
+2017-09-30,Electronics,Dell XPS 13 Laptop,23385
+2017-09-30,Electronics,Apple Watch Series 9,48198
+2017-09-30,Electronics,Canon EOS R10 Camera,21672
+2017-09-30,Groceries,Organic Bananas,2757
+2017-09-30,Groceries,Whole Milk,3235
+2017-09-30,Groceries,Brown Bread,1530
+2017-09-30,Groceries,Free Range Eggs,2010
+2017-09-30,Groceries,Almond Butter,3704
+2017-09-30,Groceries,Greek Yogurt,3708
+2017-09-30,Stationaries,A4 Notebook,9082
+2017-09-30,Stationaries,Ballpoint Pen,7137
+2017-09-30,Stationaries,Stapler,6485
+2017-09-30,Stationaries,Highlighter Set,7217
+2017-09-30,Stationaries,Sticky Notes,1575
+2017-09-30,Stationaries,Whiteboard Marker,9908
+2017-09-30,Personal Care,Shampoo,24216
+2017-09-30,Personal Care,Toothpaste,17963
+2017-09-30,Personal Care,Hand Sanitizer,5164
+2017-09-30,Personal Care,Face Wash,12391
+2017-09-30,Personal Care,Body Lotion,19005
+2017-09-30,Personal Care,Deodorant,23468
+2017-09-30,Home Appliances,Electric Kettle,23799
+2017-09-30,Home Appliances,Microwave Oven,26603
+2017-09-30,Home Appliances,Vacuum Cleaner,32416
+2017-09-30,Home Appliances,Air Purifier,15053
+2017-09-30,Home Appliances,Ceiling Fan,37068
+2017-09-30,Home Appliances,Table Lamp,5895
+2017-10-31,Electronics,Apple iPhone 15,40558
+2017-10-31,Electronics,Samsung Galaxy S24,48469
+2017-10-31,Electronics,Sony WH-1000XM5 Headphones,42865
+2017-10-31,Electronics,Dell XPS 13 Laptop,11088
+2017-10-31,Electronics,Apple Watch Series 9,34945
+2017-10-31,Electronics,Canon EOS R10 Camera,43931
+2017-10-31,Groceries,Organic Bananas,1428
+2017-10-31,Groceries,Whole Milk,3452
+2017-10-31,Groceries,Brown Bread,1080
+2017-10-31,Groceries,Free Range Eggs,4821
+2017-10-31,Groceries,Almond Butter,2862
+2017-10-31,Groceries,Greek Yogurt,4927
+2017-10-31,Stationaries,A4 Notebook,1927
+2017-10-31,Stationaries,Ballpoint Pen,6173
+2017-10-31,Stationaries,Stapler,9541
+2017-10-31,Stationaries,Highlighter Set,7240
+2017-10-31,Stationaries,Sticky Notes,3502
+2017-10-31,Stationaries,Whiteboard Marker,1764
+2017-10-31,Personal Care,Shampoo,8980
+2017-10-31,Personal Care,Toothpaste,17649
+2017-10-31,Personal Care,Hand Sanitizer,2159
+2017-10-31,Personal Care,Face Wash,3888
+2017-10-31,Personal Care,Body Lotion,12402
+2017-10-31,Personal Care,Deodorant,24904
+2017-10-31,Home Appliances,Electric Kettle,45712
+2017-10-31,Home Appliances,Microwave Oven,11138
+2017-10-31,Home Appliances,Vacuum Cleaner,9080
+2017-10-31,Home Appliances,Air Purifier,13920
+2017-10-31,Home Appliances,Ceiling Fan,36953
+2017-10-31,Home Appliances,Table Lamp,23130
+2017-11-30,Electronics,Apple iPhone 15,47703
+2017-11-30,Electronics,Samsung Galaxy S24,43174
+2017-11-30,Electronics,Sony WH-1000XM5 Headphones,12269
+2017-11-30,Electronics,Dell XPS 13 Laptop,42352
+2017-11-30,Electronics,Apple Watch Series 9,18062
+2017-11-30,Electronics,Canon EOS R10 Camera,27361
+2017-11-30,Groceries,Organic Bananas,2396
+2017-11-30,Groceries,Whole Milk,2463
+2017-11-30,Groceries,Brown Bread,4585
+2017-11-30,Groceries,Free Range Eggs,3933
+2017-11-30,Groceries,Almond Butter,2319
+2017-11-30,Groceries,Greek Yogurt,3345
+2017-11-30,Stationaries,A4 Notebook,2056
+2017-11-30,Stationaries,Ballpoint Pen,3509
+2017-11-30,Stationaries,Stapler,9507
+2017-11-30,Stationaries,Highlighter Set,7676
+2017-11-30,Stationaries,Sticky Notes,5685
+2017-11-30,Stationaries,Whiteboard Marker,4481
+2017-11-30,Personal Care,Shampoo,17040
+2017-11-30,Personal Care,Toothpaste,10721
+2017-11-30,Personal Care,Hand Sanitizer,21585
+2017-11-30,Personal Care,Face Wash,3031
+2017-11-30,Personal Care,Body Lotion,19939
+2017-11-30,Personal Care,Deodorant,11044
+2017-11-30,Home Appliances,Electric Kettle,43839
+2017-11-30,Home Appliances,Microwave Oven,10689
+2017-11-30,Home Appliances,Vacuum Cleaner,6330
+2017-11-30,Home Appliances,Air Purifier,18471
+2017-11-30,Home Appliances,Ceiling Fan,48446
+2017-11-30,Home Appliances,Table Lamp,25563
+2017-12-31,Electronics,Apple iPhone 15,31335
+2017-12-31,Electronics,Samsung Galaxy S24,15192
+2017-12-31,Electronics,Sony WH-1000XM5 Headphones,30969
+2017-12-31,Electronics,Dell XPS 13 Laptop,48933
+2017-12-31,Electronics,Apple Watch Series 9,14879
+2017-12-31,Electronics,Canon EOS R10 Camera,30718
+2017-12-31,Groceries,Organic Bananas,3985
+2017-12-31,Groceries,Whole Milk,1619
+2017-12-31,Groceries,Brown Bread,1152
+2017-12-31,Groceries,Free Range Eggs,4106
+2017-12-31,Groceries,Almond Butter,2567
+2017-12-31,Groceries,Greek Yogurt,1713
+2017-12-31,Stationaries,A4 Notebook,1429
+2017-12-31,Stationaries,Ballpoint Pen,5327
+2017-12-31,Stationaries,Stapler,1489
+2017-12-31,Stationaries,Highlighter Set,1400
+2017-12-31,Stationaries,Sticky Notes,8048
+2017-12-31,Stationaries,Whiteboard Marker,5230
+2017-12-31,Personal Care,Shampoo,17331
+2017-12-31,Personal Care,Toothpaste,23118
+2017-12-31,Personal Care,Hand Sanitizer,8279
+2017-12-31,Personal Care,Face Wash,14607
+2017-12-31,Personal Care,Body Lotion,9300
+2017-12-31,Personal Care,Deodorant,8882
+2017-12-31,Home Appliances,Electric Kettle,10540
+2017-12-31,Home Appliances,Microwave Oven,47222
+2017-12-31,Home Appliances,Vacuum Cleaner,39180
+2017-12-31,Home Appliances,Air Purifier,34819
+2017-12-31,Home Appliances,Ceiling Fan,6734
+2017-12-31,Home Appliances,Table Lamp,10721
+2018-01-31,Electronics,Apple iPhone 15,34246
+2018-01-31,Electronics,Samsung Galaxy S24,44742
+2018-01-31,Electronics,Sony WH-1000XM5 Headphones,17980
+2018-01-31,Electronics,Dell XPS 13 Laptop,26964
+2018-01-31,Electronics,Apple Watch Series 9,25627
+2018-01-31,Electronics,Canon EOS R10 Camera,39159
+2018-01-31,Groceries,Organic Bananas,3737
+2018-01-31,Groceries,Whole Milk,1807
+2018-01-31,Groceries,Brown Bread,4285
+2018-01-31,Groceries,Free Range Eggs,4841
+2018-01-31,Groceries,Almond Butter,3731
+2018-01-31,Groceries,Greek Yogurt,1323
+2018-01-31,Stationaries,A4 Notebook,6801
+2018-01-31,Stationaries,Ballpoint Pen,4214
+2018-01-31,Stationaries,Stapler,1203
+2018-01-31,Stationaries,Highlighter Set,7332
+2018-01-31,Stationaries,Sticky Notes,6456
+2018-01-31,Stationaries,Whiteboard Marker,7921
+2018-01-31,Personal Care,Shampoo,13158
+2018-01-31,Personal Care,Toothpaste,9140
+2018-01-31,Personal Care,Hand Sanitizer,21696
+2018-01-31,Personal Care,Face Wash,13820
+2018-01-31,Personal Care,Body Lotion,15369
+2018-01-31,Personal Care,Deodorant,4492
+2018-01-31,Home Appliances,Electric Kettle,21262
+2018-01-31,Home Appliances,Microwave Oven,6590
+2018-01-31,Home Appliances,Vacuum Cleaner,25752
+2018-01-31,Home Appliances,Air Purifier,24846
+2018-01-31,Home Appliances,Ceiling Fan,38200
+2018-01-31,Home Appliances,Table Lamp,27698
+2018-02-28,Electronics,Apple iPhone 15,15255
+2018-02-28,Electronics,Samsung Galaxy S24,19772
+2018-02-28,Electronics,Sony WH-1000XM5 Headphones,37263
+2018-02-28,Electronics,Dell XPS 13 Laptop,44602
+2018-02-28,Electronics,Apple Watch Series 9,15340
+2018-02-28,Electronics,Canon EOS R10 Camera,46372
+2018-02-28,Groceries,Organic Bananas,1749
+2018-02-28,Groceries,Whole Milk,2554
+2018-02-28,Groceries,Brown Bread,4678
+2018-02-28,Groceries,Free Range Eggs,2214
+2018-02-28,Groceries,Almond Butter,3414
+2018-02-28,Groceries,Greek Yogurt,4258
+2018-02-28,Stationaries,A4 Notebook,9387
+2018-02-28,Stationaries,Ballpoint Pen,9258
+2018-02-28,Stationaries,Stapler,1468
+2018-02-28,Stationaries,Highlighter Set,7864
+2018-02-28,Stationaries,Sticky Notes,7844
+2018-02-28,Stationaries,Whiteboard Marker,4840
+2018-02-28,Personal Care,Shampoo,18974
+2018-02-28,Personal Care,Toothpaste,22375
+2018-02-28,Personal Care,Hand Sanitizer,6097
+2018-02-28,Personal Care,Face Wash,8426
+2018-02-28,Personal Care,Body Lotion,13871
+2018-02-28,Personal Care,Deodorant,22102
+2018-02-28,Home Appliances,Electric Kettle,22633
+2018-02-28,Home Appliances,Microwave Oven,8873
+2018-02-28,Home Appliances,Vacuum Cleaner,44593
+2018-02-28,Home Appliances,Air Purifier,31643
+2018-02-28,Home Appliances,Ceiling Fan,31247
+2018-02-28,Home Appliances,Table Lamp,7504
+2018-03-31,Electronics,Apple iPhone 15,35074
+2018-03-31,Electronics,Samsung Galaxy S24,25016
+2018-03-31,Electronics,Sony WH-1000XM5 Headphones,22399
+2018-03-31,Electronics,Dell XPS 13 Laptop,41496
+2018-03-31,Electronics,Apple Watch Series 9,23542
+2018-03-31,Electronics,Canon EOS R10 Camera,21547
+2018-03-31,Groceries,Organic Bananas,4749
+2018-03-31,Groceries,Whole Milk,4851
+2018-03-31,Groceries,Brown Bread,1038
+2018-03-31,Groceries,Free Range Eggs,1329
+2018-03-31,Groceries,Almond Butter,4064
+2018-03-31,Groceries,Greek Yogurt,1180
+2018-03-31,Stationaries,A4 Notebook,1575
+2018-03-31,Stationaries,Ballpoint Pen,7184
+2018-03-31,Stationaries,Stapler,5153
+2018-03-31,Stationaries,Highlighter Set,5105
+2018-03-31,Stationaries,Sticky Notes,5920
+2018-03-31,Stationaries,Whiteboard Marker,3361
+2018-03-31,Personal Care,Shampoo,19157
+2018-03-31,Personal Care,Toothpaste,4426
+2018-03-31,Personal Care,Hand Sanitizer,17196
+2018-03-31,Personal Care,Face Wash,9517
+2018-03-31,Personal Care,Body Lotion,21369
+2018-03-31,Personal Care,Deodorant,3101
+2018-03-31,Home Appliances,Electric Kettle,35395
+2018-03-31,Home Appliances,Microwave Oven,44634
+2018-03-31,Home Appliances,Vacuum Cleaner,27399
+2018-03-31,Home Appliances,Air Purifier,22046
+2018-03-31,Home Appliances,Ceiling Fan,29327
+2018-03-31,Home Appliances,Table Lamp,22661
+2018-04-30,Electronics,Apple iPhone 15,20208
+2018-04-30,Electronics,Samsung Galaxy S24,47042
+2018-04-30,Electronics,Sony WH-1000XM5 Headphones,13236
+2018-04-30,Electronics,Dell XPS 13 Laptop,46148
+2018-04-30,Electronics,Apple Watch Series 9,12185
+2018-04-30,Electronics,Canon EOS R10 Camera,18049
+2018-04-30,Groceries,Organic Bananas,1002
+2018-04-30,Groceries,Whole Milk,4594
+2018-04-30,Groceries,Brown Bread,4288
+2018-04-30,Groceries,Free Range Eggs,4683
+2018-04-30,Groceries,Almond Butter,1341
+2018-04-30,Groceries,Greek Yogurt,1819
+2018-04-30,Stationaries,A4 Notebook,5616
+2018-04-30,Stationaries,Ballpoint Pen,3041
+2018-04-30,Stationaries,Stapler,9232
+2018-04-30,Stationaries,Highlighter Set,1405
+2018-04-30,Stationaries,Sticky Notes,6921
+2018-04-30,Stationaries,Whiteboard Marker,4520
+2018-04-30,Personal Care,Shampoo,23607
+2018-04-30,Personal Care,Toothpaste,22275
+2018-04-30,Personal Care,Hand Sanitizer,20090
+2018-04-30,Personal Care,Face Wash,7246
+2018-04-30,Personal Care,Body Lotion,19741
+2018-04-30,Personal Care,Deodorant,22749
+2018-04-30,Home Appliances,Electric Kettle,14062
+2018-04-30,Home Appliances,Microwave Oven,49071
+2018-04-30,Home Appliances,Vacuum Cleaner,40276
+2018-04-30,Home Appliances,Air Purifier,10631
+2018-04-30,Home Appliances,Ceiling Fan,19543
+2018-04-30,Home Appliances,Table Lamp,15254
+2018-05-31,Electronics,Apple iPhone 15,38048
+2018-05-31,Electronics,Samsung Galaxy S24,29705
+2018-05-31,Electronics,Sony WH-1000XM5 Headphones,26265
+2018-05-31,Electronics,Dell XPS 13 Laptop,40720
+2018-05-31,Electronics,Apple Watch Series 9,17332
+2018-05-31,Electronics,Canon EOS R10 Camera,11086
+2018-05-31,Groceries,Organic Bananas,4157
+2018-05-31,Groceries,Whole Milk,3091
+2018-05-31,Groceries,Brown Bread,2925
+2018-05-31,Groceries,Free Range Eggs,1413
+2018-05-31,Groceries,Almond Butter,1274
+2018-05-31,Groceries,Greek Yogurt,2265
+2018-05-31,Stationaries,A4 Notebook,7604
+2018-05-31,Stationaries,Ballpoint Pen,5512
+2018-05-31,Stationaries,Stapler,1833
+2018-05-31,Stationaries,Highlighter Set,6616
+2018-05-31,Stationaries,Sticky Notes,1224
+2018-05-31,Stationaries,Whiteboard Marker,6437
+2018-05-31,Personal Care,Shampoo,22893
+2018-05-31,Personal Care,Toothpaste,18204
+2018-05-31,Personal Care,Hand Sanitizer,13123
+2018-05-31,Personal Care,Face Wash,19642
+2018-05-31,Personal Care,Body Lotion,24192
+2018-05-31,Personal Care,Deodorant,9241
+2018-05-31,Home Appliances,Electric Kettle,24690
+2018-05-31,Home Appliances,Microwave Oven,18851
+2018-05-31,Home Appliances,Vacuum Cleaner,21537
+2018-05-31,Home Appliances,Air Purifier,34411
+2018-05-31,Home Appliances,Ceiling Fan,34859
+2018-05-31,Home Appliances,Table Lamp,30320
+2018-06-30,Electronics,Apple iPhone 15,10731
+2018-06-30,Electronics,Samsung Galaxy S24,49876
+2018-06-30,Electronics,Sony WH-1000XM5 Headphones,45918
+2018-06-30,Electronics,Dell XPS 13 Laptop,41608
+2018-06-30,Electronics,Apple Watch Series 9,21910
+2018-06-30,Electronics,Canon EOS R10 Camera,48860
+2018-06-30,Groceries,Organic Bananas,4020
+2018-06-30,Groceries,Whole Milk,2264
+2018-06-30,Groceries,Brown Bread,4344
+2018-06-30,Groceries,Free Range Eggs,3553
+2018-06-30,Groceries,Almond Butter,1396
+2018-06-30,Groceries,Greek Yogurt,2101
+2018-06-30,Stationaries,A4 Notebook,6890
+2018-06-30,Stationaries,Ballpoint Pen,4532
+2018-06-30,Stationaries,Stapler,7439
+2018-06-30,Stationaries,Highlighter Set,3305
+2018-06-30,Stationaries,Sticky Notes,3779
+2018-06-30,Stationaries,Whiteboard Marker,6461
+2018-06-30,Personal Care,Shampoo,7856
+2018-06-30,Personal Care,Toothpaste,9299
+2018-06-30,Personal Care,Hand Sanitizer,19705
+2018-06-30,Personal Care,Face Wash,2123
+2018-06-30,Personal Care,Body Lotion,8939
+2018-06-30,Personal Care,Deodorant,18727
+2018-06-30,Home Appliances,Electric Kettle,34363
+2018-06-30,Home Appliances,Microwave Oven,48664
+2018-06-30,Home Appliances,Vacuum Cleaner,6281
+2018-06-30,Home Appliances,Air Purifier,31060
+2018-06-30,Home Appliances,Ceiling Fan,5643
+2018-06-30,Home Appliances,Table Lamp,40615
+2018-07-31,Electronics,Apple iPhone 15,46875
+2018-07-31,Electronics,Samsung Galaxy S24,26907
+2018-07-31,Electronics,Sony WH-1000XM5 Headphones,22238
+2018-07-31,Electronics,Dell XPS 13 Laptop,24742
+2018-07-31,Electronics,Apple Watch Series 9,34378
+2018-07-31,Electronics,Canon EOS R10 Camera,48360
+2018-07-31,Groceries,Organic Bananas,3708
+2018-07-31,Groceries,Whole Milk,4590
+2018-07-31,Groceries,Brown Bread,2025
+2018-07-31,Groceries,Free Range Eggs,3882
+2018-07-31,Groceries,Almond Butter,1143
+2018-07-31,Groceries,Greek Yogurt,4082
+2018-07-31,Stationaries,A4 Notebook,4522
+2018-07-31,Stationaries,Ballpoint Pen,4809
+2018-07-31,Stationaries,Stapler,8006
+2018-07-31,Stationaries,Highlighter Set,8886
+2018-07-31,Stationaries,Sticky Notes,9854
+2018-07-31,Stationaries,Whiteboard Marker,1853
+2018-07-31,Personal Care,Shampoo,3606
+2018-07-31,Personal Care,Toothpaste,15456
+2018-07-31,Personal Care,Hand Sanitizer,20242
+2018-07-31,Personal Care,Face Wash,9884
+2018-07-31,Personal Care,Body Lotion,4891
+2018-07-31,Personal Care,Deodorant,11777
+2018-07-31,Home Appliances,Electric Kettle,46049
+2018-07-31,Home Appliances,Microwave Oven,46696
+2018-07-31,Home Appliances,Vacuum Cleaner,38706
+2018-07-31,Home Appliances,Air Purifier,21395
+2018-07-31,Home Appliances,Ceiling Fan,33508
+2018-07-31,Home Appliances,Table Lamp,45775
+2018-08-31,Electronics,Apple iPhone 15,39932
+2018-08-31,Electronics,Samsung Galaxy S24,43080
+2018-08-31,Electronics,Sony WH-1000XM5 Headphones,34590
+2018-08-31,Electronics,Dell XPS 13 Laptop,36324
+2018-08-31,Electronics,Apple Watch Series 9,33886
+2018-08-31,Electronics,Canon EOS R10 Camera,47599
+2018-08-31,Groceries,Organic Bananas,3497
+2018-08-31,Groceries,Whole Milk,3703
+2018-08-31,Groceries,Brown Bread,2492
+2018-08-31,Groceries,Free Range Eggs,1970
+2018-08-31,Groceries,Almond Butter,4779
+2018-08-31,Groceries,Greek Yogurt,2648
+2018-08-31,Stationaries,A4 Notebook,5213
+2018-08-31,Stationaries,Ballpoint Pen,7316
+2018-08-31,Stationaries,Stapler,7166
+2018-08-31,Stationaries,Highlighter Set,7008
+2018-08-31,Stationaries,Sticky Notes,9279
+2018-08-31,Stationaries,Whiteboard Marker,2559
+2018-08-31,Personal Care,Shampoo,23962
+2018-08-31,Personal Care,Toothpaste,9047
+2018-08-31,Personal Care,Hand Sanitizer,17724
+2018-08-31,Personal Care,Face Wash,11195
+2018-08-31,Personal Care,Body Lotion,15141
+2018-08-31,Personal Care,Deodorant,14778
+2018-08-31,Home Appliances,Electric Kettle,5896
+2018-08-31,Home Appliances,Microwave Oven,33831
+2018-08-31,Home Appliances,Vacuum Cleaner,47838
+2018-08-31,Home Appliances,Air Purifier,48327
+2018-08-31,Home Appliances,Ceiling Fan,11362
+2018-08-31,Home Appliances,Table Lamp,27311
+2018-09-30,Electronics,Apple iPhone 15,16664
+2018-09-30,Electronics,Samsung Galaxy S24,37642
+2018-09-30,Electronics,Sony WH-1000XM5 Headphones,19609
+2018-09-30,Electronics,Dell XPS 13 Laptop,14129
+2018-09-30,Electronics,Apple Watch Series 9,48085
+2018-09-30,Electronics,Canon EOS R10 Camera,12887
+2018-09-30,Groceries,Organic Bananas,3923
+2018-09-30,Groceries,Whole Milk,1020
+2018-09-30,Groceries,Brown Bread,2249
+2018-09-30,Groceries,Free Range Eggs,1165
+2018-09-30,Groceries,Almond Butter,1501
+2018-09-30,Groceries,Greek Yogurt,4549
+2018-09-30,Stationaries,A4 Notebook,7771
+2018-09-30,Stationaries,Ballpoint Pen,8310
+2018-09-30,Stationaries,Stapler,6503
+2018-09-30,Stationaries,Highlighter Set,3259
+2018-09-30,Stationaries,Sticky Notes,2053
+2018-09-30,Stationaries,Whiteboard Marker,5578
+2018-09-30,Personal Care,Shampoo,19089
+2018-09-30,Personal Care,Toothpaste,8482
+2018-09-30,Personal Care,Hand Sanitizer,14766
+2018-09-30,Personal Care,Face Wash,7841
+2018-09-30,Personal Care,Body Lotion,9477
+2018-09-30,Personal Care,Deodorant,21394
+2018-09-30,Home Appliances,Electric Kettle,43882
+2018-09-30,Home Appliances,Microwave Oven,12718
+2018-09-30,Home Appliances,Vacuum Cleaner,8202
+2018-09-30,Home Appliances,Air Purifier,39985
+2018-09-30,Home Appliances,Ceiling Fan,6209
+2018-09-30,Home Appliances,Table Lamp,5340
+2018-10-31,Electronics,Apple iPhone 15,23726
+2018-10-31,Electronics,Samsung Galaxy S24,24804
+2018-10-31,Electronics,Sony WH-1000XM5 Headphones,16280
+2018-10-31,Electronics,Dell XPS 13 Laptop,18684
+2018-10-31,Electronics,Apple Watch Series 9,15026
+2018-10-31,Electronics,Canon EOS R10 Camera,45943
+2018-10-31,Groceries,Organic Bananas,3705
+2018-10-31,Groceries,Whole Milk,4828
+2018-10-31,Groceries,Brown Bread,4520
+2018-10-31,Groceries,Free Range Eggs,1445
+2018-10-31,Groceries,Almond Butter,4962
+2018-10-31,Groceries,Greek Yogurt,1397
+2018-10-31,Stationaries,A4 Notebook,5471
+2018-10-31,Stationaries,Ballpoint Pen,4096
+2018-10-31,Stationaries,Stapler,4477
+2018-10-31,Stationaries,Highlighter Set,6524
+2018-10-31,Stationaries,Sticky Notes,5981
+2018-10-31,Stationaries,Whiteboard Marker,1280
+2018-10-31,Personal Care,Shampoo,5442
+2018-10-31,Personal Care,Toothpaste,14749
+2018-10-31,Personal Care,Hand Sanitizer,18367
+2018-10-31,Personal Care,Face Wash,11248
+2018-10-31,Personal Care,Body Lotion,23949
+2018-10-31,Personal Care,Deodorant,17684
+2018-10-31,Home Appliances,Electric Kettle,49962
+2018-10-31,Home Appliances,Microwave Oven,42293
+2018-10-31,Home Appliances,Vacuum Cleaner,40687
+2018-10-31,Home Appliances,Air Purifier,40129
+2018-10-31,Home Appliances,Ceiling Fan,24041
+2018-10-31,Home Appliances,Table Lamp,15616
+2018-11-30,Electronics,Apple iPhone 15,39689
+2018-11-30,Electronics,Samsung Galaxy S24,44928
+2018-11-30,Electronics,Sony WH-1000XM5 Headphones,19972
+2018-11-30,Electronics,Dell XPS 13 Laptop,22451
+2018-11-30,Electronics,Apple Watch Series 9,12217
+2018-11-30,Electronics,Canon EOS R10 Camera,12265
+2018-11-30,Groceries,Organic Bananas,3246
+2018-11-30,Groceries,Whole Milk,3750
+2018-11-30,Groceries,Brown Bread,2912
+2018-11-30,Groceries,Free Range Eggs,2226
+2018-11-30,Groceries,Almond Butter,1689
+2018-11-30,Groceries,Greek Yogurt,2616
+2018-11-30,Stationaries,A4 Notebook,5836
+2018-11-30,Stationaries,Ballpoint Pen,3455
+2018-11-30,Stationaries,Stapler,7350
+2018-11-30,Stationaries,Highlighter Set,1686
+2018-11-30,Stationaries,Sticky Notes,7030
+2018-11-30,Stationaries,Whiteboard Marker,5482
+2018-11-30,Personal Care,Shampoo,19810
+2018-11-30,Personal Care,Toothpaste,18225
+2018-11-30,Personal Care,Hand Sanitizer,24055
+2018-11-30,Personal Care,Face Wash,22366
+2018-11-30,Personal Care,Body Lotion,4772
+2018-11-30,Personal Care,Deodorant,21931
+2018-11-30,Home Appliances,Electric Kettle,6278
+2018-11-30,Home Appliances,Microwave Oven,33476
+2018-11-30,Home Appliances,Vacuum Cleaner,25842
+2018-11-30,Home Appliances,Air Purifier,26361
+2018-11-30,Home Appliances,Ceiling Fan,31813
+2018-11-30,Home Appliances,Table Lamp,37549
+2018-12-31,Electronics,Apple iPhone 15,22219
+2018-12-31,Electronics,Samsung Galaxy S24,37220
+2018-12-31,Electronics,Sony WH-1000XM5 Headphones,21960
+2018-12-31,Electronics,Dell XPS 13 Laptop,36652
+2018-12-31,Electronics,Apple Watch Series 9,10280
+2018-12-31,Electronics,Canon EOS R10 Camera,34945
+2018-12-31,Groceries,Organic Bananas,2684
+2018-12-31,Groceries,Whole Milk,2569
+2018-12-31,Groceries,Brown Bread,4642
+2018-12-31,Groceries,Free Range Eggs,2029
+2018-12-31,Groceries,Almond Butter,4203
+2018-12-31,Groceries,Greek Yogurt,1748
+2018-12-31,Stationaries,A4 Notebook,9464
+2018-12-31,Stationaries,Ballpoint Pen,2555
+2018-12-31,Stationaries,Stapler,2164
+2018-12-31,Stationaries,Highlighter Set,4975
+2018-12-31,Stationaries,Sticky Notes,1847
+2018-12-31,Stationaries,Whiteboard Marker,5995
+2018-12-31,Personal Care,Shampoo,17286
+2018-12-31,Personal Care,Toothpaste,17526
+2018-12-31,Personal Care,Hand Sanitizer,16105
+2018-12-31,Personal Care,Face Wash,20879
+2018-12-31,Personal Care,Body Lotion,13793
+2018-12-31,Personal Care,Deodorant,2195
+2018-12-31,Home Appliances,Electric Kettle,15419
+2018-12-31,Home Appliances,Microwave Oven,10964
+2018-12-31,Home Appliances,Vacuum Cleaner,13273
+2018-12-31,Home Appliances,Air Purifier,40116
+2018-12-31,Home Appliances,Ceiling Fan,32938
+2018-12-31,Home Appliances,Table Lamp,19129
+2019-01-31,Electronics,Apple iPhone 15,35136
+2019-01-31,Electronics,Samsung Galaxy S24,11421
+2019-01-31,Electronics,Sony WH-1000XM5 Headphones,19503
+2019-01-31,Electronics,Dell XPS 13 Laptop,37336
+2019-01-31,Electronics,Apple Watch Series 9,42859
+2019-01-31,Electronics,Canon EOS R10 Camera,36690
+2019-01-31,Groceries,Organic Bananas,4259
+2019-01-31,Groceries,Whole Milk,2845
+2019-01-31,Groceries,Brown Bread,2128
+2019-01-31,Groceries,Free Range Eggs,2695
+2019-01-31,Groceries,Almond Butter,1992
+2019-01-31,Groceries,Greek Yogurt,3672
+2019-01-31,Stationaries,A4 Notebook,6555
+2019-01-31,Stationaries,Ballpoint Pen,5004
+2019-01-31,Stationaries,Stapler,4466
+2019-01-31,Stationaries,Highlighter Set,5859
+2019-01-31,Stationaries,Sticky Notes,7661
+2019-01-31,Stationaries,Whiteboard Marker,9957
+2019-01-31,Personal Care,Shampoo,15016
+2019-01-31,Personal Care,Toothpaste,11549
+2019-01-31,Personal Care,Hand Sanitizer,5306
+2019-01-31,Personal Care,Face Wash,14686
+2019-01-31,Personal Care,Body Lotion,13963
+2019-01-31,Personal Care,Deodorant,10380
+2019-01-31,Home Appliances,Electric Kettle,25705
+2019-01-31,Home Appliances,Microwave Oven,14640
+2019-01-31,Home Appliances,Vacuum Cleaner,37883
+2019-01-31,Home Appliances,Air Purifier,45064
+2019-01-31,Home Appliances,Ceiling Fan,18238
+2019-01-31,Home Appliances,Table Lamp,39234
+2019-02-28,Electronics,Apple iPhone 15,49741
+2019-02-28,Electronics,Samsung Galaxy S24,40474
+2019-02-28,Electronics,Sony WH-1000XM5 Headphones,19849
+2019-02-28,Electronics,Dell XPS 13 Laptop,28357
+2019-02-28,Electronics,Apple Watch Series 9,37872
+2019-02-28,Electronics,Canon EOS R10 Camera,13550
+2019-02-28,Groceries,Organic Bananas,3965
+2019-02-28,Groceries,Whole Milk,1121
+2019-02-28,Groceries,Brown Bread,3484
+2019-02-28,Groceries,Free Range Eggs,4236
+2019-02-28,Groceries,Almond Butter,1500
+2019-02-28,Groceries,Greek Yogurt,4578
+2019-02-28,Stationaries,A4 Notebook,1691
+2019-02-28,Stationaries,Ballpoint Pen,1955
+2019-02-28,Stationaries,Stapler,2358
+2019-02-28,Stationaries,Highlighter Set,4683
+2019-02-28,Stationaries,Sticky Notes,9706
+2019-02-28,Stationaries,Whiteboard Marker,2965
+2019-02-28,Personal Care,Shampoo,6092
+2019-02-28,Personal Care,Toothpaste,14877
+2019-02-28,Personal Care,Hand Sanitizer,21779
+2019-02-28,Personal Care,Face Wash,22731
+2019-02-28,Personal Care,Body Lotion,8942
+2019-02-28,Personal Care,Deodorant,23424
+2019-02-28,Home Appliances,Electric Kettle,24774
+2019-02-28,Home Appliances,Microwave Oven,19520
+2019-02-28,Home Appliances,Vacuum Cleaner,37204
+2019-02-28,Home Appliances,Air Purifier,14588
+2019-02-28,Home Appliances,Ceiling Fan,47679
+2019-02-28,Home Appliances,Table Lamp,16448
+2019-03-31,Electronics,Apple iPhone 15,26525
+2019-03-31,Electronics,Samsung Galaxy S24,46293
+2019-03-31,Electronics,Sony WH-1000XM5 Headphones,27146
+2019-03-31,Electronics,Dell XPS 13 Laptop,15781
+2019-03-31,Electronics,Apple Watch Series 9,40401
+2019-03-31,Electronics,Canon EOS R10 Camera,34168
+2019-03-31,Groceries,Organic Bananas,3864
+2019-03-31,Groceries,Whole Milk,1250
+2019-03-31,Groceries,Brown Bread,2370
+2019-03-31,Groceries,Free Range Eggs,1886
+2019-03-31,Groceries,Almond Butter,4492
+2019-03-31,Groceries,Greek Yogurt,3221
+2019-03-31,Stationaries,A4 Notebook,8722
+2019-03-31,Stationaries,Ballpoint Pen,9893
+2019-03-31,Stationaries,Stapler,4614
+2019-03-31,Stationaries,Highlighter Set,1226
+2019-03-31,Stationaries,Sticky Notes,5768
+2019-03-31,Stationaries,Whiteboard Marker,5515
+2019-03-31,Personal Care,Shampoo,2011
+2019-03-31,Personal Care,Toothpaste,6266
+2019-03-31,Personal Care,Hand Sanitizer,11604
+2019-03-31,Personal Care,Face Wash,2287
+2019-03-31,Personal Care,Body Lotion,18040
+2019-03-31,Personal Care,Deodorant,17895
+2019-03-31,Home Appliances,Electric Kettle,32363
+2019-03-31,Home Appliances,Microwave Oven,28325
+2019-03-31,Home Appliances,Vacuum Cleaner,35437
+2019-03-31,Home Appliances,Air Purifier,9275
+2019-03-31,Home Appliances,Ceiling Fan,36136
+2019-03-31,Home Appliances,Table Lamp,49301
+2019-04-30,Electronics,Apple iPhone 15,42158
+2019-04-30,Electronics,Samsung Galaxy S24,22175
+2019-04-30,Electronics,Sony WH-1000XM5 Headphones,21730
+2019-04-30,Electronics,Dell XPS 13 Laptop,29869
+2019-04-30,Electronics,Apple Watch Series 9,26100
+2019-04-30,Electronics,Canon EOS R10 Camera,32926
+2019-04-30,Groceries,Organic Bananas,1902
+2019-04-30,Groceries,Whole Milk,3101
+2019-04-30,Groceries,Brown Bread,1204
+2019-04-30,Groceries,Free Range Eggs,4119
+2019-04-30,Groceries,Almond Butter,3519
+2019-04-30,Groceries,Greek Yogurt,1197
+2019-04-30,Stationaries,A4 Notebook,3911
+2019-04-30,Stationaries,Ballpoint Pen,4742
+2019-04-30,Stationaries,Stapler,3278
+2019-04-30,Stationaries,Highlighter Set,4435
+2019-04-30,Stationaries,Sticky Notes,9201
+2019-04-30,Stationaries,Whiteboard Marker,9523
+2019-04-30,Personal Care,Shampoo,3279
+2019-04-30,Personal Care,Toothpaste,19539
+2019-04-30,Personal Care,Hand Sanitizer,17984
+2019-04-30,Personal Care,Face Wash,18903
+2019-04-30,Personal Care,Body Lotion,4916
+2019-04-30,Personal Care,Deodorant,7245
+2019-04-30,Home Appliances,Electric Kettle,11593
+2019-04-30,Home Appliances,Microwave Oven,40874
+2019-04-30,Home Appliances,Vacuum Cleaner,27032
+2019-04-30,Home Appliances,Air Purifier,28636
+2019-04-30,Home Appliances,Ceiling Fan,42311
+2019-04-30,Home Appliances,Table Lamp,49001
+2019-05-31,Electronics,Apple iPhone 15,27764
+2019-05-31,Electronics,Samsung Galaxy S24,16694
+2019-05-31,Electronics,Sony WH-1000XM5 Headphones,18534
+2019-05-31,Electronics,Dell XPS 13 Laptop,24618
+2019-05-31,Electronics,Apple Watch Series 9,41759
+2019-05-31,Electronics,Canon EOS R10 Camera,20119
+2019-05-31,Groceries,Organic Bananas,1543
+2019-05-31,Groceries,Whole Milk,4873
+2019-05-31,Groceries,Brown Bread,1490
+2019-05-31,Groceries,Free Range Eggs,2304
+2019-05-31,Groceries,Almond Butter,3715
+2019-05-31,Groceries,Greek Yogurt,2157
+2019-05-31,Stationaries,A4 Notebook,7656
+2019-05-31,Stationaries,Ballpoint Pen,7374
+2019-05-31,Stationaries,Stapler,5857
+2019-05-31,Stationaries,Highlighter Set,6948
+2019-05-31,Stationaries,Sticky Notes,8497
+2019-05-31,Stationaries,Whiteboard Marker,9557
+2019-05-31,Personal Care,Shampoo,12051
+2019-05-31,Personal Care,Toothpaste,17956
+2019-05-31,Personal Care,Hand Sanitizer,10694
+2019-05-31,Personal Care,Face Wash,6603
+2019-05-31,Personal Care,Body Lotion,9741
+2019-05-31,Personal Care,Deodorant,10807
+2019-05-31,Home Appliances,Electric Kettle,32700
+2019-05-31,Home Appliances,Microwave Oven,47465
+2019-05-31,Home Appliances,Vacuum Cleaner,46746
+2019-05-31,Home Appliances,Air Purifier,26261
+2019-05-31,Home Appliances,Ceiling Fan,22880
+2019-05-31,Home Appliances,Table Lamp,16920
+2019-06-30,Electronics,Apple iPhone 15,36283
+2019-06-30,Electronics,Samsung Galaxy S24,29820
+2019-06-30,Electronics,Sony WH-1000XM5 Headphones,39232
+2019-06-30,Electronics,Dell XPS 13 Laptop,18153
+2019-06-30,Electronics,Apple Watch Series 9,13894
+2019-06-30,Electronics,Canon EOS R10 Camera,26406
+2019-06-30,Groceries,Organic Bananas,4578
+2019-06-30,Groceries,Whole Milk,2344
+2019-06-30,Groceries,Brown Bread,1108
+2019-06-30,Groceries,Free Range Eggs,1147
+2019-06-30,Groceries,Almond Butter,2826
+2019-06-30,Groceries,Greek Yogurt,2183
+2019-06-30,Stationaries,A4 Notebook,9981
+2019-06-30,Stationaries,Ballpoint Pen,5654
+2019-06-30,Stationaries,Stapler,7730
+2019-06-30,Stationaries,Highlighter Set,8753
+2019-06-30,Stationaries,Sticky Notes,4951
+2019-06-30,Stationaries,Whiteboard Marker,5253
+2019-06-30,Personal Care,Shampoo,20291
+2019-06-30,Personal Care,Toothpaste,20074
+2019-06-30,Personal Care,Hand Sanitizer,8173
+2019-06-30,Personal Care,Face Wash,15425
+2019-06-30,Personal Care,Body Lotion,2810
+2019-06-30,Personal Care,Deodorant,18148
+2019-06-30,Home Appliances,Electric Kettle,19243
+2019-06-30,Home Appliances,Microwave Oven,28674
+2019-06-30,Home Appliances,Vacuum Cleaner,5005
+2019-06-30,Home Appliances,Air Purifier,35990
+2019-06-30,Home Appliances,Ceiling Fan,8520
+2019-06-30,Home Appliances,Table Lamp,20040
+2019-07-31,Electronics,Apple iPhone 15,40385
+2019-07-31,Electronics,Samsung Galaxy S24,42569
+2019-07-31,Electronics,Sony WH-1000XM5 Headphones,20238
+2019-07-31,Electronics,Dell XPS 13 Laptop,17240
+2019-07-31,Electronics,Apple Watch Series 9,19164
+2019-07-31,Electronics,Canon EOS R10 Camera,43310
+2019-07-31,Groceries,Organic Bananas,2837
+2019-07-31,Groceries,Whole Milk,2278
+2019-07-31,Groceries,Brown Bread,4503
+2019-07-31,Groceries,Free Range Eggs,3803
+2019-07-31,Groceries,Almond Butter,4081
+2019-07-31,Groceries,Greek Yogurt,3213
+2019-07-31,Stationaries,A4 Notebook,7861
+2019-07-31,Stationaries,Ballpoint Pen,2363
+2019-07-31,Stationaries,Stapler,5620
+2019-07-31,Stationaries,Highlighter Set,4090
+2019-07-31,Stationaries,Sticky Notes,9894
+2019-07-31,Stationaries,Whiteboard Marker,5727
+2019-07-31,Personal Care,Shampoo,19786
+2019-07-31,Personal Care,Toothpaste,15655
+2019-07-31,Personal Care,Hand Sanitizer,18660
+2019-07-31,Personal Care,Face Wash,7823
+2019-07-31,Personal Care,Body Lotion,2217
+2019-07-31,Personal Care,Deodorant,13117
+2019-07-31,Home Appliances,Electric Kettle,22646
+2019-07-31,Home Appliances,Microwave Oven,33531
+2019-07-31,Home Appliances,Vacuum Cleaner,16372
+2019-07-31,Home Appliances,Air Purifier,31201
+2019-07-31,Home Appliances,Ceiling Fan,12874
+2019-07-31,Home Appliances,Table Lamp,22209
+2019-08-31,Electronics,Apple iPhone 15,30648
+2019-08-31,Electronics,Samsung Galaxy S24,31741
+2019-08-31,Electronics,Sony WH-1000XM5 Headphones,40068
+2019-08-31,Electronics,Dell XPS 13 Laptop,48260
+2019-08-31,Electronics,Apple Watch Series 9,41251
+2019-08-31,Electronics,Canon EOS R10 Camera,48881
+2019-08-31,Groceries,Organic Bananas,2636
+2019-08-31,Groceries,Whole Milk,4205
+2019-08-31,Groceries,Brown Bread,2459
+2019-08-31,Groceries,Free Range Eggs,4407
+2019-08-31,Groceries,Almond Butter,1225
+2019-08-31,Groceries,Greek Yogurt,3065
+2019-08-31,Stationaries,A4 Notebook,5752
+2019-08-31,Stationaries,Ballpoint Pen,7074
+2019-08-31,Stationaries,Stapler,5345
+2019-08-31,Stationaries,Highlighter Set,1805
+2019-08-31,Stationaries,Sticky Notes,2216
+2019-08-31,Stationaries,Whiteboard Marker,8033
+2019-08-31,Personal Care,Shampoo,12764
+2019-08-31,Personal Care,Toothpaste,10607
+2019-08-31,Personal Care,Hand Sanitizer,3134
+2019-08-31,Personal Care,Face Wash,4432
+2019-08-31,Personal Care,Body Lotion,13284
+2019-08-31,Personal Care,Deodorant,3159
+2019-08-31,Home Appliances,Electric Kettle,16030
+2019-08-31,Home Appliances,Microwave Oven,26065
+2019-08-31,Home Appliances,Vacuum Cleaner,48759
+2019-08-31,Home Appliances,Air Purifier,48914
+2019-08-31,Home Appliances,Ceiling Fan,46430
+2019-08-31,Home Appliances,Table Lamp,35439
+2019-09-30,Electronics,Apple iPhone 15,35126
+2019-09-30,Electronics,Samsung Galaxy S24,39857
+2019-09-30,Electronics,Sony WH-1000XM5 Headphones,25357
+2019-09-30,Electronics,Dell XPS 13 Laptop,10472
+2019-09-30,Electronics,Apple Watch Series 9,24923
+2019-09-30,Electronics,Canon EOS R10 Camera,12327
+2019-09-30,Groceries,Organic Bananas,4107
+2019-09-30,Groceries,Whole Milk,3559
+2019-09-30,Groceries,Brown Bread,2564
+2019-09-30,Groceries,Free Range Eggs,1540
+2019-09-30,Groceries,Almond Butter,4495
+2019-09-30,Groceries,Greek Yogurt,3723
+2019-09-30,Stationaries,A4 Notebook,3178
+2019-09-30,Stationaries,Ballpoint Pen,3444
+2019-09-30,Stationaries,Stapler,1536
+2019-09-30,Stationaries,Highlighter Set,7317
+2019-09-30,Stationaries,Sticky Notes,9607
+2019-09-30,Stationaries,Whiteboard Marker,8922
+2019-09-30,Personal Care,Shampoo,3958
+2019-09-30,Personal Care,Toothpaste,22337
+2019-09-30,Personal Care,Hand Sanitizer,9922
+2019-09-30,Personal Care,Face Wash,11846
+2019-09-30,Personal Care,Body Lotion,14594
+2019-09-30,Personal Care,Deodorant,9501
+2019-09-30,Home Appliances,Electric Kettle,33418
+2019-09-30,Home Appliances,Microwave Oven,11763
+2019-09-30,Home Appliances,Vacuum Cleaner,16936
+2019-09-30,Home Appliances,Air Purifier,39787
+2019-09-30,Home Appliances,Ceiling Fan,44578
+2019-09-30,Home Appliances,Table Lamp,28671
+2019-10-31,Electronics,Apple iPhone 15,49150
+2019-10-31,Electronics,Samsung Galaxy S24,33131
+2019-10-31,Electronics,Sony WH-1000XM5 Headphones,21755
+2019-10-31,Electronics,Dell XPS 13 Laptop,12643
+2019-10-31,Electronics,Apple Watch Series 9,22215
+2019-10-31,Electronics,Canon EOS R10 Camera,48246
+2019-10-31,Groceries,Organic Bananas,3401
+2019-10-31,Groceries,Whole Milk,2325
+2019-10-31,Groceries,Brown Bread,1593
+2019-10-31,Groceries,Free Range Eggs,3393
+2019-10-31,Groceries,Almond Butter,4507
+2019-10-31,Groceries,Greek Yogurt,4099
+2019-10-31,Stationaries,A4 Notebook,8326
+2019-10-31,Stationaries,Ballpoint Pen,5709
+2019-10-31,Stationaries,Stapler,1064
+2019-10-31,Stationaries,Highlighter Set,1863
+2019-10-31,Stationaries,Sticky Notes,9878
+2019-10-31,Stationaries,Whiteboard Marker,7415
+2019-10-31,Personal Care,Shampoo,23168
+2019-10-31,Personal Care,Toothpaste,14030
+2019-10-31,Personal Care,Hand Sanitizer,22730
+2019-10-31,Personal Care,Face Wash,6077
+2019-10-31,Personal Care,Body Lotion,12611
+2019-10-31,Personal Care,Deodorant,15693
+2019-10-31,Home Appliances,Electric Kettle,12496
+2019-10-31,Home Appliances,Microwave Oven,40777
+2019-10-31,Home Appliances,Vacuum Cleaner,28375
+2019-10-31,Home Appliances,Air Purifier,31884
+2019-10-31,Home Appliances,Ceiling Fan,33134
+2019-10-31,Home Appliances,Table Lamp,21424
+2019-11-30,Electronics,Apple iPhone 15,31330
+2019-11-30,Electronics,Samsung Galaxy S24,35833
+2019-11-30,Electronics,Sony WH-1000XM5 Headphones,36874
+2019-11-30,Electronics,Dell XPS 13 Laptop,21703
+2019-11-30,Electronics,Apple Watch Series 9,12084
+2019-11-30,Electronics,Canon EOS R10 Camera,23731
+2019-11-30,Groceries,Organic Bananas,4384
+2019-11-30,Groceries,Whole Milk,4921
+2019-11-30,Groceries,Brown Bread,4377
+2019-11-30,Groceries,Free Range Eggs,1903
+2019-11-30,Groceries,Almond Butter,4206
+2019-11-30,Groceries,Greek Yogurt,2519
+2019-11-30,Stationaries,A4 Notebook,9686
+2019-11-30,Stationaries,Ballpoint Pen,4999
+2019-11-30,Stationaries,Stapler,7612
+2019-11-30,Stationaries,Highlighter Set,4291
+2019-11-30,Stationaries,Sticky Notes,2305
+2019-11-30,Stationaries,Whiteboard Marker,2992
+2019-11-30,Personal Care,Shampoo,8538
+2019-11-30,Personal Care,Toothpaste,4283
+2019-11-30,Personal Care,Hand Sanitizer,22745
+2019-11-30,Personal Care,Face Wash,24284
+2019-11-30,Personal Care,Body Lotion,17089
+2019-11-30,Personal Care,Deodorant,11280
+2019-11-30,Home Appliances,Electric Kettle,25279
+2019-11-30,Home Appliances,Microwave Oven,27550
+2019-11-30,Home Appliances,Vacuum Cleaner,39850
+2019-11-30,Home Appliances,Air Purifier,18536
+2019-11-30,Home Appliances,Ceiling Fan,9542
+2019-11-30,Home Appliances,Table Lamp,17593
+2019-12-31,Electronics,Apple iPhone 15,45121
+2019-12-31,Electronics,Samsung Galaxy S24,21806
+2019-12-31,Electronics,Sony WH-1000XM5 Headphones,14240
+2019-12-31,Electronics,Dell XPS 13 Laptop,35207
+2019-12-31,Electronics,Apple Watch Series 9,36299
+2019-12-31,Electronics,Canon EOS R10 Camera,44534
+2019-12-31,Groceries,Organic Bananas,1109
+2019-12-31,Groceries,Whole Milk,4316
+2019-12-31,Groceries,Brown Bread,4850
+2019-12-31,Groceries,Free Range Eggs,1999
+2019-12-31,Groceries,Almond Butter,4572
+2019-12-31,Groceries,Greek Yogurt,3490
+2019-12-31,Stationaries,A4 Notebook,9347
+2019-12-31,Stationaries,Ballpoint Pen,4761
+2019-12-31,Stationaries,Stapler,2879
+2019-12-31,Stationaries,Highlighter Set,1136
+2019-12-31,Stationaries,Sticky Notes,9821
+2019-12-31,Stationaries,Whiteboard Marker,9638
+2019-12-31,Personal Care,Shampoo,7270
+2019-12-31,Personal Care,Toothpaste,20600
+2019-12-31,Personal Care,Hand Sanitizer,21954
+2019-12-31,Personal Care,Face Wash,5409
+2019-12-31,Personal Care,Body Lotion,15509
+2019-12-31,Personal Care,Deodorant,8161
+2019-12-31,Home Appliances,Electric Kettle,48409
+2019-12-31,Home Appliances,Microwave Oven,45005
+2019-12-31,Home Appliances,Vacuum Cleaner,14676
+2019-12-31,Home Appliances,Air Purifier,41638
+2019-12-31,Home Appliances,Ceiling Fan,19136
+2019-12-31,Home Appliances,Table Lamp,29576
+2020-01-31,Electronics,Apple iPhone 15,20074
+2020-01-31,Electronics,Samsung Galaxy S24,45617
+2020-01-31,Electronics,Sony WH-1000XM5 Headphones,27227
+2020-01-31,Electronics,Dell XPS 13 Laptop,47808
+2020-01-31,Electronics,Apple Watch Series 9,45733
+2020-01-31,Electronics,Canon EOS R10 Camera,44351
+2020-01-31,Groceries,Organic Bananas,2478
+2020-01-31,Groceries,Whole Milk,1696
+2020-01-31,Groceries,Brown Bread,1923
+2020-01-31,Groceries,Free Range Eggs,3521
+2020-01-31,Groceries,Almond Butter,4985
+2020-01-31,Groceries,Greek Yogurt,3036
+2020-01-31,Stationaries,A4 Notebook,4361
+2020-01-31,Stationaries,Ballpoint Pen,6240
+2020-01-31,Stationaries,Stapler,1211
+2020-01-31,Stationaries,Highlighter Set,8790
+2020-01-31,Stationaries,Sticky Notes,7072
+2020-01-31,Stationaries,Whiteboard Marker,3538
+2020-01-31,Personal Care,Shampoo,19317
+2020-01-31,Personal Care,Toothpaste,24006
+2020-01-31,Personal Care,Hand Sanitizer,5610
+2020-01-31,Personal Care,Face Wash,22363
+2020-01-31,Personal Care,Body Lotion,5156
+2020-01-31,Personal Care,Deodorant,13457
+2020-01-31,Home Appliances,Electric Kettle,44977
+2020-01-31,Home Appliances,Microwave Oven,33419
+2020-01-31,Home Appliances,Vacuum Cleaner,30182
+2020-01-31,Home Appliances,Air Purifier,41342
+2020-01-31,Home Appliances,Ceiling Fan,33718
+2020-01-31,Home Appliances,Table Lamp,31764
+2020-02-29,Electronics,Apple iPhone 15,22537
+2020-02-29,Electronics,Samsung Galaxy S24,14066
+2020-02-29,Electronics,Sony WH-1000XM5 Headphones,24110
+2020-02-29,Electronics,Dell XPS 13 Laptop,30186
+2020-02-29,Electronics,Apple Watch Series 9,14453
+2020-02-29,Electronics,Canon EOS R10 Camera,29258
+2020-02-29,Groceries,Organic Bananas,3428
+2020-02-29,Groceries,Whole Milk,1922
+2020-02-29,Groceries,Brown Bread,4823
+2020-02-29,Groceries,Free Range Eggs,1099
+2020-02-29,Groceries,Almond Butter,4497
+2020-02-29,Groceries,Greek Yogurt,1630
+2020-02-29,Stationaries,A4 Notebook,8430
+2020-02-29,Stationaries,Ballpoint Pen,7753
+2020-02-29,Stationaries,Stapler,2180
+2020-02-29,Stationaries,Highlighter Set,2704
+2020-02-29,Stationaries,Sticky Notes,7304
+2020-02-29,Stationaries,Whiteboard Marker,8579
+2020-02-29,Personal Care,Shampoo,20561
+2020-02-29,Personal Care,Toothpaste,13938
+2020-02-29,Personal Care,Hand Sanitizer,14564
+2020-02-29,Personal Care,Face Wash,9896
+2020-02-29,Personal Care,Body Lotion,24350
+2020-02-29,Personal Care,Deodorant,16402
+2020-02-29,Home Appliances,Electric Kettle,19959
+2020-02-29,Home Appliances,Microwave Oven,9389
+2020-02-29,Home Appliances,Vacuum Cleaner,10275
+2020-02-29,Home Appliances,Air Purifier,17027
+2020-02-29,Home Appliances,Ceiling Fan,48384
+2020-02-29,Home Appliances,Table Lamp,24502
+2020-03-31,Electronics,Apple iPhone 15,17749
+2020-03-31,Electronics,Samsung Galaxy S24,21797
+2020-03-31,Electronics,Sony WH-1000XM5 Headphones,33097
+2020-03-31,Electronics,Dell XPS 13 Laptop,35751
+2020-03-31,Electronics,Apple Watch Series 9,38283
+2020-03-31,Electronics,Canon EOS R10 Camera,29814
+2020-03-31,Groceries,Organic Bananas,3684
+2020-03-31,Groceries,Whole Milk,3971
+2020-03-31,Groceries,Brown Bread,4167
+2020-03-31,Groceries,Free Range Eggs,3836
+2020-03-31,Groceries,Almond Butter,1466
+2020-03-31,Groceries,Greek Yogurt,2776
+2020-03-31,Stationaries,A4 Notebook,1061
+2020-03-31,Stationaries,Ballpoint Pen,8392
+2020-03-31,Stationaries,Stapler,9883
+2020-03-31,Stationaries,Highlighter Set,1247
+2020-03-31,Stationaries,Sticky Notes,7105
+2020-03-31,Stationaries,Whiteboard Marker,5497
+2020-03-31,Personal Care,Shampoo,12120
+2020-03-31,Personal Care,Toothpaste,16626
+2020-03-31,Personal Care,Hand Sanitizer,24705
+2020-03-31,Personal Care,Face Wash,3290
+2020-03-31,Personal Care,Body Lotion,10429
+2020-03-31,Personal Care,Deodorant,17461
+2020-03-31,Home Appliances,Electric Kettle,25357
+2020-03-31,Home Appliances,Microwave Oven,17701
+2020-03-31,Home Appliances,Vacuum Cleaner,8263
+2020-03-31,Home Appliances,Air Purifier,24328
+2020-03-31,Home Appliances,Ceiling Fan,8872
+2020-03-31,Home Appliances,Table Lamp,39684
+2020-04-30,Electronics,Apple iPhone 15,22649
+2020-04-30,Electronics,Samsung Galaxy S24,14903
+2020-04-30,Electronics,Sony WH-1000XM5 Headphones,31610
+2020-04-30,Electronics,Dell XPS 13 Laptop,47274
+2020-04-30,Electronics,Apple Watch Series 9,17758
+2020-04-30,Electronics,Canon EOS R10 Camera,27022
+2020-04-30,Groceries,Organic Bananas,3447
+2020-04-30,Groceries,Whole Milk,3454
+2020-04-30,Groceries,Brown Bread,1588
+2020-04-30,Groceries,Free Range Eggs,2127
+2020-04-30,Groceries,Almond Butter,2362
+2020-04-30,Groceries,Greek Yogurt,3312
+2020-04-30,Stationaries,A4 Notebook,3101
+2020-04-30,Stationaries,Ballpoint Pen,2035
+2020-04-30,Stationaries,Stapler,4487
+2020-04-30,Stationaries,Highlighter Set,8579
+2020-04-30,Stationaries,Sticky Notes,6647
+2020-04-30,Stationaries,Whiteboard Marker,8416
+2020-04-30,Personal Care,Shampoo,18548
+2020-04-30,Personal Care,Toothpaste,19603
+2020-04-30,Personal Care,Hand Sanitizer,5157
+2020-04-30,Personal Care,Face Wash,7883
+2020-04-30,Personal Care,Body Lotion,5303
+2020-04-30,Personal Care,Deodorant,6848
+2020-04-30,Home Appliances,Electric Kettle,43562
+2020-04-30,Home Appliances,Microwave Oven,20599
+2020-04-30,Home Appliances,Vacuum Cleaner,7119
+2020-04-30,Home Appliances,Air Purifier,16416
+2020-04-30,Home Appliances,Ceiling Fan,47756
+2020-04-30,Home Appliances,Table Lamp,31795
+2020-05-31,Electronics,Apple iPhone 15,29989
+2020-05-31,Electronics,Samsung Galaxy S24,20302
+2020-05-31,Electronics,Sony WH-1000XM5 Headphones,42118
+2020-05-31,Electronics,Dell XPS 13 Laptop,28375
+2020-05-31,Electronics,Apple Watch Series 9,40090
+2020-05-31,Electronics,Canon EOS R10 Camera,47301
+2020-05-31,Groceries,Organic Bananas,2323
+2020-05-31,Groceries,Whole Milk,3885
+2020-05-31,Groceries,Brown Bread,1532
+2020-05-31,Groceries,Free Range Eggs,3222
+2020-05-31,Groceries,Almond Butter,4183
+2020-05-31,Groceries,Greek Yogurt,4941
+2020-05-31,Stationaries,A4 Notebook,7227
+2020-05-31,Stationaries,Ballpoint Pen,6601
+2020-05-31,Stationaries,Stapler,5374
+2020-05-31,Stationaries,Highlighter Set,1255
+2020-05-31,Stationaries,Sticky Notes,2015
+2020-05-31,Stationaries,Whiteboard Marker,4357
+2020-05-31,Personal Care,Shampoo,4730
+2020-05-31,Personal Care,Toothpaste,2505
+2020-05-31,Personal Care,Hand Sanitizer,22967
+2020-05-31,Personal Care,Face Wash,21895
+2020-05-31,Personal Care,Body Lotion,2271
+2020-05-31,Personal Care,Deodorant,15174
+2020-05-31,Home Appliances,Electric Kettle,22394
+2020-05-31,Home Appliances,Microwave Oven,38523
+2020-05-31,Home Appliances,Vacuum Cleaner,8701
+2020-05-31,Home Appliances,Air Purifier,34903
+2020-05-31,Home Appliances,Ceiling Fan,37913
+2020-05-31,Home Appliances,Table Lamp,17722
+2020-06-30,Electronics,Apple iPhone 15,29970
+2020-06-30,Electronics,Samsung Galaxy S24,26411
+2020-06-30,Electronics,Sony WH-1000XM5 Headphones,26741
+2020-06-30,Electronics,Dell XPS 13 Laptop,14897
+2020-06-30,Electronics,Apple Watch Series 9,39704
+2020-06-30,Electronics,Canon EOS R10 Camera,21820
+2020-06-30,Groceries,Organic Bananas,2624
+2020-06-30,Groceries,Whole Milk,2944
+2020-06-30,Groceries,Brown Bread,3184
+2020-06-30,Groceries,Free Range Eggs,4684
+2020-06-30,Groceries,Almond Butter,3873
+2020-06-30,Groceries,Greek Yogurt,1140
+2020-06-30,Stationaries,A4 Notebook,1990
+2020-06-30,Stationaries,Ballpoint Pen,7010
+2020-06-30,Stationaries,Stapler,3023
+2020-06-30,Stationaries,Highlighter Set,1100
+2020-06-30,Stationaries,Sticky Notes,2877
+2020-06-30,Stationaries,Whiteboard Marker,4791
+2020-06-30,Personal Care,Shampoo,13014
+2020-06-30,Personal Care,Toothpaste,13181
+2020-06-30,Personal Care,Hand Sanitizer,22590
+2020-06-30,Personal Care,Face Wash,17675
+2020-06-30,Personal Care,Body Lotion,21885
+2020-06-30,Personal Care,Deodorant,21559
+2020-06-30,Home Appliances,Electric Kettle,13969
+2020-06-30,Home Appliances,Microwave Oven,35811
+2020-06-30,Home Appliances,Vacuum Cleaner,43446
+2020-06-30,Home Appliances,Air Purifier,24476
+2020-06-30,Home Appliances,Ceiling Fan,38492
+2020-06-30,Home Appliances,Table Lamp,23761
+2020-07-31,Electronics,Apple iPhone 15,23507
+2020-07-31,Electronics,Samsung Galaxy S24,39959
+2020-07-31,Electronics,Sony WH-1000XM5 Headphones,47293
+2020-07-31,Electronics,Dell XPS 13 Laptop,46732
+2020-07-31,Electronics,Apple Watch Series 9,37615
+2020-07-31,Electronics,Canon EOS R10 Camera,37263
+2020-07-31,Groceries,Organic Bananas,2876
+2020-07-31,Groceries,Whole Milk,4163
+2020-07-31,Groceries,Brown Bread,1004
+2020-07-31,Groceries,Free Range Eggs,2821
+2020-07-31,Groceries,Almond Butter,2867
+2020-07-31,Groceries,Greek Yogurt,2570
+2020-07-31,Stationaries,A4 Notebook,7247
+2020-07-31,Stationaries,Ballpoint Pen,4826
+2020-07-31,Stationaries,Stapler,2002
+2020-07-31,Stationaries,Highlighter Set,1277
+2020-07-31,Stationaries,Sticky Notes,5948
+2020-07-31,Stationaries,Whiteboard Marker,6239
+2020-07-31,Personal Care,Shampoo,20570
+2020-07-31,Personal Care,Toothpaste,9640
+2020-07-31,Personal Care,Hand Sanitizer,5089
+2020-07-31,Personal Care,Face Wash,4259
+2020-07-31,Personal Care,Body Lotion,12280
+2020-07-31,Personal Care,Deodorant,21611
+2020-07-31,Home Appliances,Electric Kettle,34900
+2020-07-31,Home Appliances,Microwave Oven,45578
+2020-07-31,Home Appliances,Vacuum Cleaner,33828
+2020-07-31,Home Appliances,Air Purifier,14635
+2020-07-31,Home Appliances,Ceiling Fan,47827
+2020-07-31,Home Appliances,Table Lamp,35824
+2020-08-31,Electronics,Apple iPhone 15,26042
+2020-08-31,Electronics,Samsung Galaxy S24,40126
+2020-08-31,Electronics,Sony WH-1000XM5 Headphones,20629
+2020-08-31,Electronics,Dell XPS 13 Laptop,44220
+2020-08-31,Electronics,Apple Watch Series 9,21759
+2020-08-31,Electronics,Canon EOS R10 Camera,11405
+2020-08-31,Groceries,Organic Bananas,4430
+2020-08-31,Groceries,Whole Milk,1225
+2020-08-31,Groceries,Brown Bread,1252
+2020-08-31,Groceries,Free Range Eggs,3852
+2020-08-31,Groceries,Almond Butter,4589
+2020-08-31,Groceries,Greek Yogurt,3558
+2020-08-31,Stationaries,A4 Notebook,8488
+2020-08-31,Stationaries,Ballpoint Pen,6453
+2020-08-31,Stationaries,Stapler,7592
+2020-08-31,Stationaries,Highlighter Set,4646
+2020-08-31,Stationaries,Sticky Notes,7605
+2020-08-31,Stationaries,Whiteboard Marker,7549
+2020-08-31,Personal Care,Shampoo,15838
+2020-08-31,Personal Care,Toothpaste,20533
+2020-08-31,Personal Care,Hand Sanitizer,9095
+2020-08-31,Personal Care,Face Wash,13210
+2020-08-31,Personal Care,Body Lotion,8047
+2020-08-31,Personal Care,Deodorant,3113
+2020-08-31,Home Appliances,Electric Kettle,42207
+2020-08-31,Home Appliances,Microwave Oven,47790
+2020-08-31,Home Appliances,Vacuum Cleaner,26525
+2020-08-31,Home Appliances,Air Purifier,25111
+2020-08-31,Home Appliances,Ceiling Fan,22288
+2020-08-31,Home Appliances,Table Lamp,6154
+2020-09-30,Electronics,Apple iPhone 15,43123
+2020-09-30,Electronics,Samsung Galaxy S24,13719
+2020-09-30,Electronics,Sony WH-1000XM5 Headphones,15990
+2020-09-30,Electronics,Dell XPS 13 Laptop,45141
+2020-09-30,Electronics,Apple Watch Series 9,15189
+2020-09-30,Electronics,Canon EOS R10 Camera,45002
+2020-09-30,Groceries,Organic Bananas,1878
+2020-09-30,Groceries,Whole Milk,4734
+2020-09-30,Groceries,Brown Bread,1816
+2020-09-30,Groceries,Free Range Eggs,4537
+2020-09-30,Groceries,Almond Butter,1321
+2020-09-30,Groceries,Greek Yogurt,2793
+2020-09-30,Stationaries,A4 Notebook,2599
+2020-09-30,Stationaries,Ballpoint Pen,1674
+2020-09-30,Stationaries,Stapler,8796
+2020-09-30,Stationaries,Highlighter Set,6948
+2020-09-30,Stationaries,Sticky Notes,7927
+2020-09-30,Stationaries,Whiteboard Marker,2889
+2020-09-30,Personal Care,Shampoo,9708
+2020-09-30,Personal Care,Toothpaste,24532
+2020-09-30,Personal Care,Hand Sanitizer,10488
+2020-09-30,Personal Care,Face Wash,7011
+2020-09-30,Personal Care,Body Lotion,9826
+2020-09-30,Personal Care,Deodorant,2467
+2020-09-30,Home Appliances,Electric Kettle,28899
+2020-09-30,Home Appliances,Microwave Oven,36988
+2020-09-30,Home Appliances,Vacuum Cleaner,11471
+2020-09-30,Home Appliances,Air Purifier,11995
+2020-09-30,Home Appliances,Ceiling Fan,24480
+2020-09-30,Home Appliances,Table Lamp,11059
+2020-10-31,Electronics,Apple iPhone 15,43879
+2020-10-31,Electronics,Samsung Galaxy S24,17464
+2020-10-31,Electronics,Sony WH-1000XM5 Headphones,29734
+2020-10-31,Electronics,Dell XPS 13 Laptop,44251
+2020-10-31,Electronics,Apple Watch Series 9,10520
+2020-10-31,Electronics,Canon EOS R10 Camera,24959
+2020-10-31,Groceries,Organic Bananas,1274
+2020-10-31,Groceries,Whole Milk,3128
+2020-10-31,Groceries,Brown Bread,3439
+2020-10-31,Groceries,Free Range Eggs,4301
+2020-10-31,Groceries,Almond Butter,1934
+2020-10-31,Groceries,Greek Yogurt,4041
+2020-10-31,Stationaries,A4 Notebook,9454
+2020-10-31,Stationaries,Ballpoint Pen,5065
+2020-10-31,Stationaries,Stapler,6886
+2020-10-31,Stationaries,Highlighter Set,1403
+2020-10-31,Stationaries,Sticky Notes,9149
+2020-10-31,Stationaries,Whiteboard Marker,5989
+2020-10-31,Personal Care,Shampoo,18739
+2020-10-31,Personal Care,Toothpaste,23229
+2020-10-31,Personal Care,Hand Sanitizer,3550
+2020-10-31,Personal Care,Face Wash,21258
+2020-10-31,Personal Care,Body Lotion,8996
+2020-10-31,Personal Care,Deodorant,5296
+2020-10-31,Home Appliances,Electric Kettle,6158
+2020-10-31,Home Appliances,Microwave Oven,22693
+2020-10-31,Home Appliances,Vacuum Cleaner,9510
+2020-10-31,Home Appliances,Air Purifier,49961
+2020-10-31,Home Appliances,Ceiling Fan,11228
+2020-10-31,Home Appliances,Table Lamp,49713
+2020-11-30,Electronics,Apple iPhone 15,43228
+2020-11-30,Electronics,Samsung Galaxy S24,25821
+2020-11-30,Electronics,Sony WH-1000XM5 Headphones,13425
+2020-11-30,Electronics,Dell XPS 13 Laptop,47436
+2020-11-30,Electronics,Apple Watch Series 9,34835
+2020-11-30,Electronics,Canon EOS R10 Camera,14028
+2020-11-30,Groceries,Organic Bananas,3011
+2020-11-30,Groceries,Whole Milk,4435
+2020-11-30,Groceries,Brown Bread,2089
+2020-11-30,Groceries,Free Range Eggs,2269
+2020-11-30,Groceries,Almond Butter,4122
+2020-11-30,Groceries,Greek Yogurt,3516
+2020-11-30,Stationaries,A4 Notebook,3691
+2020-11-30,Stationaries,Ballpoint Pen,1160
+2020-11-30,Stationaries,Stapler,1820
+2020-11-30,Stationaries,Highlighter Set,4239
+2020-11-30,Stationaries,Sticky Notes,9091
+2020-11-30,Stationaries,Whiteboard Marker,5897
+2020-11-30,Personal Care,Shampoo,21470
+2020-11-30,Personal Care,Toothpaste,10429
+2020-11-30,Personal Care,Hand Sanitizer,15690
+2020-11-30,Personal Care,Face Wash,18144
+2020-11-30,Personal Care,Body Lotion,13268
+2020-11-30,Personal Care,Deodorant,2619
+2020-11-30,Home Appliances,Electric Kettle,40900
+2020-11-30,Home Appliances,Microwave Oven,9128
+2020-11-30,Home Appliances,Vacuum Cleaner,47969
+2020-11-30,Home Appliances,Air Purifier,7036
+2020-11-30,Home Appliances,Ceiling Fan,42697
+2020-11-30,Home Appliances,Table Lamp,32799
+2020-12-31,Electronics,Apple iPhone 15,27829
+2020-12-31,Electronics,Samsung Galaxy S24,42648
+2020-12-31,Electronics,Sony WH-1000XM5 Headphones,32612
+2020-12-31,Electronics,Dell XPS 13 Laptop,49311
+2020-12-31,Electronics,Apple Watch Series 9,36648
+2020-12-31,Electronics,Canon EOS R10 Camera,11794
+2020-12-31,Groceries,Organic Bananas,1049
+2020-12-31,Groceries,Whole Milk,3379
+2020-12-31,Groceries,Brown Bread,4497
+2020-12-31,Groceries,Free Range Eggs,3157
+2020-12-31,Groceries,Almond Butter,4469
+2020-12-31,Groceries,Greek Yogurt,4752
+2020-12-31,Stationaries,A4 Notebook,3878
+2020-12-31,Stationaries,Ballpoint Pen,4484
+2020-12-31,Stationaries,Stapler,6557
+2020-12-31,Stationaries,Highlighter Set,7626
+2020-12-31,Stationaries,Sticky Notes,3936
+2020-12-31,Stationaries,Whiteboard Marker,8408
+2020-12-31,Personal Care,Shampoo,15233
+2020-12-31,Personal Care,Toothpaste,12395
+2020-12-31,Personal Care,Hand Sanitizer,8739
+2020-12-31,Personal Care,Face Wash,8063
+2020-12-31,Personal Care,Body Lotion,22679
+2020-12-31,Personal Care,Deodorant,13446
+2020-12-31,Home Appliances,Electric Kettle,49332
+2020-12-31,Home Appliances,Microwave Oven,38837
+2020-12-31,Home Appliances,Vacuum Cleaner,31746
+2020-12-31,Home Appliances,Air Purifier,28202
+2020-12-31,Home Appliances,Ceiling Fan,16282
+2020-12-31,Home Appliances,Table Lamp,6112
+2021-01-31,Electronics,Apple iPhone 15,48275
+2021-01-31,Electronics,Samsung Galaxy S24,24640
+2021-01-31,Electronics,Sony WH-1000XM5 Headphones,30058
+2021-01-31,Electronics,Dell XPS 13 Laptop,13807
+2021-01-31,Electronics,Apple Watch Series 9,22921
+2021-01-31,Electronics,Canon EOS R10 Camera,34139
+2021-01-31,Groceries,Organic Bananas,4581
+2021-01-31,Groceries,Whole Milk,4452
+2021-01-31,Groceries,Brown Bread,2171
+2021-01-31,Groceries,Free Range Eggs,1700
+2021-01-31,Groceries,Almond Butter,2214
+2021-01-31,Groceries,Greek Yogurt,1753
+2021-01-31,Stationaries,A4 Notebook,4383
+2021-01-31,Stationaries,Ballpoint Pen,2469
+2021-01-31,Stationaries,Stapler,6933
+2021-01-31,Stationaries,Highlighter Set,8287
+2021-01-31,Stationaries,Sticky Notes,4062
+2021-01-31,Stationaries,Whiteboard Marker,8104
+2021-01-31,Personal Care,Shampoo,19875
+2021-01-31,Personal Care,Toothpaste,7222
+2021-01-31,Personal Care,Hand Sanitizer,4732
+2021-01-31,Personal Care,Face Wash,23575
+2021-01-31,Personal Care,Body Lotion,5697
+2021-01-31,Personal Care,Deodorant,7841
+2021-01-31,Home Appliances,Electric Kettle,10902
+2021-01-31,Home Appliances,Microwave Oven,24400
+2021-01-31,Home Appliances,Vacuum Cleaner,30890
+2021-01-31,Home Appliances,Air Purifier,34324
+2021-01-31,Home Appliances,Ceiling Fan,36833
+2021-01-31,Home Appliances,Table Lamp,13184
+2021-02-28,Electronics,Apple iPhone 15,26760
+2021-02-28,Electronics,Samsung Galaxy S24,29521
+2021-02-28,Electronics,Sony WH-1000XM5 Headphones,15923
+2021-02-28,Electronics,Dell XPS 13 Laptop,12903
+2021-02-28,Electronics,Apple Watch Series 9,32375
+2021-02-28,Electronics,Canon EOS R10 Camera,37188
+2021-02-28,Groceries,Organic Bananas,1874
+2021-02-28,Groceries,Whole Milk,1755
+2021-02-28,Groceries,Brown Bread,3448
+2021-02-28,Groceries,Free Range Eggs,1665
+2021-02-28,Groceries,Almond Butter,2421
+2021-02-28,Groceries,Greek Yogurt,3788
+2021-02-28,Stationaries,A4 Notebook,3507
+2021-02-28,Stationaries,Ballpoint Pen,6763
+2021-02-28,Stationaries,Stapler,7254
+2021-02-28,Stationaries,Highlighter Set,5018
+2021-02-28,Stationaries,Sticky Notes,1914
+2021-02-28,Stationaries,Whiteboard Marker,4618
+2021-02-28,Personal Care,Shampoo,21880
+2021-02-28,Personal Care,Toothpaste,7763
+2021-02-28,Personal Care,Hand Sanitizer,13739
+2021-02-28,Personal Care,Face Wash,7073
+2021-02-28,Personal Care,Body Lotion,7707
+2021-02-28,Personal Care,Deodorant,16807
+2021-02-28,Home Appliances,Electric Kettle,23452
+2021-02-28,Home Appliances,Microwave Oven,43673
+2021-02-28,Home Appliances,Vacuum Cleaner,48783
+2021-02-28,Home Appliances,Air Purifier,25605
+2021-02-28,Home Appliances,Ceiling Fan,11654
+2021-02-28,Home Appliances,Table Lamp,9293
+2021-03-31,Electronics,Apple iPhone 15,43791
+2021-03-31,Electronics,Samsung Galaxy S24,11561
+2021-03-31,Electronics,Sony WH-1000XM5 Headphones,40585
+2021-03-31,Electronics,Dell XPS 13 Laptop,12632
+2021-03-31,Electronics,Apple Watch Series 9,44044
+2021-03-31,Electronics,Canon EOS R10 Camera,15670
+2021-03-31,Groceries,Organic Bananas,2338
+2021-03-31,Groceries,Whole Milk,1165
+2021-03-31,Groceries,Brown Bread,4518
+2021-03-31,Groceries,Free Range Eggs,3128
+2021-03-31,Groceries,Almond Butter,1556
+2021-03-31,Groceries,Greek Yogurt,2195
+2021-03-31,Stationaries,A4 Notebook,8481
+2021-03-31,Stationaries,Ballpoint Pen,2667
+2021-03-31,Stationaries,Stapler,9207
+2021-03-31,Stationaries,Highlighter Set,4014
+2021-03-31,Stationaries,Sticky Notes,8193
+2021-03-31,Stationaries,Whiteboard Marker,7024
+2021-03-31,Personal Care,Shampoo,12615
+2021-03-31,Personal Care,Toothpaste,6791
+2021-03-31,Personal Care,Hand Sanitizer,12910
+2021-03-31,Personal Care,Face Wash,24651
+2021-03-31,Personal Care,Body Lotion,16007
+2021-03-31,Personal Care,Deodorant,4176
+2021-03-31,Home Appliances,Electric Kettle,20348
+2021-03-31,Home Appliances,Microwave Oven,12388
+2021-03-31,Home Appliances,Vacuum Cleaner,42324
+2021-03-31,Home Appliances,Air Purifier,31309
+2021-03-31,Home Appliances,Ceiling Fan,26292
+2021-03-31,Home Appliances,Table Lamp,25405
+2021-04-30,Electronics,Apple iPhone 15,38319
+2021-04-30,Electronics,Samsung Galaxy S24,48901
+2021-04-30,Electronics,Sony WH-1000XM5 Headphones,16648
+2021-04-30,Electronics,Dell XPS 13 Laptop,39051
+2021-04-30,Electronics,Apple Watch Series 9,12294
+2021-04-30,Electronics,Canon EOS R10 Camera,18280
+2021-04-30,Groceries,Organic Bananas,3669
+2021-04-30,Groceries,Whole Milk,4671
+2021-04-30,Groceries,Brown Bread,3789
+2021-04-30,Groceries,Free Range Eggs,1218
+2021-04-30,Groceries,Almond Butter,1269
+2021-04-30,Groceries,Greek Yogurt,4877
+2021-04-30,Stationaries,A4 Notebook,4573
+2021-04-30,Stationaries,Ballpoint Pen,6300
+2021-04-30,Stationaries,Stapler,6280
+2021-04-30,Stationaries,Highlighter Set,1580
+2021-04-30,Stationaries,Sticky Notes,6081
+2021-04-30,Stationaries,Whiteboard Marker,1913
+2021-04-30,Personal Care,Shampoo,12223
+2021-04-30,Personal Care,Toothpaste,11930
+2021-04-30,Personal Care,Hand Sanitizer,4730
+2021-04-30,Personal Care,Face Wash,9764
+2021-04-30,Personal Care,Body Lotion,2610
+2021-04-30,Personal Care,Deodorant,21586
+2021-04-30,Home Appliances,Electric Kettle,30880
+2021-04-30,Home Appliances,Microwave Oven,31026
+2021-04-30,Home Appliances,Vacuum Cleaner,28540
+2021-04-30,Home Appliances,Air Purifier,40171
+2021-04-30,Home Appliances,Ceiling Fan,7799
+2021-04-30,Home Appliances,Table Lamp,34740
+2021-05-31,Electronics,Apple iPhone 15,26179
+2021-05-31,Electronics,Samsung Galaxy S24,25029
+2021-05-31,Electronics,Sony WH-1000XM5 Headphones,19886
+2021-05-31,Electronics,Dell XPS 13 Laptop,35151
+2021-05-31,Electronics,Apple Watch Series 9,47039
+2021-05-31,Electronics,Canon EOS R10 Camera,47931
+2021-05-31,Groceries,Organic Bananas,1047
+2021-05-31,Groceries,Whole Milk,2774
+2021-05-31,Groceries,Brown Bread,4626
+2021-05-31,Groceries,Free Range Eggs,4110
+2021-05-31,Groceries,Almond Butter,2388
+2021-05-31,Groceries,Greek Yogurt,3170
+2021-05-31,Stationaries,A4 Notebook,6152
+2021-05-31,Stationaries,Ballpoint Pen,9880
+2021-05-31,Stationaries,Stapler,3100
+2021-05-31,Stationaries,Highlighter Set,7052
+2021-05-31,Stationaries,Sticky Notes,4490
+2021-05-31,Stationaries,Whiteboard Marker,4243
+2021-05-31,Personal Care,Shampoo,6902
+2021-05-31,Personal Care,Toothpaste,23230
+2021-05-31,Personal Care,Hand Sanitizer,13404
+2021-05-31,Personal Care,Face Wash,4980
+2021-05-31,Personal Care,Body Lotion,13923
+2021-05-31,Personal Care,Deodorant,10863
+2021-05-31,Home Appliances,Electric Kettle,36792
+2021-05-31,Home Appliances,Microwave Oven,34640
+2021-05-31,Home Appliances,Vacuum Cleaner,9407
+2021-05-31,Home Appliances,Air Purifier,16729
+2021-05-31,Home Appliances,Ceiling Fan,48082
+2021-05-31,Home Appliances,Table Lamp,15334
+2021-06-30,Electronics,Apple iPhone 15,48163
+2021-06-30,Electronics,Samsung Galaxy S24,24125
+2021-06-30,Electronics,Sony WH-1000XM5 Headphones,27663
+2021-06-30,Electronics,Dell XPS 13 Laptop,48985
+2021-06-30,Electronics,Apple Watch Series 9,16596
+2021-06-30,Electronics,Canon EOS R10 Camera,13887
+2021-06-30,Groceries,Organic Bananas,2898
+2021-06-30,Groceries,Whole Milk,4948
+2021-06-30,Groceries,Brown Bread,3186
+2021-06-30,Groceries,Free Range Eggs,2861
+2021-06-30,Groceries,Almond Butter,2454
+2021-06-30,Groceries,Greek Yogurt,4888
+2021-06-30,Stationaries,A4 Notebook,8505
+2021-06-30,Stationaries,Ballpoint Pen,1490
+2021-06-30,Stationaries,Stapler,2541
+2021-06-30,Stationaries,Highlighter Set,4766
+2021-06-30,Stationaries,Sticky Notes,7071
+2021-06-30,Stationaries,Whiteboard Marker,3141
+2021-06-30,Personal Care,Shampoo,3066
+2021-06-30,Personal Care,Toothpaste,11802
+2021-06-30,Personal Care,Hand Sanitizer,24541
+2021-06-30,Personal Care,Face Wash,8065
+2021-06-30,Personal Care,Body Lotion,22854
+2021-06-30,Personal Care,Deodorant,14822
+2021-06-30,Home Appliances,Electric Kettle,18769
+2021-06-30,Home Appliances,Microwave Oven,14713
+2021-06-30,Home Appliances,Vacuum Cleaner,21547
+2021-06-30,Home Appliances,Air Purifier,10136
+2021-06-30,Home Appliances,Ceiling Fan,32007
+2021-06-30,Home Appliances,Table Lamp,38212
+2021-07-31,Electronics,Apple iPhone 15,29688
+2021-07-31,Electronics,Samsung Galaxy S24,37904
+2021-07-31,Electronics,Sony WH-1000XM5 Headphones,46146
+2021-07-31,Electronics,Dell XPS 13 Laptop,31974
+2021-07-31,Electronics,Apple Watch Series 9,11358
+2021-07-31,Electronics,Canon EOS R10 Camera,19839
+2021-07-31,Groceries,Organic Bananas,4394
+2021-07-31,Groceries,Whole Milk,3528
+2021-07-31,Groceries,Brown Bread,3688
+2021-07-31,Groceries,Free Range Eggs,4846
+2021-07-31,Groceries,Almond Butter,4720
+2021-07-31,Groceries,Greek Yogurt,2417
+2021-07-31,Stationaries,A4 Notebook,3125
+2021-07-31,Stationaries,Ballpoint Pen,2636
+2021-07-31,Stationaries,Stapler,2169
+2021-07-31,Stationaries,Highlighter Set,8889
+2021-07-31,Stationaries,Sticky Notes,5414
+2021-07-31,Stationaries,Whiteboard Marker,7145
+2021-07-31,Personal Care,Shampoo,9401
+2021-07-31,Personal Care,Toothpaste,15154
+2021-07-31,Personal Care,Hand Sanitizer,22230
+2021-07-31,Personal Care,Face Wash,18528
+2021-07-31,Personal Care,Body Lotion,8823
+2021-07-31,Personal Care,Deodorant,24826
+2021-07-31,Home Appliances,Electric Kettle,42620
+2021-07-31,Home Appliances,Microwave Oven,17165
+2021-07-31,Home Appliances,Vacuum Cleaner,37268
+2021-07-31,Home Appliances,Air Purifier,26994
+2021-07-31,Home Appliances,Ceiling Fan,32849
+2021-07-31,Home Appliances,Table Lamp,11198
+2021-08-31,Electronics,Apple iPhone 15,45640
+2021-08-31,Electronics,Samsung Galaxy S24,38760
+2021-08-31,Electronics,Sony WH-1000XM5 Headphones,32881
+2021-08-31,Electronics,Dell XPS 13 Laptop,30630
+2021-08-31,Electronics,Apple Watch Series 9,27242
+2021-08-31,Electronics,Canon EOS R10 Camera,23703
+2021-08-31,Groceries,Organic Bananas,1342
+2021-08-31,Groceries,Whole Milk,2859
+2021-08-31,Groceries,Brown Bread,1828
+2021-08-31,Groceries,Free Range Eggs,4283
+2021-08-31,Groceries,Almond Butter,4242
+2021-08-31,Groceries,Greek Yogurt,2802
+2021-08-31,Stationaries,A4 Notebook,9256
+2021-08-31,Stationaries,Ballpoint Pen,5346
+2021-08-31,Stationaries,Stapler,4573
+2021-08-31,Stationaries,Highlighter Set,4887
+2021-08-31,Stationaries,Sticky Notes,5033
+2021-08-31,Stationaries,Whiteboard Marker,3726
+2021-08-31,Personal Care,Shampoo,18292
+2021-08-31,Personal Care,Toothpaste,12728
+2021-08-31,Personal Care,Hand Sanitizer,9756
+2021-08-31,Personal Care,Face Wash,12089
+2021-08-31,Personal Care,Body Lotion,18187
+2021-08-31,Personal Care,Deodorant,19935
+2021-08-31,Home Appliances,Electric Kettle,19183
+2021-08-31,Home Appliances,Microwave Oven,8398
+2021-08-31,Home Appliances,Vacuum Cleaner,42634
+2021-08-31,Home Appliances,Air Purifier,47979
+2021-08-31,Home Appliances,Ceiling Fan,5258
+2021-08-31,Home Appliances,Table Lamp,16488
+2021-09-30,Electronics,Apple iPhone 15,41117
+2021-09-30,Electronics,Samsung Galaxy S24,19199
+2021-09-30,Electronics,Sony WH-1000XM5 Headphones,20174
+2021-09-30,Electronics,Dell XPS 13 Laptop,36134
+2021-09-30,Electronics,Apple Watch Series 9,40252
+2021-09-30,Electronics,Canon EOS R10 Camera,28440
+2021-09-30,Groceries,Organic Bananas,2981
+2021-09-30,Groceries,Whole Milk,4925
+2021-09-30,Groceries,Brown Bread,1546
+2021-09-30,Groceries,Free Range Eggs,3839
+2021-09-30,Groceries,Almond Butter,3172
+2021-09-30,Groceries,Greek Yogurt,2052
+2021-09-30,Stationaries,A4 Notebook,5128
+2021-09-30,Stationaries,Ballpoint Pen,8924
+2021-09-30,Stationaries,Stapler,8530
+2021-09-30,Stationaries,Highlighter Set,5142
+2021-09-30,Stationaries,Sticky Notes,4407
+2021-09-30,Stationaries,Whiteboard Marker,7479
+2021-09-30,Personal Care,Shampoo,21439
+2021-09-30,Personal Care,Toothpaste,18245
+2021-09-30,Personal Care,Hand Sanitizer,17212
+2021-09-30,Personal Care,Face Wash,3521
+2021-09-30,Personal Care,Body Lotion,21905
+2021-09-30,Personal Care,Deodorant,6775
+2021-09-30,Home Appliances,Electric Kettle,46379
+2021-09-30,Home Appliances,Microwave Oven,15810
+2021-09-30,Home Appliances,Vacuum Cleaner,38604
+2021-09-30,Home Appliances,Air Purifier,24417
+2021-09-30,Home Appliances,Ceiling Fan,16632
+2021-09-30,Home Appliances,Table Lamp,42190
+2021-10-31,Electronics,Apple iPhone 15,21923
+2021-10-31,Electronics,Samsung Galaxy S24,40338
+2021-10-31,Electronics,Sony WH-1000XM5 Headphones,30251
+2021-10-31,Electronics,Dell XPS 13 Laptop,13682
+2021-10-31,Electronics,Apple Watch Series 9,21841
+2021-10-31,Electronics,Canon EOS R10 Camera,20692
+2021-10-31,Groceries,Organic Bananas,4909
+2021-10-31,Groceries,Whole Milk,1335
+2021-10-31,Groceries,Brown Bread,2099
+2021-10-31,Groceries,Free Range Eggs,4725
+2021-10-31,Groceries,Almond Butter,4853
+2021-10-31,Groceries,Greek Yogurt,2600
+2021-10-31,Stationaries,A4 Notebook,4867
+2021-10-31,Stationaries,Ballpoint Pen,2539
+2021-10-31,Stationaries,Stapler,4606
+2021-10-31,Stationaries,Highlighter Set,2499
+2021-10-31,Stationaries,Sticky Notes,6551
+2021-10-31,Stationaries,Whiteboard Marker,9431
+2021-10-31,Personal Care,Shampoo,16048
+2021-10-31,Personal Care,Toothpaste,15594
+2021-10-31,Personal Care,Hand Sanitizer,10729
+2021-10-31,Personal Care,Face Wash,3266
+2021-10-31,Personal Care,Body Lotion,5377
+2021-10-31,Personal Care,Deodorant,3860
+2021-10-31,Home Appliances,Electric Kettle,18935
+2021-10-31,Home Appliances,Microwave Oven,11641
+2021-10-31,Home Appliances,Vacuum Cleaner,40190
+2021-10-31,Home Appliances,Air Purifier,13026
+2021-10-31,Home Appliances,Ceiling Fan,17234
+2021-10-31,Home Appliances,Table Lamp,44403
+2021-11-30,Electronics,Apple iPhone 15,46789
+2021-11-30,Electronics,Samsung Galaxy S24,33385
+2021-11-30,Electronics,Sony WH-1000XM5 Headphones,43310
+2021-11-30,Electronics,Dell XPS 13 Laptop,23250
+2021-11-30,Electronics,Apple Watch Series 9,42131
+2021-11-30,Electronics,Canon EOS R10 Camera,34173
+2021-11-30,Groceries,Organic Bananas,1514
+2021-11-30,Groceries,Whole Milk,2197
+2021-11-30,Groceries,Brown Bread,1282
+2021-11-30,Groceries,Free Range Eggs,2700
+2021-11-30,Groceries,Almond Butter,2817
+2021-11-30,Groceries,Greek Yogurt,2195
+2021-11-30,Stationaries,A4 Notebook,6180
+2021-11-30,Stationaries,Ballpoint Pen,3046
+2021-11-30,Stationaries,Stapler,5085
+2021-11-30,Stationaries,Highlighter Set,7414
+2021-11-30,Stationaries,Sticky Notes,3675
+2021-11-30,Stationaries,Whiteboard Marker,8053
+2021-11-30,Personal Care,Shampoo,9321
+2021-11-30,Personal Care,Toothpaste,21915
+2021-11-30,Personal Care,Hand Sanitizer,15622
+2021-11-30,Personal Care,Face Wash,3879
+2021-11-30,Personal Care,Body Lotion,4605
+2021-11-30,Personal Care,Deodorant,16485
+2021-11-30,Home Appliances,Electric Kettle,12027
+2021-11-30,Home Appliances,Microwave Oven,40471
+2021-11-30,Home Appliances,Vacuum Cleaner,16423
+2021-11-30,Home Appliances,Air Purifier,44629
+2021-11-30,Home Appliances,Ceiling Fan,44908
+2021-11-30,Home Appliances,Table Lamp,21343
+2021-12-31,Electronics,Apple iPhone 15,27134
+2021-12-31,Electronics,Samsung Galaxy S24,49557
+2021-12-31,Electronics,Sony WH-1000XM5 Headphones,14662
+2021-12-31,Electronics,Dell XPS 13 Laptop,40674
+2021-12-31,Electronics,Apple Watch Series 9,14066
+2021-12-31,Electronics,Canon EOS R10 Camera,49988
+2021-12-31,Groceries,Organic Bananas,2370
+2021-12-31,Groceries,Whole Milk,4172
+2021-12-31,Groceries,Brown Bread,4365
+2021-12-31,Groceries,Free Range Eggs,3122
+2021-12-31,Groceries,Almond Butter,3958
+2021-12-31,Groceries,Greek Yogurt,3775
+2021-12-31,Stationaries,A4 Notebook,1756
+2021-12-31,Stationaries,Ballpoint Pen,2623
+2021-12-31,Stationaries,Stapler,5098
+2021-12-31,Stationaries,Highlighter Set,9613
+2021-12-31,Stationaries,Sticky Notes,8990
+2021-12-31,Stationaries,Whiteboard Marker,8798
+2021-12-31,Personal Care,Shampoo,22028
+2021-12-31,Personal Care,Toothpaste,15745
+2021-12-31,Personal Care,Hand Sanitizer,2443
+2021-12-31,Personal Care,Face Wash,7191
+2021-12-31,Personal Care,Body Lotion,4904
+2021-12-31,Personal Care,Deodorant,11585
+2021-12-31,Home Appliances,Electric Kettle,24559
+2021-12-31,Home Appliances,Microwave Oven,13629
+2021-12-31,Home Appliances,Vacuum Cleaner,24853
+2021-12-31,Home Appliances,Air Purifier,49732
+2021-12-31,Home Appliances,Ceiling Fan,44788
+2021-12-31,Home Appliances,Table Lamp,37394
+2022-01-31,Electronics,Apple iPhone 15,41327
+2022-01-31,Electronics,Samsung Galaxy S24,37609
+2022-01-31,Electronics,Sony WH-1000XM5 Headphones,20217
+2022-01-31,Electronics,Dell XPS 13 Laptop,32831
+2022-01-31,Electronics,Apple Watch Series 9,42156
+2022-01-31,Electronics,Canon EOS R10 Camera,43124
+2022-01-31,Groceries,Organic Bananas,4886
+2022-01-31,Groceries,Whole Milk,2761
+2022-01-31,Groceries,Brown Bread,1733
+2022-01-31,Groceries,Free Range Eggs,4386
+2022-01-31,Groceries,Almond Butter,3915
+2022-01-31,Groceries,Greek Yogurt,3565
+2022-01-31,Stationaries,A4 Notebook,7017
+2022-01-31,Stationaries,Ballpoint Pen,4502
+2022-01-31,Stationaries,Stapler,6183
+2022-01-31,Stationaries,Highlighter Set,8520
+2022-01-31,Stationaries,Sticky Notes,8362
+2022-01-31,Stationaries,Whiteboard Marker,8773
+2022-01-31,Personal Care,Shampoo,3491
+2022-01-31,Personal Care,Toothpaste,22269
+2022-01-31,Personal Care,Hand Sanitizer,23186
+2022-01-31,Personal Care,Face Wash,2753
+2022-01-31,Personal Care,Body Lotion,17422
+2022-01-31,Personal Care,Deodorant,4493
+2022-01-31,Home Appliances,Electric Kettle,19641
+2022-01-31,Home Appliances,Microwave Oven,15752
+2022-01-31,Home Appliances,Vacuum Cleaner,37959
+2022-01-31,Home Appliances,Air Purifier,6688
+2022-01-31,Home Appliances,Ceiling Fan,7100
+2022-01-31,Home Appliances,Table Lamp,19032
+2022-02-28,Electronics,Apple iPhone 15,40510
+2022-02-28,Electronics,Samsung Galaxy S24,13802
+2022-02-28,Electronics,Sony WH-1000XM5 Headphones,26649
+2022-02-28,Electronics,Dell XPS 13 Laptop,44194
+2022-02-28,Electronics,Apple Watch Series 9,31719
+2022-02-28,Electronics,Canon EOS R10 Camera,31744
+2022-02-28,Groceries,Organic Bananas,3714
+2022-02-28,Groceries,Whole Milk,4616
+2022-02-28,Groceries,Brown Bread,4121
+2022-02-28,Groceries,Free Range Eggs,1064
+2022-02-28,Groceries,Almond Butter,1310
+2022-02-28,Groceries,Greek Yogurt,3232
+2022-02-28,Stationaries,A4 Notebook,4532
+2022-02-28,Stationaries,Ballpoint Pen,5714
+2022-02-28,Stationaries,Stapler,3545
+2022-02-28,Stationaries,Highlighter Set,3915
+2022-02-28,Stationaries,Sticky Notes,8955
+2022-02-28,Stationaries,Whiteboard Marker,2513
+2022-02-28,Personal Care,Shampoo,16060
+2022-02-28,Personal Care,Toothpaste,20498
+2022-02-28,Personal Care,Hand Sanitizer,13465
+2022-02-28,Personal Care,Face Wash,6996
+2022-02-28,Personal Care,Body Lotion,11847
+2022-02-28,Personal Care,Deodorant,2942
+2022-02-28,Home Appliances,Electric Kettle,9628
+2022-02-28,Home Appliances,Microwave Oven,20279
+2022-02-28,Home Appliances,Vacuum Cleaner,18357
+2022-02-28,Home Appliances,Air Purifier,12488
+2022-02-28,Home Appliances,Ceiling Fan,11013
+2022-02-28,Home Appliances,Table Lamp,47422
+2022-03-31,Electronics,Apple iPhone 15,44575
+2022-03-31,Electronics,Samsung Galaxy S24,21654
+2022-03-31,Electronics,Sony WH-1000XM5 Headphones,30744
+2022-03-31,Electronics,Dell XPS 13 Laptop,28718
+2022-03-31,Electronics,Apple Watch Series 9,47545
+2022-03-31,Electronics,Canon EOS R10 Camera,15240
+2022-03-31,Groceries,Organic Bananas,4626
+2022-03-31,Groceries,Whole Milk,4540
+2022-03-31,Groceries,Brown Bread,2424
+2022-03-31,Groceries,Free Range Eggs,2556
+2022-03-31,Groceries,Almond Butter,4383
+2022-03-31,Groceries,Greek Yogurt,4005
+2022-03-31,Stationaries,A4 Notebook,7601
+2022-03-31,Stationaries,Ballpoint Pen,7843
+2022-03-31,Stationaries,Stapler,2875
+2022-03-31,Stationaries,Highlighter Set,6585
+2022-03-31,Stationaries,Sticky Notes,9327
+2022-03-31,Stationaries,Whiteboard Marker,4440
+2022-03-31,Personal Care,Shampoo,10511
+2022-03-31,Personal Care,Toothpaste,13874
+2022-03-31,Personal Care,Hand Sanitizer,5047
+2022-03-31,Personal Care,Face Wash,14909
+2022-03-31,Personal Care,Body Lotion,14277
+2022-03-31,Personal Care,Deodorant,6079
+2022-03-31,Home Appliances,Electric Kettle,28019
+2022-03-31,Home Appliances,Microwave Oven,24105
+2022-03-31,Home Appliances,Vacuum Cleaner,30564
+2022-03-31,Home Appliances,Air Purifier,39430
+2022-03-31,Home Appliances,Ceiling Fan,24477
+2022-03-31,Home Appliances,Table Lamp,12417
+2022-04-30,Electronics,Apple iPhone 15,43512
+2022-04-30,Electronics,Samsung Galaxy S24,26579
+2022-04-30,Electronics,Sony WH-1000XM5 Headphones,18049
+2022-04-30,Electronics,Dell XPS 13 Laptop,41222
+2022-04-30,Electronics,Apple Watch Series 9,41012
+2022-04-30,Electronics,Canon EOS R10 Camera,16323
+2022-04-30,Groceries,Organic Bananas,2217
+2022-04-30,Groceries,Whole Milk,3019
+2022-04-30,Groceries,Brown Bread,2593
+2022-04-30,Groceries,Free Range Eggs,3141
+2022-04-30,Groceries,Almond Butter,3775
+2022-04-30,Groceries,Greek Yogurt,1182
+2022-04-30,Stationaries,A4 Notebook,2307
+2022-04-30,Stationaries,Ballpoint Pen,7469
+2022-04-30,Stationaries,Stapler,2343
+2022-04-30,Stationaries,Highlighter Set,5846
+2022-04-30,Stationaries,Sticky Notes,3932
+2022-04-30,Stationaries,Whiteboard Marker,1365
+2022-04-30,Personal Care,Shampoo,23313
+2022-04-30,Personal Care,Toothpaste,14614
+2022-04-30,Personal Care,Hand Sanitizer,17362
+2022-04-30,Personal Care,Face Wash,11100
+2022-04-30,Personal Care,Body Lotion,6646
+2022-04-30,Personal Care,Deodorant,21001
+2022-04-30,Home Appliances,Electric Kettle,28045
+2022-04-30,Home Appliances,Microwave Oven,38201
+2022-04-30,Home Appliances,Vacuum Cleaner,49829
+2022-04-30,Home Appliances,Air Purifier,28405
+2022-04-30,Home Appliances,Ceiling Fan,12538
+2022-04-30,Home Appliances,Table Lamp,47713
+2022-05-31,Electronics,Apple iPhone 15,32422
+2022-05-31,Electronics,Samsung Galaxy S24,49485
+2022-05-31,Electronics,Sony WH-1000XM5 Headphones,21439
+2022-05-31,Electronics,Dell XPS 13 Laptop,48773
+2022-05-31,Electronics,Apple Watch Series 9,28979
+2022-05-31,Electronics,Canon EOS R10 Camera,44881
+2022-05-31,Groceries,Organic Bananas,2056
+2022-05-31,Groceries,Whole Milk,3284
+2022-05-31,Groceries,Brown Bread,4253
+2022-05-31,Groceries,Free Range Eggs,4138
+2022-05-31,Groceries,Almond Butter,4819
+2022-05-31,Groceries,Greek Yogurt,4511
+2022-05-31,Stationaries,A4 Notebook,2213
+2022-05-31,Stationaries,Ballpoint Pen,4964
+2022-05-31,Stationaries,Stapler,7210
+2022-05-31,Stationaries,Highlighter Set,5057
+2022-05-31,Stationaries,Sticky Notes,2421
+2022-05-31,Stationaries,Whiteboard Marker,8761
+2022-05-31,Personal Care,Shampoo,14428
+2022-05-31,Personal Care,Toothpaste,20498
+2022-05-31,Personal Care,Hand Sanitizer,4105
+2022-05-31,Personal Care,Face Wash,10698
+2022-05-31,Personal Care,Body Lotion,16733
+2022-05-31,Personal Care,Deodorant,5574
+2022-05-31,Home Appliances,Electric Kettle,42093
+2022-05-31,Home Appliances,Microwave Oven,8816
+2022-05-31,Home Appliances,Vacuum Cleaner,15092
+2022-05-31,Home Appliances,Air Purifier,43680
+2022-05-31,Home Appliances,Ceiling Fan,48324
+2022-05-31,Home Appliances,Table Lamp,23711
+2022-06-30,Electronics,Apple iPhone 15,39421
+2022-06-30,Electronics,Samsung Galaxy S24,41220
+2022-06-30,Electronics,Sony WH-1000XM5 Headphones,48028
+2022-06-30,Electronics,Dell XPS 13 Laptop,34118
+2022-06-30,Electronics,Apple Watch Series 9,45147
+2022-06-30,Electronics,Canon EOS R10 Camera,27352
+2022-06-30,Groceries,Organic Bananas,1718
+2022-06-30,Groceries,Whole Milk,1056
+2022-06-30,Groceries,Brown Bread,4165
+2022-06-30,Groceries,Free Range Eggs,3467
+2022-06-30,Groceries,Almond Butter,3822
+2022-06-30,Groceries,Greek Yogurt,3605
+2022-06-30,Stationaries,A4 Notebook,3895
+2022-06-30,Stationaries,Ballpoint Pen,7844
+2022-06-30,Stationaries,Stapler,5322
+2022-06-30,Stationaries,Highlighter Set,9011
+2022-06-30,Stationaries,Sticky Notes,4338
+2022-06-30,Stationaries,Whiteboard Marker,8197
+2022-06-30,Personal Care,Shampoo,12429
+2022-06-30,Personal Care,Toothpaste,8041
+2022-06-30,Personal Care,Hand Sanitizer,20374
+2022-06-30,Personal Care,Face Wash,8166
+2022-06-30,Personal Care,Body Lotion,12693
+2022-06-30,Personal Care,Deodorant,9731
+2022-06-30,Home Appliances,Electric Kettle,12695
+2022-06-30,Home Appliances,Microwave Oven,5469
+2022-06-30,Home Appliances,Vacuum Cleaner,24982
+2022-06-30,Home Appliances,Air Purifier,27308
+2022-06-30,Home Appliances,Ceiling Fan,44871
+2022-06-30,Home Appliances,Table Lamp,44132
+2022-07-31,Electronics,Apple iPhone 15,30926
+2022-07-31,Electronics,Samsung Galaxy S24,13621
+2022-07-31,Electronics,Sony WH-1000XM5 Headphones,49973
+2022-07-31,Electronics,Dell XPS 13 Laptop,18329
+2022-07-31,Electronics,Apple Watch Series 9,40872
+2022-07-31,Electronics,Canon EOS R10 Camera,14881
+2022-07-31,Groceries,Organic Bananas,2895
+2022-07-31,Groceries,Whole Milk,2911
+2022-07-31,Groceries,Brown Bread,2628
+2022-07-31,Groceries,Free Range Eggs,4365
+2022-07-31,Groceries,Almond Butter,1397
+2022-07-31,Groceries,Greek Yogurt,2515
+2022-07-31,Stationaries,A4 Notebook,7391
+2022-07-31,Stationaries,Ballpoint Pen,9390
+2022-07-31,Stationaries,Stapler,5354
+2022-07-31,Stationaries,Highlighter Set,7682
+2022-07-31,Stationaries,Sticky Notes,6680
+2022-07-31,Stationaries,Whiteboard Marker,2701
+2022-07-31,Personal Care,Shampoo,8139
+2022-07-31,Personal Care,Toothpaste,20015
+2022-07-31,Personal Care,Hand Sanitizer,13873
+2022-07-31,Personal Care,Face Wash,8125
+2022-07-31,Personal Care,Body Lotion,22239
+2022-07-31,Personal Care,Deodorant,21792
+2022-07-31,Home Appliances,Electric Kettle,23338
+2022-07-31,Home Appliances,Microwave Oven,14994
+2022-07-31,Home Appliances,Vacuum Cleaner,19487
+2022-07-31,Home Appliances,Air Purifier,16262
+2022-07-31,Home Appliances,Ceiling Fan,34349
+2022-07-31,Home Appliances,Table Lamp,31988
+2022-08-31,Electronics,Apple iPhone 15,47238
+2022-08-31,Electronics,Samsung Galaxy S24,38825
+2022-08-31,Electronics,Sony WH-1000XM5 Headphones,41148
+2022-08-31,Electronics,Dell XPS 13 Laptop,36439
+2022-08-31,Electronics,Apple Watch Series 9,23504
+2022-08-31,Electronics,Canon EOS R10 Camera,29097
+2022-08-31,Groceries,Organic Bananas,2258
+2022-08-31,Groceries,Whole Milk,4555
+2022-08-31,Groceries,Brown Bread,1103
+2022-08-31,Groceries,Free Range Eggs,3749
+2022-08-31,Groceries,Almond Butter,2554
+2022-08-31,Groceries,Greek Yogurt,4097
+2022-08-31,Stationaries,A4 Notebook,4917
+2022-08-31,Stationaries,Ballpoint Pen,3993
+2022-08-31,Stationaries,Stapler,5393
+2022-08-31,Stationaries,Highlighter Set,2311
+2022-08-31,Stationaries,Sticky Notes,2830
+2022-08-31,Stationaries,Whiteboard Marker,8756
+2022-08-31,Personal Care,Shampoo,19749
+2022-08-31,Personal Care,Toothpaste,15461
+2022-08-31,Personal Care,Hand Sanitizer,11879
+2022-08-31,Personal Care,Face Wash,21150
+2022-08-31,Personal Care,Body Lotion,5787
+2022-08-31,Personal Care,Deodorant,12126
+2022-08-31,Home Appliances,Electric Kettle,39220
+2022-08-31,Home Appliances,Microwave Oven,15900
+2022-08-31,Home Appliances,Vacuum Cleaner,42900
+2022-08-31,Home Appliances,Air Purifier,30376
+2022-08-31,Home Appliances,Ceiling Fan,17922
+2022-08-31,Home Appliances,Table Lamp,12175
+2022-09-30,Electronics,Apple iPhone 15,45126
+2022-09-30,Electronics,Samsung Galaxy S24,37317
+2022-09-30,Electronics,Sony WH-1000XM5 Headphones,12425
+2022-09-30,Electronics,Dell XPS 13 Laptop,34809
+2022-09-30,Electronics,Apple Watch Series 9,22020
+2022-09-30,Electronics,Canon EOS R10 Camera,34218
+2022-09-30,Groceries,Organic Bananas,3222
+2022-09-30,Groceries,Whole Milk,4196
+2022-09-30,Groceries,Brown Bread,2900
+2022-09-30,Groceries,Free Range Eggs,4883
+2022-09-30,Groceries,Almond Butter,2240
+2022-09-30,Groceries,Greek Yogurt,4384
+2022-09-30,Stationaries,A4 Notebook,4485
+2022-09-30,Stationaries,Ballpoint Pen,1535
+2022-09-30,Stationaries,Stapler,5778
+2022-09-30,Stationaries,Highlighter Set,7797
+2022-09-30,Stationaries,Sticky Notes,1032
+2022-09-30,Stationaries,Whiteboard Marker,3808
+2022-09-30,Personal Care,Shampoo,19820
+2022-09-30,Personal Care,Toothpaste,12323
+2022-09-30,Personal Care,Hand Sanitizer,17765
+2022-09-30,Personal Care,Face Wash,10029
+2022-09-30,Personal Care,Body Lotion,4004
+2022-09-30,Personal Care,Deodorant,3251
+2022-09-30,Home Appliances,Electric Kettle,44147
+2022-09-30,Home Appliances,Microwave Oven,5194
+2022-09-30,Home Appliances,Vacuum Cleaner,10092
+2022-09-30,Home Appliances,Air Purifier,46513
+2022-09-30,Home Appliances,Ceiling Fan,43336
+2022-09-30,Home Appliances,Table Lamp,23050
+2022-10-31,Electronics,Apple iPhone 15,43953
+2022-10-31,Electronics,Samsung Galaxy S24,10573
+2022-10-31,Electronics,Sony WH-1000XM5 Headphones,18209
+2022-10-31,Electronics,Dell XPS 13 Laptop,19067
+2022-10-31,Electronics,Apple Watch Series 9,31172
+2022-10-31,Electronics,Canon EOS R10 Camera,47857
+2022-10-31,Groceries,Organic Bananas,2861
+2022-10-31,Groceries,Whole Milk,4213
+2022-10-31,Groceries,Brown Bread,1455
+2022-10-31,Groceries,Free Range Eggs,1462
+2022-10-31,Groceries,Almond Butter,2128
+2022-10-31,Groceries,Greek Yogurt,1102
+2022-10-31,Stationaries,A4 Notebook,4680
+2022-10-31,Stationaries,Ballpoint Pen,8346
+2022-10-31,Stationaries,Stapler,2099
+2022-10-31,Stationaries,Highlighter Set,1207
+2022-10-31,Stationaries,Sticky Notes,3322
+2022-10-31,Stationaries,Whiteboard Marker,4710
+2022-10-31,Personal Care,Shampoo,6780
+2022-10-31,Personal Care,Toothpaste,24755
+2022-10-31,Personal Care,Hand Sanitizer,4548
+2022-10-31,Personal Care,Face Wash,11220
+2022-10-31,Personal Care,Body Lotion,7252
+2022-10-31,Personal Care,Deodorant,13708
+2022-10-31,Home Appliances,Electric Kettle,28709
+2022-10-31,Home Appliances,Microwave Oven,38754
+2022-10-31,Home Appliances,Vacuum Cleaner,15220
+2022-10-31,Home Appliances,Air Purifier,45129
+2022-10-31,Home Appliances,Ceiling Fan,30011
+2022-10-31,Home Appliances,Table Lamp,17639
+2022-11-30,Electronics,Apple iPhone 15,46524
+2022-11-30,Electronics,Samsung Galaxy S24,40182
+2022-11-30,Electronics,Sony WH-1000XM5 Headphones,32056
+2022-11-30,Electronics,Dell XPS 13 Laptop,25140
+2022-11-30,Electronics,Apple Watch Series 9,13060
+2022-11-30,Electronics,Canon EOS R10 Camera,41684
+2022-11-30,Groceries,Organic Bananas,1558
+2022-11-30,Groceries,Whole Milk,1509
+2022-11-30,Groceries,Brown Bread,4334
+2022-11-30,Groceries,Free Range Eggs,1653
+2022-11-30,Groceries,Almond Butter,4051
+2022-11-30,Groceries,Greek Yogurt,2741
+2022-11-30,Stationaries,A4 Notebook,7874
+2022-11-30,Stationaries,Ballpoint Pen,5957
+2022-11-30,Stationaries,Stapler,5440
+2022-11-30,Stationaries,Highlighter Set,4112
+2022-11-30,Stationaries,Sticky Notes,3511
+2022-11-30,Stationaries,Whiteboard Marker,3071
+2022-11-30,Personal Care,Shampoo,24023
+2022-11-30,Personal Care,Toothpaste,9555
+2022-11-30,Personal Care,Hand Sanitizer,13356
+2022-11-30,Personal Care,Face Wash,17578
+2022-11-30,Personal Care,Body Lotion,12692
+2022-11-30,Personal Care,Deodorant,16286
+2022-11-30,Home Appliances,Electric Kettle,38144
+2022-11-30,Home Appliances,Microwave Oven,44872
+2022-11-30,Home Appliances,Vacuum Cleaner,25141
+2022-11-30,Home Appliances,Air Purifier,6021
+2022-11-30,Home Appliances,Ceiling Fan,25604
+2022-11-30,Home Appliances,Table Lamp,12218
+2022-12-31,Electronics,Apple iPhone 15,48246
+2022-12-31,Electronics,Samsung Galaxy S24,45027
+2022-12-31,Electronics,Sony WH-1000XM5 Headphones,49540
+2022-12-31,Electronics,Dell XPS 13 Laptop,44204
+2022-12-31,Electronics,Apple Watch Series 9,45906
+2022-12-31,Electronics,Canon EOS R10 Camera,12921
+2022-12-31,Groceries,Organic Bananas,2090
+2022-12-31,Groceries,Whole Milk,4942
+2022-12-31,Groceries,Brown Bread,4072
+2022-12-31,Groceries,Free Range Eggs,2235
+2022-12-31,Groceries,Almond Butter,3228
+2022-12-31,Groceries,Greek Yogurt,4140
+2022-12-31,Stationaries,A4 Notebook,9897
+2022-12-31,Stationaries,Ballpoint Pen,4831
+2022-12-31,Stationaries,Stapler,7591
+2022-12-31,Stationaries,Highlighter Set,8921
+2022-12-31,Stationaries,Sticky Notes,7013
+2022-12-31,Stationaries,Whiteboard Marker,2604
+2022-12-31,Personal Care,Shampoo,13326
+2022-12-31,Personal Care,Toothpaste,22224
+2022-12-31,Personal Care,Hand Sanitizer,21184
+2022-12-31,Personal Care,Face Wash,24653
+2022-12-31,Personal Care,Body Lotion,20837
+2022-12-31,Personal Care,Deodorant,21139
+2022-12-31,Home Appliances,Electric Kettle,23464
+2022-12-31,Home Appliances,Microwave Oven,19555
+2022-12-31,Home Appliances,Vacuum Cleaner,34197
+2022-12-31,Home Appliances,Air Purifier,44617
+2022-12-31,Home Appliances,Ceiling Fan,18378
+2022-12-31,Home Appliances,Table Lamp,44031
+2023-01-31,Electronics,Apple iPhone 15,44866
+2023-01-31,Electronics,Samsung Galaxy S24,38690
+2023-01-31,Electronics,Sony WH-1000XM5 Headphones,28538
+2023-01-31,Electronics,Dell XPS 13 Laptop,33451
+2023-01-31,Electronics,Apple Watch Series 9,37365
+2023-01-31,Electronics,Canon EOS R10 Camera,34297
+2023-01-31,Groceries,Organic Bananas,1770
+2023-01-31,Groceries,Whole Milk,1918
+2023-01-31,Groceries,Brown Bread,4680
+2023-01-31,Groceries,Free Range Eggs,4830
+2023-01-31,Groceries,Almond Butter,3371
+2023-01-31,Groceries,Greek Yogurt,3120
+2023-01-31,Stationaries,A4 Notebook,6751
+2023-01-31,Stationaries,Ballpoint Pen,2018
+2023-01-31,Stationaries,Stapler,1872
+2023-01-31,Stationaries,Highlighter Set,2496
+2023-01-31,Stationaries,Sticky Notes,9421
+2023-01-31,Stationaries,Whiteboard Marker,6460
+2023-01-31,Personal Care,Shampoo,9600
+2023-01-31,Personal Care,Toothpaste,3360
+2023-01-31,Personal Care,Hand Sanitizer,13802
+2023-01-31,Personal Care,Face Wash,9794
+2023-01-31,Personal Care,Body Lotion,24857
+2023-01-31,Personal Care,Deodorant,23207
+2023-01-31,Home Appliances,Electric Kettle,30562
+2023-01-31,Home Appliances,Microwave Oven,43211
+2023-01-31,Home Appliances,Vacuum Cleaner,13975
+2023-01-31,Home Appliances,Air Purifier,38567
+2023-01-31,Home Appliances,Ceiling Fan,37956
+2023-01-31,Home Appliances,Table Lamp,16049
+2023-02-28,Electronics,Apple iPhone 15,40345
+2023-02-28,Electronics,Samsung Galaxy S24,43532
+2023-02-28,Electronics,Sony WH-1000XM5 Headphones,28842
+2023-02-28,Electronics,Dell XPS 13 Laptop,39701
+2023-02-28,Electronics,Apple Watch Series 9,35436
+2023-02-28,Electronics,Canon EOS R10 Camera,14492
+2023-02-28,Groceries,Organic Bananas,4192
+2023-02-28,Groceries,Whole Milk,4488
+2023-02-28,Groceries,Brown Bread,1937
+2023-02-28,Groceries,Free Range Eggs,4322
+2023-02-28,Groceries,Almond Butter,4089
+2023-02-28,Groceries,Greek Yogurt,2956
+2023-02-28,Stationaries,A4 Notebook,5387
+2023-02-28,Stationaries,Ballpoint Pen,8133
+2023-02-28,Stationaries,Stapler,9904
+2023-02-28,Stationaries,Highlighter Set,1764
+2023-02-28,Stationaries,Sticky Notes,8333
+2023-02-28,Stationaries,Whiteboard Marker,8608
+2023-02-28,Personal Care,Shampoo,16228
+2023-02-28,Personal Care,Toothpaste,19318
+2023-02-28,Personal Care,Hand Sanitizer,15327
+2023-02-28,Personal Care,Face Wash,8204
+2023-02-28,Personal Care,Body Lotion,15983
+2023-02-28,Personal Care,Deodorant,9770
+2023-02-28,Home Appliances,Electric Kettle,22070
+2023-02-28,Home Appliances,Microwave Oven,26645
+2023-02-28,Home Appliances,Vacuum Cleaner,26188
+2023-02-28,Home Appliances,Air Purifier,38710
+2023-02-28,Home Appliances,Ceiling Fan,45407
+2023-02-28,Home Appliances,Table Lamp,43121
+2023-03-31,Electronics,Apple iPhone 15,36757
+2023-03-31,Electronics,Samsung Galaxy S24,14051
+2023-03-31,Electronics,Sony WH-1000XM5 Headphones,11212
+2023-03-31,Electronics,Dell XPS 13 Laptop,28316
+2023-03-31,Electronics,Apple Watch Series 9,16010
+2023-03-31,Electronics,Canon EOS R10 Camera,12577
+2023-03-31,Groceries,Organic Bananas,1839
+2023-03-31,Groceries,Whole Milk,1681
+2023-03-31,Groceries,Brown Bread,4140
+2023-03-31,Groceries,Free Range Eggs,1007
+2023-03-31,Groceries,Almond Butter,4239
+2023-03-31,Groceries,Greek Yogurt,4516
+2023-03-31,Stationaries,A4 Notebook,1634
+2023-03-31,Stationaries,Ballpoint Pen,4679
+2023-03-31,Stationaries,Stapler,9818
+2023-03-31,Stationaries,Highlighter Set,2001
+2023-03-31,Stationaries,Sticky Notes,2451
+2023-03-31,Stationaries,Whiteboard Marker,7938
+2023-03-31,Personal Care,Shampoo,14687
+2023-03-31,Personal Care,Toothpaste,5569
+2023-03-31,Personal Care,Hand Sanitizer,16798
+2023-03-31,Personal Care,Face Wash,10706
+2023-03-31,Personal Care,Body Lotion,21545
+2023-03-31,Personal Care,Deodorant,23825
+2023-03-31,Home Appliances,Electric Kettle,43318
+2023-03-31,Home Appliances,Microwave Oven,43865
+2023-03-31,Home Appliances,Vacuum Cleaner,33801
+2023-03-31,Home Appliances,Air Purifier,20428
+2023-03-31,Home Appliances,Ceiling Fan,26344
+2023-03-31,Home Appliances,Table Lamp,7205
+2023-04-30,Electronics,Apple iPhone 15,19378
+2023-04-30,Electronics,Samsung Galaxy S24,39607
+2023-04-30,Electronics,Sony WH-1000XM5 Headphones,11993
+2023-04-30,Electronics,Dell XPS 13 Laptop,22691
+2023-04-30,Electronics,Apple Watch Series 9,15877
+2023-04-30,Electronics,Canon EOS R10 Camera,14702
+2023-04-30,Groceries,Organic Bananas,4704
+2023-04-30,Groceries,Whole Milk,1096
+2023-04-30,Groceries,Brown Bread,2524
+2023-04-30,Groceries,Free Range Eggs,1262
+2023-04-30,Groceries,Almond Butter,2994
+2023-04-30,Groceries,Greek Yogurt,4813
+2023-04-30,Stationaries,A4 Notebook,1203
+2023-04-30,Stationaries,Ballpoint Pen,7160
+2023-04-30,Stationaries,Stapler,5253
+2023-04-30,Stationaries,Highlighter Set,8912
+2023-04-30,Stationaries,Sticky Notes,6753
+2023-04-30,Stationaries,Whiteboard Marker,1694
+2023-04-30,Personal Care,Shampoo,17541
+2023-04-30,Personal Care,Toothpaste,16668
+2023-04-30,Personal Care,Hand Sanitizer,9232
+2023-04-30,Personal Care,Face Wash,5299
+2023-04-30,Personal Care,Body Lotion,18583
+2023-04-30,Personal Care,Deodorant,7782
+2023-04-30,Home Appliances,Electric Kettle,35563
+2023-04-30,Home Appliances,Microwave Oven,7031
+2023-04-30,Home Appliances,Vacuum Cleaner,7714
+2023-04-30,Home Appliances,Air Purifier,38580
+2023-04-30,Home Appliances,Ceiling Fan,17580
+2023-04-30,Home Appliances,Table Lamp,14025
+2023-05-31,Electronics,Apple iPhone 15,27526
+2023-05-31,Electronics,Samsung Galaxy S24,11589
+2023-05-31,Electronics,Sony WH-1000XM5 Headphones,16183
+2023-05-31,Electronics,Dell XPS 13 Laptop,32037
+2023-05-31,Electronics,Apple Watch Series 9,47089
+2023-05-31,Electronics,Canon EOS R10 Camera,25980
+2023-05-31,Groceries,Organic Bananas,1159
+2023-05-31,Groceries,Whole Milk,3840
+2023-05-31,Groceries,Brown Bread,4277
+2023-05-31,Groceries,Free Range Eggs,2519
+2023-05-31,Groceries,Almond Butter,1452
+2023-05-31,Groceries,Greek Yogurt,2242
+2023-05-31,Stationaries,A4 Notebook,3486
+2023-05-31,Stationaries,Ballpoint Pen,9997
+2023-05-31,Stationaries,Stapler,2751
+2023-05-31,Stationaries,Highlighter Set,4597
+2023-05-31,Stationaries,Sticky Notes,3050
+2023-05-31,Stationaries,Whiteboard Marker,2626
+2023-05-31,Personal Care,Shampoo,6562
+2023-05-31,Personal Care,Toothpaste,6417
+2023-05-31,Personal Care,Hand Sanitizer,4255
+2023-05-31,Personal Care,Face Wash,20319
+2023-05-31,Personal Care,Body Lotion,18001
+2023-05-31,Personal Care,Deodorant,22529
+2023-05-31,Home Appliances,Electric Kettle,14003
+2023-05-31,Home Appliances,Microwave Oven,26636
+2023-05-31,Home Appliances,Vacuum Cleaner,18899
+2023-05-31,Home Appliances,Air Purifier,10862
+2023-05-31,Home Appliances,Ceiling Fan,42727
+2023-05-31,Home Appliances,Table Lamp,11138
+2023-06-30,Electronics,Apple iPhone 15,13124
+2023-06-30,Electronics,Samsung Galaxy S24,37778
+2023-06-30,Electronics,Sony WH-1000XM5 Headphones,31679
+2023-06-30,Electronics,Dell XPS 13 Laptop,15821
+2023-06-30,Electronics,Apple Watch Series 9,21707
+2023-06-30,Electronics,Canon EOS R10 Camera,22308
+2023-06-30,Groceries,Organic Bananas,2351
+2023-06-30,Groceries,Whole Milk,1879
+2023-06-30,Groceries,Brown Bread,1853
+2023-06-30,Groceries,Free Range Eggs,4901
+2023-06-30,Groceries,Almond Butter,4735
+2023-06-30,Groceries,Greek Yogurt,1215
+2023-06-30,Stationaries,A4 Notebook,6928
+2023-06-30,Stationaries,Ballpoint Pen,3283
+2023-06-30,Stationaries,Stapler,7614
+2023-06-30,Stationaries,Highlighter Set,7354
+2023-06-30,Stationaries,Sticky Notes,4367
+2023-06-30,Stationaries,Whiteboard Marker,8931
+2023-06-30,Personal Care,Shampoo,4990
+2023-06-30,Personal Care,Toothpaste,18493
+2023-06-30,Personal Care,Hand Sanitizer,17210
+2023-06-30,Personal Care,Face Wash,24910
+2023-06-30,Personal Care,Body Lotion,3438
+2023-06-30,Personal Care,Deodorant,8401
+2023-06-30,Home Appliances,Electric Kettle,37029
+2023-06-30,Home Appliances,Microwave Oven,10788
+2023-06-30,Home Appliances,Vacuum Cleaner,15920
+2023-06-30,Home Appliances,Air Purifier,13761
+2023-06-30,Home Appliances,Ceiling Fan,24059
+2023-06-30,Home Appliances,Table Lamp,18693
+2023-07-31,Electronics,Apple iPhone 15,34326
+2023-07-31,Electronics,Samsung Galaxy S24,15723
+2023-07-31,Electronics,Sony WH-1000XM5 Headphones,42363
+2023-07-31,Electronics,Dell XPS 13 Laptop,13084
+2023-07-31,Electronics,Apple Watch Series 9,47879
+2023-07-31,Electronics,Canon EOS R10 Camera,34661
+2023-07-31,Groceries,Organic Bananas,4950
+2023-07-31,Groceries,Whole Milk,1574
+2023-07-31,Groceries,Brown Bread,2560
+2023-07-31,Groceries,Free Range Eggs,2539
+2023-07-31,Groceries,Almond Butter,4337
+2023-07-31,Groceries,Greek Yogurt,1623
+2023-07-31,Stationaries,A4 Notebook,9899
+2023-07-31,Stationaries,Ballpoint Pen,4056
+2023-07-31,Stationaries,Stapler,3504
+2023-07-31,Stationaries,Highlighter Set,2852
+2023-07-31,Stationaries,Sticky Notes,1872
+2023-07-31,Stationaries,Whiteboard Marker,3354
+2023-07-31,Personal Care,Shampoo,8090
+2023-07-31,Personal Care,Toothpaste,10200
+2023-07-31,Personal Care,Hand Sanitizer,18433
+2023-07-31,Personal Care,Face Wash,19308
+2023-07-31,Personal Care,Body Lotion,9063
+2023-07-31,Personal Care,Deodorant,10457
+2023-07-31,Home Appliances,Electric Kettle,28078
+2023-07-31,Home Appliances,Microwave Oven,25853
+2023-07-31,Home Appliances,Vacuum Cleaner,15665
+2023-07-31,Home Appliances,Air Purifier,13554
+2023-07-31,Home Appliances,Ceiling Fan,20409
+2023-07-31,Home Appliances,Table Lamp,13692
+2023-08-31,Electronics,Apple iPhone 15,37500
+2023-08-31,Electronics,Samsung Galaxy S24,45600
+2023-08-31,Electronics,Sony WH-1000XM5 Headphones,26366
+2023-08-31,Electronics,Dell XPS 13 Laptop,39475
+2023-08-31,Electronics,Apple Watch Series 9,47997
+2023-08-31,Electronics,Canon EOS R10 Camera,43307
+2023-08-31,Groceries,Organic Bananas,3558
+2023-08-31,Groceries,Whole Milk,1268
+2023-08-31,Groceries,Brown Bread,4578
+2023-08-31,Groceries,Free Range Eggs,1915
+2023-08-31,Groceries,Almond Butter,3503
+2023-08-31,Groceries,Greek Yogurt,4525
+2023-08-31,Stationaries,A4 Notebook,1962
+2023-08-31,Stationaries,Ballpoint Pen,1263
+2023-08-31,Stationaries,Stapler,3443
+2023-08-31,Stationaries,Highlighter Set,4191
+2023-08-31,Stationaries,Sticky Notes,4952
+2023-08-31,Stationaries,Whiteboard Marker,5490
+2023-08-31,Personal Care,Shampoo,24001
+2023-08-31,Personal Care,Toothpaste,10681
+2023-08-31,Personal Care,Hand Sanitizer,16276
+2023-08-31,Personal Care,Face Wash,12231
+2023-08-31,Personal Care,Body Lotion,2653
+2023-08-31,Personal Care,Deodorant,20381
+2023-08-31,Home Appliances,Electric Kettle,21325
+2023-08-31,Home Appliances,Microwave Oven,12405
+2023-08-31,Home Appliances,Vacuum Cleaner,23067
+2023-08-31,Home Appliances,Air Purifier,20456
+2023-08-31,Home Appliances,Ceiling Fan,16005
+2023-08-31,Home Appliances,Table Lamp,19988
+2023-09-30,Electronics,Apple iPhone 15,45210
+2023-09-30,Electronics,Samsung Galaxy S24,31084
+2023-09-30,Electronics,Sony WH-1000XM5 Headphones,15364
+2023-09-30,Electronics,Dell XPS 13 Laptop,16779
+2023-09-30,Electronics,Apple Watch Series 9,40169
+2023-09-30,Electronics,Canon EOS R10 Camera,25697
+2023-09-30,Groceries,Organic Bananas,1083
+2023-09-30,Groceries,Whole Milk,4717
+2023-09-30,Groceries,Brown Bread,1171
+2023-09-30,Groceries,Free Range Eggs,4729
+2023-09-30,Groceries,Almond Butter,1917
+2023-09-30,Groceries,Greek Yogurt,1544
+2023-09-30,Stationaries,A4 Notebook,9322
+2023-09-30,Stationaries,Ballpoint Pen,9663
+2023-09-30,Stationaries,Stapler,4246
+2023-09-30,Stationaries,Highlighter Set,6021
+2023-09-30,Stationaries,Sticky Notes,6302
+2023-09-30,Stationaries,Whiteboard Marker,8008
+2023-09-30,Personal Care,Shampoo,16796
+2023-09-30,Personal Care,Toothpaste,24422
+2023-09-30,Personal Care,Hand Sanitizer,16848
+2023-09-30,Personal Care,Face Wash,2600
+2023-09-30,Personal Care,Body Lotion,8733
+2023-09-30,Personal Care,Deodorant,20709
+2023-09-30,Home Appliances,Electric Kettle,8830
+2023-09-30,Home Appliances,Microwave Oven,29931
+2023-09-30,Home Appliances,Vacuum Cleaner,19661
+2023-09-30,Home Appliances,Air Purifier,26718
+2023-09-30,Home Appliances,Ceiling Fan,34241
+2023-09-30,Home Appliances,Table Lamp,27967
+2023-10-31,Electronics,Apple iPhone 15,49421
+2023-10-31,Electronics,Samsung Galaxy S24,25058
+2023-10-31,Electronics,Sony WH-1000XM5 Headphones,41417
+2023-10-31,Electronics,Dell XPS 13 Laptop,13029
+2023-10-31,Electronics,Apple Watch Series 9,49664
+2023-10-31,Electronics,Canon EOS R10 Camera,10011
+2023-10-31,Groceries,Organic Bananas,2522
+2023-10-31,Groceries,Whole Milk,1836
+2023-10-31,Groceries,Brown Bread,2935
+2023-10-31,Groceries,Free Range Eggs,1111
+2023-10-31,Groceries,Almond Butter,4805
+2023-10-31,Groceries,Greek Yogurt,3454
+2023-10-31,Stationaries,A4 Notebook,2080
+2023-10-31,Stationaries,Ballpoint Pen,8404
+2023-10-31,Stationaries,Stapler,2238
+2023-10-31,Stationaries,Highlighter Set,6617
+2023-10-31,Stationaries,Sticky Notes,2913
+2023-10-31,Stationaries,Whiteboard Marker,5381
+2023-10-31,Personal Care,Shampoo,9753
+2023-10-31,Personal Care,Toothpaste,17185
+2023-10-31,Personal Care,Hand Sanitizer,2696
+2023-10-31,Personal Care,Face Wash,2162
+2023-10-31,Personal Care,Body Lotion,2116
+2023-10-31,Personal Care,Deodorant,7085
+2023-10-31,Home Appliances,Electric Kettle,40715
+2023-10-31,Home Appliances,Microwave Oven,31834
+2023-10-31,Home Appliances,Vacuum Cleaner,42800
+2023-10-31,Home Appliances,Air Purifier,40313
+2023-10-31,Home Appliances,Ceiling Fan,14404
+2023-10-31,Home Appliances,Table Lamp,47022
+2023-11-30,Electronics,Apple iPhone 15,43579
+2023-11-30,Electronics,Samsung Galaxy S24,48923
+2023-11-30,Electronics,Sony WH-1000XM5 Headphones,19426
+2023-11-30,Electronics,Dell XPS 13 Laptop,43079
+2023-11-30,Electronics,Apple Watch Series 9,26941
+2023-11-30,Electronics,Canon EOS R10 Camera,19515
+2023-11-30,Groceries,Organic Bananas,3218
+2023-11-30,Groceries,Whole Milk,1467
+2023-11-30,Groceries,Brown Bread,2538
+2023-11-30,Groceries,Free Range Eggs,1180
+2023-11-30,Groceries,Almond Butter,1794
+2023-11-30,Groceries,Greek Yogurt,1799
+2023-11-30,Stationaries,A4 Notebook,4568
+2023-11-30,Stationaries,Ballpoint Pen,4220
+2023-11-30,Stationaries,Stapler,2659
+2023-11-30,Stationaries,Highlighter Set,5894
+2023-11-30,Stationaries,Sticky Notes,2193
+2023-11-30,Stationaries,Whiteboard Marker,1372
+2023-11-30,Personal Care,Shampoo,19683
+2023-11-30,Personal Care,Toothpaste,6511
+2023-11-30,Personal Care,Hand Sanitizer,3204
+2023-11-30,Personal Care,Face Wash,16825
+2023-11-30,Personal Care,Body Lotion,15546
+2023-11-30,Personal Care,Deodorant,11984
+2023-11-30,Home Appliances,Electric Kettle,8737
+2023-11-30,Home Appliances,Microwave Oven,21526
+2023-11-30,Home Appliances,Vacuum Cleaner,32696
+2023-11-30,Home Appliances,Air Purifier,8031
+2023-11-30,Home Appliances,Ceiling Fan,41689
+2023-11-30,Home Appliances,Table Lamp,32132
+2023-12-31,Electronics,Apple iPhone 15,11644
+2023-12-31,Electronics,Samsung Galaxy S24,20026
+2023-12-31,Electronics,Sony WH-1000XM5 Headphones,43484
+2023-12-31,Electronics,Dell XPS 13 Laptop,11762
+2023-12-31,Electronics,Apple Watch Series 9,38703
+2023-12-31,Electronics,Canon EOS R10 Camera,24396
+2023-12-31,Groceries,Organic Bananas,4191
+2023-12-31,Groceries,Whole Milk,1012
+2023-12-31,Groceries,Brown Bread,4050
+2023-12-31,Groceries,Free Range Eggs,2257
+2023-12-31,Groceries,Almond Butter,4075
+2023-12-31,Groceries,Greek Yogurt,1624
+2023-12-31,Stationaries,A4 Notebook,5746
+2023-12-31,Stationaries,Ballpoint Pen,6794
+2023-12-31,Stationaries,Stapler,4435
+2023-12-31,Stationaries,Highlighter Set,3205
+2023-12-31,Stationaries,Sticky Notes,4933
+2023-12-31,Stationaries,Whiteboard Marker,6759
+2023-12-31,Personal Care,Shampoo,4131
+2023-12-31,Personal Care,Toothpaste,23028
+2023-12-31,Personal Care,Hand Sanitizer,19791
+2023-12-31,Personal Care,Face Wash,13675
+2023-12-31,Personal Care,Body Lotion,8164
+2023-12-31,Personal Care,Deodorant,8330
+2023-12-31,Home Appliances,Electric Kettle,11222
+2023-12-31,Home Appliances,Microwave Oven,34611
+2023-12-31,Home Appliances,Vacuum Cleaner,15943
+2023-12-31,Home Appliances,Air Purifier,47359
+2023-12-31,Home Appliances,Ceiling Fan,5372
+2023-12-31,Home Appliances,Table Lamp,9796
+2024-01-31,Electronics,Apple iPhone 15,17603
+2024-01-31,Electronics,Samsung Galaxy S24,17997
+2024-01-31,Electronics,Sony WH-1000XM5 Headphones,31931
+2024-01-31,Electronics,Dell XPS 13 Laptop,41826
+2024-01-31,Electronics,Apple Watch Series 9,31787
+2024-01-31,Electronics,Canon EOS R10 Camera,19537
+2024-01-31,Groceries,Organic Bananas,1140
+2024-01-31,Groceries,Whole Milk,1374
+2024-01-31,Groceries,Brown Bread,3942
+2024-01-31,Groceries,Free Range Eggs,3017
+2024-01-31,Groceries,Almond Butter,2179
+2024-01-31,Groceries,Greek Yogurt,3459
+2024-01-31,Stationaries,A4 Notebook,9837
+2024-01-31,Stationaries,Ballpoint Pen,8408
+2024-01-31,Stationaries,Stapler,1962
+2024-01-31,Stationaries,Highlighter Set,4633
+2024-01-31,Stationaries,Sticky Notes,7047
+2024-01-31,Stationaries,Whiteboard Marker,4725
+2024-01-31,Personal Care,Shampoo,16522
+2024-01-31,Personal Care,Toothpaste,13581
+2024-01-31,Personal Care,Hand Sanitizer,20873
+2024-01-31,Personal Care,Face Wash,13918
+2024-01-31,Personal Care,Body Lotion,8095
+2024-01-31,Personal Care,Deodorant,11434
+2024-01-31,Home Appliances,Electric Kettle,9275
+2024-01-31,Home Appliances,Microwave Oven,23174
+2024-01-31,Home Appliances,Vacuum Cleaner,20643
+2024-01-31,Home Appliances,Air Purifier,20449
+2024-01-31,Home Appliances,Ceiling Fan,29297
+2024-01-31,Home Appliances,Table Lamp,25460
+2024-02-29,Electronics,Apple iPhone 15,23934
+2024-02-29,Electronics,Samsung Galaxy S24,31211
+2024-02-29,Electronics,Sony WH-1000XM5 Headphones,43423
+2024-02-29,Electronics,Dell XPS 13 Laptop,19402
+2024-02-29,Electronics,Apple Watch Series 9,15105
+2024-02-29,Electronics,Canon EOS R10 Camera,15488
+2024-02-29,Groceries,Organic Bananas,4581
+2024-02-29,Groceries,Whole Milk,4794
+2024-02-29,Groceries,Brown Bread,3279
+2024-02-29,Groceries,Free Range Eggs,4835
+2024-02-29,Groceries,Almond Butter,1283
+2024-02-29,Groceries,Greek Yogurt,3992
+2024-02-29,Stationaries,A4 Notebook,9564
+2024-02-29,Stationaries,Ballpoint Pen,7515
+2024-02-29,Stationaries,Stapler,7073
+2024-02-29,Stationaries,Highlighter Set,3932
+2024-02-29,Stationaries,Sticky Notes,7834
+2024-02-29,Stationaries,Whiteboard Marker,3847
+2024-02-29,Personal Care,Shampoo,5004
+2024-02-29,Personal Care,Toothpaste,3206
+2024-02-29,Personal Care,Hand Sanitizer,13448
+2024-02-29,Personal Care,Face Wash,16071
+2024-02-29,Personal Care,Body Lotion,12504
+2024-02-29,Personal Care,Deodorant,20967
+2024-02-29,Home Appliances,Electric Kettle,45122
+2024-02-29,Home Appliances,Microwave Oven,19286
+2024-02-29,Home Appliances,Vacuum Cleaner,40475
+2024-02-29,Home Appliances,Air Purifier,42795
+2024-02-29,Home Appliances,Ceiling Fan,11305
+2024-02-29,Home Appliances,Table Lamp,39816
+2024-03-31,Electronics,Apple iPhone 15,40017
+2024-03-31,Electronics,Samsung Galaxy S24,32887
+2024-03-31,Electronics,Sony WH-1000XM5 Headphones,36679
+2024-03-31,Electronics,Dell XPS 13 Laptop,24447
+2024-03-31,Electronics,Apple Watch Series 9,28993
+2024-03-31,Electronics,Canon EOS R10 Camera,47691
+2024-03-31,Groceries,Organic Bananas,2117
+2024-03-31,Groceries,Whole Milk,1430
+2024-03-31,Groceries,Brown Bread,3017
+2024-03-31,Groceries,Free Range Eggs,4853
+2024-03-31,Groceries,Almond Butter,3954
+2024-03-31,Groceries,Greek Yogurt,1126
+2024-03-31,Stationaries,A4 Notebook,1267
+2024-03-31,Stationaries,Ballpoint Pen,8311
+2024-03-31,Stationaries,Stapler,4653
+2024-03-31,Stationaries,Highlighter Set,5419
+2024-03-31,Stationaries,Sticky Notes,8759
+2024-03-31,Stationaries,Whiteboard Marker,8216
+2024-03-31,Personal Care,Shampoo,7635
+2024-03-31,Personal Care,Toothpaste,13293
+2024-03-31,Personal Care,Hand Sanitizer,24296
+2024-03-31,Personal Care,Face Wash,2940
+2024-03-31,Personal Care,Body Lotion,22375
+2024-03-31,Personal Care,Deodorant,22044
+2024-03-31,Home Appliances,Electric Kettle,19603
+2024-03-31,Home Appliances,Microwave Oven,25366
+2024-03-31,Home Appliances,Vacuum Cleaner,43933
+2024-03-31,Home Appliances,Air Purifier,42213
+2024-03-31,Home Appliances,Ceiling Fan,33137
+2024-03-31,Home Appliances,Table Lamp,11752
+2024-04-30,Electronics,Apple iPhone 15,29745
+2024-04-30,Electronics,Samsung Galaxy S24,29448
+2024-04-30,Electronics,Sony WH-1000XM5 Headphones,11410
+2024-04-30,Electronics,Dell XPS 13 Laptop,25964
+2024-04-30,Electronics,Apple Watch Series 9,16576
+2024-04-30,Electronics,Canon EOS R10 Camera,14276
+2024-04-30,Groceries,Organic Bananas,1139
+2024-04-30,Groceries,Whole Milk,1431
+2024-04-30,Groceries,Brown Bread,2843
+2024-04-30,Groceries,Free Range Eggs,2089
+2024-04-30,Groceries,Almond Butter,3024
+2024-04-30,Groceries,Greek Yogurt,4668
+2024-04-30,Stationaries,A4 Notebook,8136
+2024-04-30,Stationaries,Ballpoint Pen,6069
+2024-04-30,Stationaries,Stapler,6627
+2024-04-30,Stationaries,Highlighter Set,1359
+2024-04-30,Stationaries,Sticky Notes,7698
+2024-04-30,Stationaries,Whiteboard Marker,3572
+2024-04-30,Personal Care,Shampoo,10837
+2024-04-30,Personal Care,Toothpaste,15711
+2024-04-30,Personal Care,Hand Sanitizer,23872
+2024-04-30,Personal Care,Face Wash,12603
+2024-04-30,Personal Care,Body Lotion,17013
+2024-04-30,Personal Care,Deodorant,19122
+2024-04-30,Home Appliances,Electric Kettle,17846
+2024-04-30,Home Appliances,Microwave Oven,8798
+2024-04-30,Home Appliances,Vacuum Cleaner,18343
+2024-04-30,Home Appliances,Air Purifier,5752
+2024-04-30,Home Appliances,Ceiling Fan,23220
+2024-04-30,Home Appliances,Table Lamp,23763
+2024-05-31,Electronics,Apple iPhone 15,11359
+2024-05-31,Electronics,Samsung Galaxy S24,35212
+2024-05-31,Electronics,Sony WH-1000XM5 Headphones,14899
+2024-05-31,Electronics,Dell XPS 13 Laptop,23087
+2024-05-31,Electronics,Apple Watch Series 9,18490
+2024-05-31,Electronics,Canon EOS R10 Camera,11951
+2024-05-31,Groceries,Organic Bananas,1616
+2024-05-31,Groceries,Whole Milk,4289
+2024-05-31,Groceries,Brown Bread,1408
+2024-05-31,Groceries,Free Range Eggs,1980
+2024-05-31,Groceries,Almond Butter,3613
+2024-05-31,Groceries,Greek Yogurt,1331
+2024-05-31,Stationaries,A4 Notebook,6409
+2024-05-31,Stationaries,Ballpoint Pen,3230
+2024-05-31,Stationaries,Stapler,3612
+2024-05-31,Stationaries,Highlighter Set,3037
+2024-05-31,Stationaries,Sticky Notes,7468
+2024-05-31,Stationaries,Whiteboard Marker,7262
+2024-05-31,Personal Care,Shampoo,7762
+2024-05-31,Personal Care,Toothpaste,8125
+2024-05-31,Personal Care,Hand Sanitizer,18761
+2024-05-31,Personal Care,Face Wash,13180
+2024-05-31,Personal Care,Body Lotion,10161
+2024-05-31,Personal Care,Deodorant,18443
+2024-05-31,Home Appliances,Electric Kettle,17634
+2024-05-31,Home Appliances,Microwave Oven,19667
+2024-05-31,Home Appliances,Vacuum Cleaner,43221
+2024-05-31,Home Appliances,Air Purifier,17528
+2024-05-31,Home Appliances,Ceiling Fan,38432
+2024-05-31,Home Appliances,Table Lamp,9632
+2024-06-30,Electronics,Apple iPhone 15,46141
+2024-06-30,Electronics,Samsung Galaxy S24,11998
+2024-06-30,Electronics,Sony WH-1000XM5 Headphones,32148
+2024-06-30,Electronics,Dell XPS 13 Laptop,44026
+2024-06-30,Electronics,Apple Watch Series 9,43114
+2024-06-30,Electronics,Canon EOS R10 Camera,36696
+2024-06-30,Groceries,Organic Bananas,2162
+2024-06-30,Groceries,Whole Milk,4013
+2024-06-30,Groceries,Brown Bread,3856
+2024-06-30,Groceries,Free Range Eggs,1199
+2024-06-30,Groceries,Almond Butter,4144
+2024-06-30,Groceries,Greek Yogurt,3979
+2024-06-30,Stationaries,A4 Notebook,2031
+2024-06-30,Stationaries,Ballpoint Pen,3990
+2024-06-30,Stationaries,Stapler,4973
+2024-06-30,Stationaries,Highlighter Set,6647
+2024-06-30,Stationaries,Sticky Notes,7102
+2024-06-30,Stationaries,Whiteboard Marker,6232
+2024-06-30,Personal Care,Shampoo,21166
+2024-06-30,Personal Care,Toothpaste,10476
+2024-06-30,Personal Care,Hand Sanitizer,9596
+2024-06-30,Personal Care,Face Wash,16732
+2024-06-30,Personal Care,Body Lotion,5602
+2024-06-30,Personal Care,Deodorant,12741
+2024-06-30,Home Appliances,Electric Kettle,21078
+2024-06-30,Home Appliances,Microwave Oven,44908
+2024-06-30,Home Appliances,Vacuum Cleaner,22816
+2024-06-30,Home Appliances,Air Purifier,43837
+2024-06-30,Home Appliances,Ceiling Fan,37120
+2024-06-30,Home Appliances,Table Lamp,13072
+2024-07-31,Electronics,Apple iPhone 15,37447
+2024-07-31,Electronics,Samsung Galaxy S24,43348
+2024-07-31,Electronics,Sony WH-1000XM5 Headphones,18814
+2024-07-31,Electronics,Dell XPS 13 Laptop,29788
+2024-07-31,Electronics,Apple Watch Series 9,12642
+2024-07-31,Electronics,Canon EOS R10 Camera,35955
+2024-07-31,Groceries,Organic Bananas,3369
+2024-07-31,Groceries,Whole Milk,3787
+2024-07-31,Groceries,Brown Bread,1056
+2024-07-31,Groceries,Free Range Eggs,1831
+2024-07-31,Groceries,Almond Butter,1195
+2024-07-31,Groceries,Greek Yogurt,1978
+2024-07-31,Stationaries,A4 Notebook,3884
+2024-07-31,Stationaries,Ballpoint Pen,1267
+2024-07-31,Stationaries,Stapler,5025
+2024-07-31,Stationaries,Highlighter Set,3072
+2024-07-31,Stationaries,Sticky Notes,8676
+2024-07-31,Stationaries,Whiteboard Marker,9439
+2024-07-31,Personal Care,Shampoo,11353
+2024-07-31,Personal Care,Toothpaste,3533
+2024-07-31,Personal Care,Hand Sanitizer,4793
+2024-07-31,Personal Care,Face Wash,3877
+2024-07-31,Personal Care,Body Lotion,3522
+2024-07-31,Personal Care,Deodorant,8662
+2024-07-31,Home Appliances,Electric Kettle,22181
+2024-07-31,Home Appliances,Microwave Oven,14416
+2024-07-31,Home Appliances,Vacuum Cleaner,37878
+2024-07-31,Home Appliances,Air Purifier,45861
+2024-07-31,Home Appliances,Ceiling Fan,14119
+2024-07-31,Home Appliances,Table Lamp,14964
+2024-08-31,Electronics,Apple iPhone 15,21116
+2024-08-31,Electronics,Samsung Galaxy S24,45687
+2024-08-31,Electronics,Sony WH-1000XM5 Headphones,41642
+2024-08-31,Electronics,Dell XPS 13 Laptop,48159
+2024-08-31,Electronics,Apple Watch Series 9,42077
+2024-08-31,Electronics,Canon EOS R10 Camera,25820
+2024-08-31,Groceries,Organic Bananas,4090
+2024-08-31,Groceries,Whole Milk,3123
+2024-08-31,Groceries,Brown Bread,2180
+2024-08-31,Groceries,Free Range Eggs,1398
+2024-08-31,Groceries,Almond Butter,2206
+2024-08-31,Groceries,Greek Yogurt,2491
+2024-08-31,Stationaries,A4 Notebook,6507
+2024-08-31,Stationaries,Ballpoint Pen,3979
+2024-08-31,Stationaries,Stapler,4723
+2024-08-31,Stationaries,Highlighter Set,1345
+2024-08-31,Stationaries,Sticky Notes,3721
+2024-08-31,Stationaries,Whiteboard Marker,1251
+2024-08-31,Personal Care,Shampoo,5321
+2024-08-31,Personal Care,Toothpaste,16704
+2024-08-31,Personal Care,Hand Sanitizer,24322
+2024-08-31,Personal Care,Face Wash,22330
+2024-08-31,Personal Care,Body Lotion,3137
+2024-08-31,Personal Care,Deodorant,19186
+2024-08-31,Home Appliances,Electric Kettle,36660
+2024-08-31,Home Appliances,Microwave Oven,32845
+2024-08-31,Home Appliances,Vacuum Cleaner,35801
+2024-08-31,Home Appliances,Air Purifier,43999
+2024-08-31,Home Appliances,Ceiling Fan,44647
+2024-08-31,Home Appliances,Table Lamp,6329
+2024-09-30,Electronics,Apple iPhone 15,10849
+2024-09-30,Electronics,Samsung Galaxy S24,29892
+2024-09-30,Electronics,Sony WH-1000XM5 Headphones,12397
+2024-09-30,Electronics,Dell XPS 13 Laptop,38236
+2024-09-30,Electronics,Apple Watch Series 9,12896
+2024-09-30,Electronics,Canon EOS R10 Camera,10425
+2024-09-30,Groceries,Organic Bananas,4560
+2024-09-30,Groceries,Whole Milk,3681
+2024-09-30,Groceries,Brown Bread,1910
+2024-09-30,Groceries,Free Range Eggs,4858
+2024-09-30,Groceries,Almond Butter,1323
+2024-09-30,Groceries,Greek Yogurt,2715
+2024-09-30,Stationaries,A4 Notebook,1971
+2024-09-30,Stationaries,Ballpoint Pen,1079
+2024-09-30,Stationaries,Stapler,9488
+2024-09-30,Stationaries,Highlighter Set,4404
+2024-09-30,Stationaries,Sticky Notes,4292
+2024-09-30,Stationaries,Whiteboard Marker,4984
+2024-09-30,Personal Care,Shampoo,12513
+2024-09-30,Personal Care,Toothpaste,15734
+2024-09-30,Personal Care,Hand Sanitizer,20900
+2024-09-30,Personal Care,Face Wash,22145
+2024-09-30,Personal Care,Body Lotion,24322
+2024-09-30,Personal Care,Deodorant,16584
+2024-09-30,Home Appliances,Electric Kettle,39805
+2024-09-30,Home Appliances,Microwave Oven,28057
+2024-09-30,Home Appliances,Vacuum Cleaner,30406
+2024-09-30,Home Appliances,Air Purifier,22290
+2024-09-30,Home Appliances,Ceiling Fan,47115
+2024-09-30,Home Appliances,Table Lamp,17962
+2024-10-31,Electronics,Apple iPhone 15,24479
+2024-10-31,Electronics,Samsung Galaxy S24,44688
+2024-10-31,Electronics,Sony WH-1000XM5 Headphones,15420
+2024-10-31,Electronics,Dell XPS 13 Laptop,29279
+2024-10-31,Electronics,Apple Watch Series 9,26185
+2024-10-31,Electronics,Canon EOS R10 Camera,49549
+2024-10-31,Groceries,Organic Bananas,4046
+2024-10-31,Groceries,Whole Milk,3151
+2024-10-31,Groceries,Brown Bread,1633
+2024-10-31,Groceries,Free Range Eggs,3770
+2024-10-31,Groceries,Almond Butter,2051
+2024-10-31,Groceries,Greek Yogurt,1115
+2024-10-31,Stationaries,A4 Notebook,6068
+2024-10-31,Stationaries,Ballpoint Pen,6052
+2024-10-31,Stationaries,Stapler,7471
+2024-10-31,Stationaries,Highlighter Set,3036
+2024-10-31,Stationaries,Sticky Notes,5258
+2024-10-31,Stationaries,Whiteboard Marker,4056
+2024-10-31,Personal Care,Shampoo,13581
+2024-10-31,Personal Care,Toothpaste,19246
+2024-10-31,Personal Care,Hand Sanitizer,3520
+2024-10-31,Personal Care,Face Wash,5653
+2024-10-31,Personal Care,Body Lotion,23999
+2024-10-31,Personal Care,Deodorant,11912
+2024-10-31,Home Appliances,Electric Kettle,43065
+2024-10-31,Home Appliances,Microwave Oven,6091
+2024-10-31,Home Appliances,Vacuum Cleaner,43294
+2024-10-31,Home Appliances,Air Purifier,36180
+2024-10-31,Home Appliances,Ceiling Fan,32115
+2024-10-31,Home Appliances,Table Lamp,34756
+2024-11-30,Electronics,Apple iPhone 15,22419
+2024-11-30,Electronics,Samsung Galaxy S24,48070
+2024-11-30,Electronics,Sony WH-1000XM5 Headphones,19049
+2024-11-30,Electronics,Dell XPS 13 Laptop,24980
+2024-11-30,Electronics,Apple Watch Series 9,39772
+2024-11-30,Electronics,Canon EOS R10 Camera,25149
+2024-11-30,Groceries,Organic Bananas,2337
+2024-11-30,Groceries,Whole Milk,3795
+2024-11-30,Groceries,Brown Bread,4480
+2024-11-30,Groceries,Free Range Eggs,1780
+2024-11-30,Groceries,Almond Butter,1741
+2024-11-30,Groceries,Greek Yogurt,1993
+2024-11-30,Stationaries,A4 Notebook,7135
+2024-11-30,Stationaries,Ballpoint Pen,9295
+2024-11-30,Stationaries,Stapler,6440
+2024-11-30,Stationaries,Highlighter Set,6579
+2024-11-30,Stationaries,Sticky Notes,9903
+2024-11-30,Stationaries,Whiteboard Marker,1740
+2024-11-30,Personal Care,Shampoo,24310
+2024-11-30,Personal Care,Toothpaste,5771
+2024-11-30,Personal Care,Hand Sanitizer,12893
+2024-11-30,Personal Care,Face Wash,6975
+2024-11-30,Personal Care,Body Lotion,17698
+2024-11-30,Personal Care,Deodorant,14355
+2024-11-30,Home Appliances,Electric Kettle,18978
+2024-11-30,Home Appliances,Microwave Oven,46911
+2024-11-30,Home Appliances,Vacuum Cleaner,31892
+2024-11-30,Home Appliances,Air Purifier,42504
+2024-11-30,Home Appliances,Ceiling Fan,33121
+2024-11-30,Home Appliances,Table Lamp,42251
+2024-12-31,Electronics,Apple iPhone 15,29488
+2024-12-31,Electronics,Samsung Galaxy S24,26661
+2024-12-31,Electronics,Sony WH-1000XM5 Headphones,12540
+2024-12-31,Electronics,Dell XPS 13 Laptop,46303
+2024-12-31,Electronics,Apple Watch Series 9,41656
+2024-12-31,Electronics,Canon EOS R10 Camera,33588
+2024-12-31,Groceries,Organic Bananas,1142
+2024-12-31,Groceries,Whole Milk,4085
+2024-12-31,Groceries,Brown Bread,4217
+2024-12-31,Groceries,Free Range Eggs,2328
+2024-12-31,Groceries,Almond Butter,3534
+2024-12-31,Groceries,Greek Yogurt,2958
+2024-12-31,Stationaries,A4 Notebook,3744
+2024-12-31,Stationaries,Ballpoint Pen,9075
+2024-12-31,Stationaries,Stapler,1281
+2024-12-31,Stationaries,Highlighter Set,1991
+2024-12-31,Stationaries,Sticky Notes,4212
+2024-12-31,Stationaries,Whiteboard Marker,9500
+2024-12-31,Personal Care,Shampoo,24205
+2024-12-31,Personal Care,Toothpaste,5487
+2024-12-31,Personal Care,Hand Sanitizer,22806
+2024-12-31,Personal Care,Face Wash,15206
+2024-12-31,Personal Care,Body Lotion,22261
+2024-12-31,Personal Care,Deodorant,15713
+2024-12-31,Home Appliances,Electric Kettle,11753
+2024-12-31,Home Appliances,Microwave Oven,15403
+2024-12-31,Home Appliances,Vacuum Cleaner,28770
+2024-12-31,Home Appliances,Air Purifier,6700
+2024-12-31,Home Appliances,Ceiling Fan,16546
+2024-12-31,Home Appliances,Table Lamp,49262
+2025-01-31,Electronics,Apple iPhone 15,17385
+2025-01-31,Electronics,Samsung Galaxy S24,21028
+2025-01-31,Electronics,Sony WH-1000XM5 Headphones,22616
+2025-01-31,Electronics,Dell XPS 13 Laptop,18221
+2025-01-31,Electronics,Apple Watch Series 9,24149
+2025-01-31,Electronics,Canon EOS R10 Camera,31929
+2025-01-31,Groceries,Organic Bananas,4979
+2025-01-31,Groceries,Whole Milk,2001
+2025-01-31,Groceries,Brown Bread,3987
+2025-01-31,Groceries,Free Range Eggs,2214
+2025-01-31,Groceries,Almond Butter,4152
+2025-01-31,Groceries,Greek Yogurt,3038
+2025-01-31,Stationaries,A4 Notebook,5985
+2025-01-31,Stationaries,Ballpoint Pen,7453
+2025-01-31,Stationaries,Stapler,3144
+2025-01-31,Stationaries,Highlighter Set,1055
+2025-01-31,Stationaries,Sticky Notes,2738
+2025-01-31,Stationaries,Whiteboard Marker,6110
+2025-01-31,Personal Care,Shampoo,20071
+2025-01-31,Personal Care,Toothpaste,15606
+2025-01-31,Personal Care,Hand Sanitizer,13573
+2025-01-31,Personal Care,Face Wash,19664
+2025-01-31,Personal Care,Body Lotion,18764
+2025-01-31,Personal Care,Deodorant,23543
+2025-01-31,Home Appliances,Electric Kettle,46770
+2025-01-31,Home Appliances,Microwave Oven,8942
+2025-01-31,Home Appliances,Vacuum Cleaner,29621
+2025-01-31,Home Appliances,Air Purifier,15904
+2025-01-31,Home Appliances,Ceiling Fan,27769
+2025-01-31,Home Appliances,Table Lamp,10561
+2025-02-28,Electronics,Apple iPhone 15,47833
+2025-02-28,Electronics,Samsung Galaxy S24,12267
+2025-02-28,Electronics,Sony WH-1000XM5 Headphones,42961
+2025-02-28,Electronics,Dell XPS 13 Laptop,23205
+2025-02-28,Electronics,Apple Watch Series 9,11701
+2025-02-28,Electronics,Canon EOS R10 Camera,37560
+2025-02-28,Groceries,Organic Bananas,1498
+2025-02-28,Groceries,Whole Milk,1728
+2025-02-28,Groceries,Brown Bread,2922
+2025-02-28,Groceries,Free Range Eggs,4873
+2025-02-28,Groceries,Almond Butter,3299
+2025-02-28,Groceries,Greek Yogurt,3819
+2025-02-28,Stationaries,A4 Notebook,2645
+2025-02-28,Stationaries,Ballpoint Pen,1423
+2025-02-28,Stationaries,Stapler,1807
+2025-02-28,Stationaries,Highlighter Set,5984
+2025-02-28,Stationaries,Sticky Notes,4947
+2025-02-28,Stationaries,Whiteboard Marker,3573
+2025-02-28,Personal Care,Shampoo,2202
+2025-02-28,Personal Care,Toothpaste,23137
+2025-02-28,Personal Care,Hand Sanitizer,17209
+2025-02-28,Personal Care,Face Wash,16938
+2025-02-28,Personal Care,Body Lotion,8906
+2025-02-28,Personal Care,Deodorant,2694
+2025-02-28,Home Appliances,Electric Kettle,25204
+2025-02-28,Home Appliances,Microwave Oven,49743
+2025-02-28,Home Appliances,Vacuum Cleaner,30958
+2025-02-28,Home Appliances,Air Purifier,34500
+2025-02-28,Home Appliances,Ceiling Fan,23372
+2025-02-28,Home Appliances,Table Lamp,25605
+2025-03-31,Electronics,Apple iPhone 15,23890
+2025-03-31,Electronics,Samsung Galaxy S24,22635
+2025-03-31,Electronics,Sony WH-1000XM5 Headphones,13197
+2025-03-31,Electronics,Dell XPS 13 Laptop,45898
+2025-03-31,Electronics,Apple Watch Series 9,30980
+2025-03-31,Electronics,Canon EOS R10 Camera,48076
+2025-03-31,Groceries,Organic Bananas,4667
+2025-03-31,Groceries,Whole Milk,1160
+2025-03-31,Groceries,Brown Bread,4540
+2025-03-31,Groceries,Free Range Eggs,4111
+2025-03-31,Groceries,Almond Butter,1684
+2025-03-31,Groceries,Greek Yogurt,2714
+2025-03-31,Stationaries,A4 Notebook,6954
+2025-03-31,Stationaries,Ballpoint Pen,3583
+2025-03-31,Stationaries,Stapler,7687
+2025-03-31,Stationaries,Highlighter Set,4718
+2025-03-31,Stationaries,Sticky Notes,6346
+2025-03-31,Stationaries,Whiteboard Marker,3872
+2025-03-31,Personal Care,Shampoo,14491
+2025-03-31,Personal Care,Toothpaste,3759
+2025-03-31,Personal Care,Hand Sanitizer,4821
+2025-03-31,Personal Care,Face Wash,21818
+2025-03-31,Personal Care,Body Lotion,4502
+2025-03-31,Personal Care,Deodorant,8619
+2025-03-31,Home Appliances,Electric Kettle,48665
+2025-03-31,Home Appliances,Microwave Oven,5110
+2025-03-31,Home Appliances,Vacuum Cleaner,11311
+2025-03-31,Home Appliances,Air Purifier,45812
+2025-03-31,Home Appliances,Ceiling Fan,42163
+2025-03-31,Home Appliances,Table Lamp,14583
+2025-04-30,Electronics,Apple iPhone 15,48658
+2025-04-30,Electronics,Samsung Galaxy S24,16139
+2025-04-30,Electronics,Sony WH-1000XM5 Headphones,49678
+2025-04-30,Electronics,Dell XPS 13 Laptop,15476
+2025-04-30,Electronics,Apple Watch Series 9,23140
+2025-04-30,Electronics,Canon EOS R10 Camera,47803
+2025-04-30,Groceries,Organic Bananas,4935
+2025-04-30,Groceries,Whole Milk,2325
+2025-04-30,Groceries,Brown Bread,3833
+2025-04-30,Groceries,Free Range Eggs,2788
+2025-04-30,Groceries,Almond Butter,4962
+2025-04-30,Groceries,Greek Yogurt,4161
+2025-04-30,Stationaries,A4 Notebook,5174
+2025-04-30,Stationaries,Ballpoint Pen,2454
+2025-04-30,Stationaries,Stapler,5787
+2025-04-30,Stationaries,Highlighter Set,7573
+2025-04-30,Stationaries,Sticky Notes,7871
+2025-04-30,Stationaries,Whiteboard Marker,7545
+2025-04-30,Personal Care,Shampoo,23263
+2025-04-30,Personal Care,Toothpaste,18261
+2025-04-30,Personal Care,Hand Sanitizer,21176
+2025-04-30,Personal Care,Face Wash,8358
+2025-04-30,Personal Care,Body Lotion,16906
+2025-04-30,Personal Care,Deodorant,11437
+2025-04-30,Home Appliances,Electric Kettle,31750
+2025-04-30,Home Appliances,Microwave Oven,43026
+2025-04-30,Home Appliances,Vacuum Cleaner,31161
+2025-04-30,Home Appliances,Air Purifier,11036
+2025-04-30,Home Appliances,Ceiling Fan,21513
+2025-04-30,Home Appliances,Table Lamp,42624
