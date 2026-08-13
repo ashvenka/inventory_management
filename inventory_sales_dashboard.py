@@ -24,10 +24,11 @@ from inventory_management.domain.forecasting import (
 from inventory_management.domain.inventory import classify_expiry
 
 BASE_DIR = Path(__file__).resolve().parent
-PRODUCTS_CSV = BASE_DIR / 'products_dataset.csv'
-CATEGORIES_CSV = BASE_DIR / 'categories_dataset.csv'
-SALES_CSV = BASE_DIR / 'sales_with_products.csv'
-STOCK_MOVEMENTS_CSV = BASE_DIR / 'stock_movements.csv'
+SEED_DIR = BASE_DIR / 'data' / 'seed'
+PRODUCTS_CSV = SEED_DIR / 'products_dataset.csv'
+CATEGORIES_CSV = SEED_DIR / 'categories_dataset.csv'
+SALES_CSV = SEED_DIR / 'sales_with_products.csv'
+STOCK_MOVEMENTS_CSV = BASE_DIR / 'var' / 'stock_movements.csv'
 
 PRODUCT_COLUMNS = ['ProductID', 'ProductName', 'CategoryID', 'ProductPrice', 'ProductExpiry', 'Quantity']
 MOVEMENT_COLUMNS = ['Timestamp', 'MovementType', 'ProductID', 'ProductName', 'CategoryName',
