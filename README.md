@@ -30,6 +30,9 @@ python -m inventory_management.db.migrations upgrade
 python -m scripts.create_user --username morgan --role inventory_manager
 python -m scripts.seed_from_csv --as-user morgan
 
+python -m scripts.create_user --username avery --role analyst
+python -m scripts.train_forecast --as-user avery --all-products   # optional, needs the extra
+
 streamlit run app.py
 ```
 
@@ -42,8 +45,11 @@ Notes:
 - Seeding requires an inventory-manager account because the opening balances are recorded as ledger
   movements, and every movement must name a real actor.
 - Seeding is idempotent: re-running it leaves an already-populated database untouched.
-- Add the forecasting extra when you want the demand-forecasting tab to train a model:
-  `pip install -e ".[forecast]" -c requirements.lock`.
+- Add the forecasting extra when you want to train and serve demand forecasts:
+  `pip install -e ".[forecast]" -c requirements.lock`. Without it every other screen still works and
+  the forecast section explains what is missing.
+- Models are trained offline and registered in the database. The dashboard only ever loads a
+  registered version; nothing is trained while a page renders. See "Forecast models" below.
 
 ## Roles
 
@@ -77,8 +83,50 @@ Settings are read from the environment (or `.env`); see `.env.example`.
 | `INVENTORY_LOW_STOCK_THRESHOLD` | `50` | Default low-stock threshold |
 | `INVENTORY_BOOTSTRAP_ADMIN_USERNAME` | unset | Creates this inventory-manager account on first start when no users exist |
 | `INVENTORY_BOOTSTRAP_ADMIN_PASSWORD` | unset | Password for the bootstrap account |
+| `INVENTORY_FORECAST_EPOCHS` | `100` | Training epochs |
+| `INVENTORY_FORECAST_BATCH_SIZE` | `16` | Training batch size |
+| `INVENTORY_FORECAST_WINDOW_SIZE` | `12` | Months of history fed to the model |
+| `INVENTORY_FORECAST_HORIZON` | `6` | Months forecast ahead |
+| `INVENTORY_FORECAST_LSTM_UNITS` | `64` | Width of the recurrent layer |
+| `INVENTORY_FORECAST_VALIDATION_SPLIT` | `0.1` | Share of the training window held back during fitting |
+| `INVENTORY_FORECAST_TRAIN_FRACTION` | `0.8` | Train/holdout boundary of the simple split |
+| `INVENTORY_FORECAST_BACKTEST_FOLDS` | `5` | Rolling-origin backtest folds |
+| `INVENTORY_FORECAST_MIN_TRAIN_SEQUENCES` | `12` | Refuse to train below this many sequences |
+| `INVENTORY_FORECAST_RANDOM_SEED` | `42` | Seed for reproducible training |
+| `INVENTORY_FORECAST_INTERVAL_LOWER` | `0.05` | Lower residual quantile of the prediction interval |
+| `INVENTORY_FORECAST_INTERVAL_UPPER` | `0.95` | Upper residual quantile of the prediction interval |
+| `INVENTORY_FORECAST_ARTIFACT_DIR` | `${INVENTORY_DATA_DIR}/models` | Where model artefacts are written |
 
 `INVENTORY_DATA_DIR` is gitignored. Nothing the application does at runtime writes to a tracked file.
+
+## Forecast models
+
+Training happens on the command line, never in the dashboard.
+
+```bash
+python -m scripts.train_forecast --as-user avery --product "Whole Milk"
+python -m scripts.train_forecast --as-user avery --all-products
+python -m scripts.train_forecast --as-user avery --category Dairy --horizon 12 --folds 3
+```
+
+Ordering is: migrate -> create user -> seed -> train. The account named by `--as-user` needs the
+analyst role, and is recorded on the model version.
+
+Each run:
+
+- builds rolling-origin backtest folds over the product's monthly history, so no fold is ever
+  scored on data it was trained on;
+- scores the candidate model **and** three baselines (naive, seasonal naive, moving average) on the
+  identical folds, storing per-fold and aggregate RMSE / MAE / MAPE;
+- derives a prediction interval per horizon step from the backtest residuals;
+- refits on the full history, writes the artefact under `INVENTORY_FORECAST_ARTIFACT_DIR` and
+  registers a new version, marking the previous one superseded.
+
+The registry row carries everything needed to reproduce the run - window, horizon, feature set,
+fold count, scaler coefficients, hyperparameters, seed, data window, artefact checksum and the code
+version. The forecasting screen loads the current version and shows its provenance, warns when
+sales have been recorded after the training window closed, draws the prediction interval as a band
+and offers the forecast with lower and upper bounds as a CSV download.
 
 ## Docker
 
@@ -102,10 +150,13 @@ docker run --rm -v inventory-data:/data inventory-management \
 ```bash
 pytest                                     # whole suite
 pytest --cov=inventory_management           # with coverage
+pytest -m "not slow"                        # skip the tests that need the forecasting extra
 ```
 
 The suite covers the pure domain logic, the repository primitives, each service, role enforcement,
-seed import, ledger reconciliation and concurrent stock operations. It runs on every push and pull
+seed import, ledger reconciliation, concurrent stock operations, and the forecast registry. The
+baseline, backtest and interval tests deliberately avoid the deep-learning dependency, so they run
+everywhere; the end-to-end training test is marked `slow` and skips when it is absent. It runs on every push and pull
 request via GitHub Actions.
 
 ## Layout
@@ -119,9 +170,9 @@ src/inventory_management/
   domain/                         Pure inventory and forecasting logic (no I/O, no UI)
   services/                       Transactional use cases: sales, restock, write-off, seed, reconcile
   auth/                           Password hashing, roles and permissions, authentication
-  forecasting/                    Keras model construction and training
+  forecasting/                    Keras model, training pipeline, model registry
   ui/                             Streamlit screens
-scripts/                          create_user, seed_from_csv
+scripts/                          create_user, seed_from_csv, train_forecast
 data/seed/                        Read-only seed CSVs
 tests/                            pytest suite
 ```
@@ -135,6 +186,8 @@ tests/                            pytest suite
 | `stock_movements` | Append-only ledger: type, delta, before/after, value, acting user |
 | `users` | Application accounts: username, bcrypt hash, role, active flag |
 | `sales_history` | Monthly sales observations used by forecasting |
+| `forecast_models` | Registered model versions: data window, hyperparameters, artefact, actor |
+| `forecast_evaluations` | Backtest scores per fold and in aggregate, for the model and baselines |
 | `schema_migrations` | Applied migration versions |
 
 Two invariants are enforced rather than assumed:
