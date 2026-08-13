@@ -24,3 +24,11 @@ class PermissionDenied(InventoryError):
 
 class MigrationError(InventoryError):
     """The schema could not be brought up to date."""
+
+
+class ForecastingUnavailable(InventoryError):
+    """The optional deep-learning dependency is not installed in this environment."""
+
+
+class ModelNotTrained(InventoryError):
+    """No trained model version is registered for the requested series."""
