@@ -30,6 +30,7 @@ dev = [
 inventory-migrate = "inventory_management.db.migrations:main"
 inventory-seed = "scripts.seed_from_csv:main"
 inventory-create-user = "scripts.create_user:main"
+inventory-train-forecast = "scripts.train_forecast:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
