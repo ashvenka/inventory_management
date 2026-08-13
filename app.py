@@ -61,7 +61,7 @@ def main() -> None:
         if not has_permission(user, Permission.VIEW_FORECAST):
             st.info("Demand forecasting is available to the analyst role.")
         else:
-            forecasting.render(load_sales_history(database))
+            forecasting.render(database, user, load_sales_history(database))
 
 
 main()
