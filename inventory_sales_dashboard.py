@@ -12,6 +12,17 @@ from sklearn.preprocessing import MinMaxScaler
 from tensorflow.keras.layers import LSTM, Dense, Input
 from tensorflow.keras.models import Sequential
 
+from inventory_management.clock import business_today
+from inventory_management.domain.forecasting import (
+    FEATURES,
+    TARGET,
+    TRAIN_FRACTION,
+    WINDOW_SIZE,
+    create_multivariate_sequences,
+    training_row_count,
+)
+from inventory_management.domain.inventory import classify_expiry
+
 BASE_DIR = Path(__file__).resolve().parent
 PRODUCTS_CSV = BASE_DIR / 'products_dataset.csv'
 CATEGORIES_CSV = BASE_DIR / 'categories_dataset.csv'
@@ -22,16 +33,6 @@ PRODUCT_COLUMNS = ['ProductID', 'ProductName', 'CategoryID', 'ProductPrice', 'Pr
 MOVEMENT_COLUMNS = ['Timestamp', 'MovementType', 'ProductID', 'ProductName', 'CategoryName',
                     'QuantityChange', 'QuantityBefore', 'QuantityAfter', 'UnitPrice',
                     'TotalValue', 'EventDate']
-
-WINDOW_SIZE = 12
-TRAIN_FRACTION = 0.8
-FEATURES = ['Sales', 'Month', 'Quarter']
-TARGET = 'Sales'
-
-
-def business_today():
-    return pd.Timestamp(datetime.now().date())
-
 
 def load_products():
     products = pd.read_csv(PRODUCTS_CSV)
@@ -143,30 +144,6 @@ def record_restock(product_ids, quantity_to_add):
     save_products(products)
     append_stock_movements(records)
     return len(records), f'Added {quantity_to_add} unit(s) to {len(records)} product(s).'
-
-
-def classify_expiry(products, as_of, threshold_days):
-    expiry = products['ExpiryDate']
-    limit = as_of + pd.Timedelta(days=threshold_days)
-    expired = expiry < as_of
-    nearing = (expiry >= as_of) & (expiry <= limit)
-    return expired, nearing
-
-
-def create_multivariate_sequences(data, features, target, window_size, forecast_horizon):
-    X, y = [], []
-    for i in range(len(data) - window_size - forecast_horizon + 1):
-        X.append(data[features].iloc[i:i + window_size].values)
-        y.append(data[target].iloc[i + window_size:i + window_size + forecast_horizon].values)
-    return np.array(X), np.array(y)
-
-
-def training_row_count(total_rows, window_size, forecast_horizon, train_fraction):
-    total_sequences = max(total_rows - window_size - forecast_horizon + 1, 0)
-    split = int(train_fraction * total_sequences)
-    if split == 0:
-        return total_sequences, 0, 0
-    return total_sequences, split, split + window_size + forecast_horizon - 1
 
 
 @st.cache_resource
