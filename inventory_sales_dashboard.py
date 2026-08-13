@@ -20,7 +20,8 @@ STOCK_MOVEMENTS_CSV = BASE_DIR / 'stock_movements.csv'
 
 PRODUCT_COLUMNS = ['ProductID', 'ProductName', 'CategoryID', 'ProductPrice', 'ProductExpiry', 'Quantity']
 MOVEMENT_COLUMNS = ['Timestamp', 'MovementType', 'ProductID', 'ProductName', 'CategoryName',
-                    'QuantityChange', 'QuantityBefore', 'QuantityAfter', 'UnitPrice', 'TotalValue', 'EventDate']
+                    'QuantityChange', 'QuantityBefore', 'QuantityAfter', 'UnitPrice',
+                    'TotalValue', 'EventDate']
 
 WINDOW_SIZE = 12
 TRAIN_FRACTION = 0.8
@@ -195,7 +196,8 @@ main_tab1, main_tab2 = st.tabs(["📦 Inventory Management", "📈 Demand Foreca
 
 # ---------------------- TAB 1: Inventory Management ----------------------
 with main_tab1:
-    tab1, tab2, tab3, tab4 = st.tabs(["🧾 Billing", "📦 Product Details", "📊 Valuation & Summary", "⏳ Aging Report"])
+    tab1, tab2, tab3, tab4 = st.tabs(["🧾 Billing", "📦 Product Details",
+                                      "📊 Valuation & Summary", "⏳ Aging Report"])
 
     # ---------------------- TAB 1: Billing ----------------------
     with tab1:
@@ -342,7 +344,8 @@ with main_tab2:
     category = st.sidebar.selectbox('Select Product Category', sales_df['Category'].unique())
     product_name = st.sidebar.selectbox('Select Product',
                                         sales_df[sales_df['Category'] == category]['ProductName'].unique())
-    df_product = sales_df[(sales_df['Category'] == category) & (sales_df['ProductName'] == product_name)].copy()
+    df_product = sales_df[(sales_df['Category'] == category)
+                          & (sales_df['ProductName'] == product_name)].copy()
 
     df_product['Month'] = df_product.index.month
     df_product['Quarter'] = df_product.index.quarter
@@ -435,7 +438,8 @@ with main_tab2:
         st.subheader('Product Comparison in Category')
         fig, ax = plt.subplots(figsize=(12, 6))
         for product in sales_df[sales_df['Category'] == category]['ProductName'].unique():
-            df_product_compare = sales_df[(sales_df['Category'] == category) & (sales_df['ProductName'] == product)]
+            df_product_compare = sales_df[(sales_df['Category'] == category)
+                                          & (sales_df['ProductName'] == product)]
             ax.plot(df_product_compare.index, df_product_compare['Sales'], label=product, alpha=0.5)
         ax.plot(df_product.index, df_product['Sales_Original'], label=f'{product_name} (Selected)',
                 color='black', linewidth=2)
