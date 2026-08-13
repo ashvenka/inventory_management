@@ -11,9 +11,15 @@ SNIPPET = """
 import sys
 
 import inventory_management.config
+import inventory_management.domain.backtest
+import inventory_management.domain.baselines
 import inventory_management.domain.forecasting
+import inventory_management.domain.intervals
 import inventory_management.domain.inventory
 import inventory_management.db.repositories
+import inventory_management.forecasting.pipeline
+import inventory_management.forecasting.registry
+import inventory_management.services.forecasting
 import inventory_management.services.sales
 
 loaded = [name for name in {forbidden!r} if name in sys.modules]

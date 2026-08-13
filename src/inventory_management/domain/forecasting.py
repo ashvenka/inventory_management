@@ -89,6 +89,88 @@ def scale_frame(frame: pd.DataFrame, sales_scaler, other_scaler) -> pd.DataFrame
     return scaled
 
 
+@dataclass(frozen=True)
+class ScalerParams:
+    """Min-max scaling coefficients: ``scaled = raw * scale + offset``.
+
+    These mirror what ``MinMaxScaler`` learns, but are plain numbers, so inference and the domain
+    tests need neither scikit-learn nor the training environment.
+    """
+
+    columns: tuple[str, ...]
+    scale: tuple[float, ...]
+    offset: tuple[float, ...]
+
+    def index_of(self, column: str) -> int:
+        try:
+            return self.columns.index(column)
+        except ValueError as exc:
+            raise ValidationError(f"Column {column!r} was not scaled by this model.") from exc
+
+    def to_dict(self) -> dict[str, list]:
+        return {
+            "columns": list(self.columns),
+            "scale": [float(value) for value in self.scale],
+            "offset": [float(value) for value in self.offset],
+        }
+
+    @classmethod
+    def from_dict(cls, payload: dict) -> "ScalerParams":
+        try:
+            columns = tuple(str(column) for column in payload["columns"])
+            scale = tuple(float(value) for value in payload["scale"])
+            offset = tuple(float(value) for value in payload["offset"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValidationError("Stored scaler parameters are not usable.") from exc
+        if not len(columns) == len(scale) == len(offset):
+            raise ValidationError("Stored scaler parameters are inconsistent.")
+        return cls(columns=columns, scale=scale, offset=offset)
+
+
+def fit_scaler_params(
+    frame: pd.DataFrame, columns: Sequence[str], train_rows: int
+) -> ScalerParams:
+    """Fit min-max coefficients on the leading ``train_rows`` rows only."""
+    if train_rows < 1:
+        raise ValidationError("Scalers must be fitted on at least one row of training data.")
+    if train_rows > len(frame):
+        raise ValidationError("Scalers cannot be fitted on more rows than the series contains.")
+    window = frame.iloc[:train_rows]
+    scale: list[float] = []
+    offset: list[float] = []
+    for column in columns:
+        values = window[column].to_numpy(dtype=float)
+        minimum = float(values.min())
+        span = float(values.max()) - minimum
+        factor = 1.0 if span == 0.0 else 1.0 / span
+        scale.append(factor)
+        offset.append(-minimum * factor)
+    return ScalerParams(
+        columns=tuple(str(column) for column in columns),
+        scale=tuple(scale),
+        offset=tuple(offset),
+    )
+
+
+def scale_with_params(frame: pd.DataFrame, params: ScalerParams) -> pd.DataFrame:
+    scaled = frame.copy()
+    for position, column in enumerate(params.columns):
+        scaled[column] = frame[column].to_numpy(dtype=float) * params.scale[position] + (
+            params.offset[position]
+        )
+    return scaled
+
+
+def invert_scaling(
+    values: np.ndarray | Sequence[float], params: ScalerParams, column: str = TARGET
+) -> np.ndarray:
+    position = params.index_of(column)
+    factor = params.scale[position]
+    if factor == 0.0:
+        raise ValidationError(f"Scaler for {column!r} cannot be inverted.")
+    return (np.asarray(values, dtype=float) - params.offset[position]) / factor
+
+
 def future_dates(last_observed: pd.Timestamp, forecast_horizon: int) -> pd.DatetimeIndex:
     if forecast_horizon < 1:
         raise ValidationError("forecast_horizon must be at least 1 month.")

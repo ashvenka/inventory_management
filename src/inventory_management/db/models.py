@@ -63,6 +63,61 @@ class StockMovement:
     actor_username: str
 
 
+class ModelStatus:
+    CURRENT = "current"
+    SUPERSEDED = "superseded"
+
+
+class Estimator:
+    CANDIDATE = "candidate"
+    NAIVE = "naive"
+    SEASONAL_NAIVE = "seasonal_naive"
+    MOVING_AVERAGE = "moving_average"
+
+
+@dataclass(frozen=True)
+class ForecastModel:
+    id: int
+    category: str
+    product_name: str
+    version: int
+    status: str
+    horizon: int
+    window_size: int
+    feature_set: tuple[str, ...]
+    train_start: str
+    train_end: str
+    observation_count: int
+    scaler_params: dict
+    hyperparameters: dict
+    interval_residuals: list
+    artifact_path: str
+    artifact_sha256: str
+    code_version: str
+    trained_at: str
+    actor_user_id: int
+    actor_username: str
+
+
+@dataclass(frozen=True)
+class ForecastEvaluation:
+    id: int
+    model_id: int
+    estimator: str
+    fold_index: int | None
+    train_end: str | None
+    test_start: str | None
+    test_end: str | None
+    rmse: float
+    mae: float
+    mape: float | None
+    sample_count: int
+
+    @property
+    def is_aggregate(self) -> bool:
+        return self.fold_index is None
+
+
 @dataclass(frozen=True)
 class User:
     id: int

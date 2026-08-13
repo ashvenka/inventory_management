@@ -11,6 +11,23 @@ SQLITE_URL_PREFIX = "sqlite:///"
 
 
 @dataclass(frozen=True)
+class ForecastSettings:
+    epochs: int
+    batch_size: int
+    window_size: int
+    horizon: int
+    lstm_units: int
+    validation_split: float
+    train_fraction: float
+    backtest_folds: int
+    min_train_sequences: int
+    random_seed: int
+    interval_lower: float
+    interval_upper: float
+    artifact_dir: Path
+
+
+@dataclass(frozen=True)
 class Settings:
     data_dir: Path
     seed_dir: Path
@@ -20,6 +37,7 @@ class Settings:
     low_stock_threshold: int
     bootstrap_admin_username: str | None
     bootstrap_admin_password: str | None
+    forecast: ForecastSettings
 
 
 def project_root() -> Path:
@@ -40,7 +58,7 @@ def database_path_from_url(database_url: str) -> Path:
     return Path(remainder).expanduser()
 
 
-def _int_from_env(env: dict[str, str], key: str, default: int) -> int:
+def _int_from_env(env: dict[str, str], key: str, default: int, minimum: int = 1) -> int:
     raw = env.get(key)
     if raw is None or raw.strip() == "":
         return default
@@ -48,9 +66,49 @@ def _int_from_env(env: dict[str, str], key: str, default: int) -> int:
         value = int(raw)
     except ValueError as exc:
         raise ValidationError(f"{key} must be an integer, got {raw!r}.") from exc
-    if value < 1:
-        raise ValidationError(f"{key} must be at least 1, got {value}.")
+    if value < minimum:
+        raise ValidationError(f"{key} must be at least {minimum}, got {value}.")
     return value
+
+
+def _float_from_env(
+    env: dict[str, str], key: str, default: float, minimum: float, maximum: float
+) -> float:
+    raw = env.get(key)
+    if raw is None or raw.strip() == "":
+        return default
+    try:
+        value = float(raw)
+    except ValueError as exc:
+        raise ValidationError(f"{key} must be a number, got {raw!r}.") from exc
+    if not minimum <= value <= maximum:
+        raise ValidationError(f"{key} must be between {minimum} and {maximum}, got {value}.")
+    return value
+
+
+def load_forecast_settings(env: dict[str, str], data_dir: Path) -> ForecastSettings:
+    interval_lower = _float_from_env(env, "INVENTORY_FORECAST_INTERVAL_LOWER", 0.05, 0.0, 1.0)
+    interval_upper = _float_from_env(env, "INVENTORY_FORECAST_INTERVAL_UPPER", 0.95, 0.0, 1.0)
+    if interval_lower >= interval_upper:
+        raise ValidationError(
+            "INVENTORY_FORECAST_INTERVAL_LOWER must be smaller than INVENTORY_FORECAST_INTERVAL_UPPER."
+        )
+    artifact_dir = env.get("INVENTORY_FORECAST_ARTIFACT_DIR")
+    return ForecastSettings(
+        epochs=_int_from_env(env, "INVENTORY_FORECAST_EPOCHS", 100),
+        batch_size=_int_from_env(env, "INVENTORY_FORECAST_BATCH_SIZE", 16),
+        window_size=_int_from_env(env, "INVENTORY_FORECAST_WINDOW_SIZE", 12),
+        horizon=_int_from_env(env, "INVENTORY_FORECAST_HORIZON", 6),
+        lstm_units=_int_from_env(env, "INVENTORY_FORECAST_LSTM_UNITS", 64),
+        validation_split=_float_from_env(env, "INVENTORY_FORECAST_VALIDATION_SPLIT", 0.1, 0.0, 0.9),
+        train_fraction=_float_from_env(env, "INVENTORY_FORECAST_TRAIN_FRACTION", 0.8, 0.1, 1.0),
+        backtest_folds=_int_from_env(env, "INVENTORY_FORECAST_BACKTEST_FOLDS", 5),
+        min_train_sequences=_int_from_env(env, "INVENTORY_FORECAST_MIN_TRAIN_SEQUENCES", 12),
+        random_seed=_int_from_env(env, "INVENTORY_FORECAST_RANDOM_SEED", 42, minimum=0),
+        interval_lower=interval_lower,
+        interval_upper=interval_upper,
+        artifact_dir=Path(artifact_dir).expanduser() if artifact_dir else data_dir / "models",
+    )
 
 
 def load_settings(env: dict[str, str] | None = None) -> Settings:
@@ -70,6 +128,7 @@ def load_settings(env: dict[str, str] | None = None) -> Settings:
         low_stock_threshold=_int_from_env(env, "INVENTORY_LOW_STOCK_THRESHOLD", 50),
         bootstrap_admin_username=env.get("INVENTORY_BOOTSTRAP_ADMIN_USERNAME") or None,
         bootstrap_admin_password=env.get("INVENTORY_BOOTSTRAP_ADMIN_PASSWORD") or None,
+        forecast=load_forecast_settings(env, data_dir),
     )
 
 

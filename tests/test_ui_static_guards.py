@@ -1,9 +1,26 @@
 from __future__ import annotations
 
+import ast
+
 from conftest import PROJECT_ROOT
 
 UI_DIR = PROJECT_ROOT / "src" / "inventory_management" / "ui"
 DOMAIN_DIR = PROJECT_ROOT / "src" / "inventory_management" / "domain"
+FORECASTING_DIR = PROJECT_ROOT / "src" / "inventory_management" / "forecasting"
+SERVICES_DIR = PROJECT_ROOT / "src" / "inventory_management" / "services"
+TRAINING_CALLS = {"train_model", "train_product", "train_and_register", "fit", "build_model"}
+
+
+def called_names(source: str) -> set[str]:
+    names = set()
+    for node in ast.walk(ast.parse(source)):
+        if not isinstance(node, ast.Call):
+            continue
+        if isinstance(node.func, ast.Attribute):
+            names.add(node.func.attr)
+        elif isinstance(node.func, ast.Name):
+            names.add(node.func.id)
+    return names
 
 
 def test_figures_are_rendered_from_an_in_memory_buffer_and_closed():
@@ -28,12 +45,42 @@ def test_forecast_horizons_use_month_end_frequency():
     assert 'freq="ME"' in source
 
 
-def test_the_forecasting_screen_fits_scalers_on_the_training_window_only():
-    source = (UI_DIR / "forecasting.py").read_text()
+def test_the_training_pipeline_fits_scalers_on_the_training_window_only():
+    source = (FORECASTING_DIR / "pipeline.py").read_text()
 
-    fitting_lines = [line for line in source.splitlines() if "fit_scalers(" in line]
+    fitting_lines = [line for line in source.splitlines() if "fit_scaler_params(" in line]
     assert fitting_lines
     assert all("train_rows" in line for line in fitting_lines)
+
+
+def test_no_screen_trains_a_model():
+    for module in sorted(UI_DIR.glob("*.py")):
+        assert not called_names(module.read_text()) & TRAINING_CALLS, module.name
+
+
+def test_the_forecast_screen_loads_a_registered_version_instead_of_training_one():
+    source = (UI_DIR / "forecasting.py").read_text()
+
+    assert "cache_resource" not in source
+    assert "provenance_for(" in source
+    assert "forecast_with_intervals(" in source
+
+
+def test_the_forecast_download_carries_the_prediction_interval():
+    service = (SERVICES_DIR / "forecasting.py").read_text()
+    screen = (UI_DIR / "forecasting.py").read_text()
+
+    for column in ("Lower Bound", "Upper Bound", "Predicted Sales"):
+        assert column in service
+    assert "fill_between" in screen
+    assert "to_csv(index=False)" in screen
+
+
+def test_the_forecast_screen_degrades_when_the_optional_dependency_is_missing():
+    source = (UI_DIR / "forecasting.py").read_text()
+
+    assert "tensorflow_available()" in source
+    assert "tensorflow" not in source.replace("tensorflow_available", "")
 
 
 def test_no_screen_renders_before_authentication():

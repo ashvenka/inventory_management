@@ -1,43 +1,107 @@
 from __future__ import annotations
 
 import matplotlib.pyplot as plt
-import numpy as np
 import pandas as pd
 import streamlit as st
-from sklearn.metrics import mean_squared_error
-from sklearn.preprocessing import MinMaxScaler
 
-from ..domain.forecasting import (
-    FEATURES,
-    TARGET,
-    TRAIN_FRACTION,
-    WINDOW_SIZE,
-    create_multivariate_sequences,
-    fit_scalers,
-    future_dates,
-    scale_frame,
-    seasonal_features,
-    training_split,
+from ..db.engine import Database
+from ..db.models import User
+from ..domain.forecasting import seasonal_features
+from ..errors import InventoryError
+from ..forecasting.model import tensorflow_available
+from ..services.forecasting import (
+    comparison_frame,
+    evaluations_for,
+    forecast_with_intervals,
+    provenance_for,
 )
-from ..forecasting.model import train_model
 from .charts import render_figure
 
 MONTH_LABELS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+TRAINING_COMMAND = "python -m scripts.train_forecast --as-user <analyst> --product"
 
 
-@st.cache_resource(show_spinner=False)
-def cached_model(cache_key: str, _X_train, _y_train, window_size: int, forecast_horizon: int):
-    return train_model(_X_train, _y_train, window_size, forecast_horizon)
+def render_forecast(
+    database: Database, user: User, sales_df: pd.DataFrame, category: str, product_name: str
+) -> None:
+    st.subheader("Future Sales Forecast")
+
+    if not tensorflow_available():
+        st.info(
+            "Demand forecasts are unavailable because the optional forecasting dependency is not "
+            'installed. Install it with `pip install -e ".[forecast]"`. Every other report on this '
+            "page still works."
+        )
+        return
+
+    provenance = provenance_for(database, category, product_name, sales_df)
+    if provenance is None:
+        st.warning(
+            f"No model has been trained for {product_name} yet. Models are trained offline: "
+            f"`{TRAINING_COMMAND} \"{product_name}\"`."
+        )
+        return
+
+    try:
+        forecast_df, record = forecast_with_intervals(
+            database, user, category, product_name, sales_df
+        )
+    except InventoryError as error:
+        st.warning(str(error))
+        return
+
+    version, trained, window = st.columns(3)
+    version.metric("Model version", f"v{record.version}")
+    trained.metric("Trained at", record.trained_at[:10])
+    window.metric("Horizon (months)", record.horizon)
+    st.caption(
+        f"Trained on {record.observation_count} observations from {record.train_start} to "
+        f"{record.train_end} by {record.actor_username} (code {record.code_version})."
+    )
+    if provenance.is_stale:
+        st.warning(
+            f"Sales have been recorded up to {provenance.latest_observation}, after the training "
+            f"window ended on {record.train_end}. Retrain to pick up the newer observations."
+        )
+
+    fig, ax = plt.subplots(figsize=(12, 6))
+    ax.plot(forecast_df["Date"], forecast_df["Predicted Sales"], label="Predicted Sales")
+    ax.fill_between(
+        forecast_df["Date"],
+        forecast_df["Lower Bound"],
+        forecast_df["Upper Bound"],
+        alpha=0.2,
+        color="tab:blue",
+        label="Prediction interval",
+    )
+    ax.set_title(f"Future Sales Forecast ({product_name})")
+    ax.set_xlabel("Month")
+    ax.set_ylabel("Sales")
+    ax.tick_params(axis="x", rotation=45)
+    ax.legend()
+    ax.grid(True)
+    render_figure(fig, "Download Future Sales Forecast Graph", "future_sales_forecast.png")
+
+    st.download_button(
+        label="Download Forecast Data",
+        data=forecast_df.to_csv(index=False),
+        file_name=f"forecast_{product_name}.csv",
+        mime="text/csv",
+    )
+
+    metrics = comparison_frame(evaluations_for(database, record.id))
+    if not metrics.empty:
+        st.caption("Backtest accuracy of this version against the baselines, on identical folds.")
+        st.dataframe(metrics, hide_index=True)
 
 
-def render(sales_df: pd.DataFrame) -> None:
+def render(database: Database, user: User, sales_df: pd.DataFrame) -> None:
     st.header("Demand Forecasting")
 
     if sales_df.empty:
         st.info("No sales history available yet. Seed the database to enable forecasting.")
         return
 
-    forecast_horizon = st.sidebar.slider("Select Forecast Horizon (months)", 1, 36, 6)
     category = st.sidebar.selectbox("Select Product Category", sales_df["Category"].unique())
     product_name = st.sidebar.selectbox(
         "Select Product", sales_df[sales_df["Category"] == category]["ProductName"].unique()
@@ -51,49 +115,7 @@ def render(sales_df: pd.DataFrame) -> None:
         "Select Year for Seasonal Trend Analysis", sorted(df_product["Year"].unique())
     )
 
-    split = training_split(len(df_product), WINDOW_SIZE, forecast_horizon, TRAIN_FRACTION)
-    if not split.is_trainable:
-        st.warning("Not enough data to train the model for this product.")
-        return
-
-    sales_scaler, other_scaler = fit_scalers(df_product, split.train_rows, MinMaxScaler)
-    scaled = scale_frame(df_product, sales_scaler, other_scaler)
-
-    X, y = create_multivariate_sequences(scaled, FEATURES, TARGET, WINDOW_SIZE, forecast_horizon)
-    X_train, X_test = X[: split.split], X[split.split :]
-    y_train, y_test = y[: split.split], y[split.split :]
-
-    cache_key = f"{category}|{product_name}|{forecast_horizon}|{split.train_rows}"
-    model = cached_model(cache_key, X_train, y_train, WINDOW_SIZE, forecast_horizon)
-
-    predicted = sales_scaler.inverse_transform(model.predict(X_test))
-    actual = sales_scaler.inverse_transform(y_test)
-
-    horizon_dates = future_dates(scaled.index[-1], forecast_horizon)
-    future_prediction = model.predict(np.array([scaled[FEATURES].iloc[-WINDOW_SIZE:].values]))
-    future_sales = sales_scaler.inverse_transform(future_prediction)[0]
-
-    rmse = np.sqrt(mean_squared_error(actual.flatten(), predicted.flatten()))
-    st.metric("RMSE", f"{rmse:.2f}")
-
-    st.subheader("Future Sales Forecast")
-    fig, ax = plt.subplots(figsize=(12, 6))
-    ax.plot(horizon_dates, future_sales, label="Predicted Sales")
-    ax.set_title(f"Future Sales Forecast ({product_name})")
-    ax.set_xlabel("Month")
-    ax.set_ylabel("Sales")
-    ax.tick_params(axis="x", rotation=45)
-    ax.legend()
-    ax.grid(True)
-    render_figure(fig, "Download Future Sales Forecast Graph", "future_sales_forecast.png")
-
-    forecast_df = pd.DataFrame({"Date": horizon_dates, "Predicted Sales": future_sales})
-    st.download_button(
-        label="Download Forecast Data",
-        data=forecast_df.to_csv(index=False),
-        file_name=f"forecast_{product_name}.csv",
-        mime="text/csv",
-    )
+    render_forecast(database, user, sales_df, category, product_name)
 
     st.subheader("Historical Monthly Sales Trends")
     fig, ax = plt.subplots(figsize=(12, 6))
